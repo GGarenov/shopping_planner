@@ -22,6 +22,8 @@ const initial: SettingsValues = {
   exclude_tags: ["pork"],
   allergens: [],
   pantry: ["salt"],
+  breakfast_style: "mixed",
+  shopping_style: "balanced",
   manual: false,
   kcal_min: "",
   kcal_max: "",
@@ -65,10 +67,19 @@ describe("PlanSettingsForm («Нов план»)", () => {
   it("saves the settings, then creates the plan and opens it", async () => {
     const { user } = renderWithIntl(<PlanSettingsForm initial={initial} />);
     await user.click(screen.getByRole("radio", { name: "100 €" }));
+    await user.click(screen.getByRole("radio", { name: /Предимно яйца/ }));
+    await user.click(screen.getByRole("radio", { name: /Икономично/ }));
     await user.click(submit());
     await waitFor(() => expect(router.push).toHaveBeenCalledWith("/plan"));
     expect(savePlanSettings).toHaveBeenCalledWith(
-      expect.objectContaining({ budget_eur: "100", weight_kg: "52", exclude_tags: ["pork"], targets: { mode: "auto" } }),
+      expect.objectContaining({
+        budget_eur: "100",
+        weight_kg: "52",
+        exclude_tags: ["pork"],
+        breakfast_style: "eggs",
+        shopping_style: "economical",
+        targets: { mode: "auto" },
+      }),
     );
     expect(fetchMock).toHaveBeenCalledTimes(1); // making a plan is never retried automatically
     expect(fetchMock).toHaveBeenCalledWith("/api/plan", expect.objectContaining({ method: "POST" }));

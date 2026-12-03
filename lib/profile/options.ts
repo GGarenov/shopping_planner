@@ -2,7 +2,10 @@
 // and the planner (scripts/plan.mjs). `label` is only the Bulgarian fallback: render labels via next-intl namespace
 // "options" — options.sex.<v>, options.activity.<v>.label/.example, options.goal.<v>.label/.hint,
 // options.diet.<v | "none"> (+ options.diet.soon), options.exclude.<v>, options.allergen.<v>, options.pantry.<v>.
+import type { BreakfastStyle, ShoppingStyle } from "@/lib/planner/plan";
 import type { Activity, Goal, Sex } from "@/lib/planner/targets";
+
+export type { BreakfastStyle, ShoppingStyle };
 
 export type Diet = "vegetarian" | "vegan" | "pescatarian";
 
@@ -32,6 +35,35 @@ export const DIET_OPTIONS: { value: Diet | null; label: string; soon?: boolean }
   { value: "vegan", label: "Веганско", soon: true },
   { value: "pescatarian", label: "Пескетарианско (риба, без месо)" },
 ];
+
+/** Breakfasts in the plan (labels: options.breakfast.<v>.label/.hint). Stored in profiles.options. */
+export const BREAKFAST_OPTIONS: { value: BreakfastStyle; label: string; hint: string }[] = [
+  { value: "eggs", label: "Предимно яйца", hint: "Поне 4 закуски с яйца седмично" },
+  { value: "mixed", label: "Смесено", hint: "Яйца и нещо сладко или млечно" },
+  { value: "sweet", label: "Сладко и млечно", hint: "Овесени ядки, йогурт, извара" },
+];
+
+/** How to spend the budget (labels: options.shopping.<v>.label/.hint). Stored in profiles.options. */
+export const SHOPPING_OPTIONS: { value: ShoppingStyle; label: string; hint: string }[] = [
+  { value: "economical", label: "Икономично", hint: "Най-евтиният план, по-често едни и същи ястия" },
+  { value: "balanced", label: "Баланс", hint: "Повече разнообразие за малко повече пари" },
+];
+
+export const DEFAULT_BREAKFAST: BreakfastStyle = "mixed";
+export const DEFAULT_SHOPPING: ShoppingStyle = "balanced";
+
+/** The two plan styles from profiles.options, with the defaults for profiles made before they existed. */
+export function planStyles(options: Record<string, unknown> | null | undefined): {
+  breakfast_style: BreakfastStyle;
+  shopping_style: ShoppingStyle;
+} {
+  const b = options?.breakfast_style;
+  const s = options?.shopping_style;
+  return {
+    breakfast_style: BREAKFAST_OPTIONS.some((o) => o.value === b) ? (b as BreakfastStyle) : DEFAULT_BREAKFAST,
+    shopping_style: SHOPPING_OPTIONS.some((o) => o.value === s) ? (s as ShoppingStyle) : DEFAULT_SHOPPING,
+  };
+}
 
 /** Ingredient `tags` the user can exclude ("I don't eat …"). */
 export const EXCLUDE_OPTIONS: { value: string; label: string }[] = [

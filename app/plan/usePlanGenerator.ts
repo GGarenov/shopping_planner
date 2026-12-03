@@ -34,8 +34,12 @@ export function usePlanGenerator() {
     setFixable(false);
     try {
       // The route may take up to its 60 s limit (two planner attempts); never retried: it saves a plan.
-      const body = await apiFetch<{ id: string; varied: boolean | null }>("/api/plan", { method: "POST", timeoutMs: 75_000 });
+      const body = await apiFetch<{ id: string; varied: boolean | null; cheapest?: boolean }>("/api/plan", {
+        method: "POST",
+        timeoutMs: 75_000,
+      });
       if (body.varied === false) setInfo(t("notVaried"));
+      else if (body.cheapest) setInfo(t("cheapest"));
       router.push("/plan");
       router.refresh();
       return true;

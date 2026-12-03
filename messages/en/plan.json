@@ -32,6 +32,7 @@
     "loadingNote30": "Takes up to ~30 seconds",
     "fixSettings": "Change the budget or restrictions",
     "notVaried": "We couldn’t find a different week within your budget — this is the best-value option.",
+    "cheapest": "A more varied week did not fit the budget, so this is the cheapest plan.",
     "steps": {
       "0": "Picking recipes for each day…",
       "1": "Checking calories and protein…",
@@ -44,6 +45,9 @@
     "stale": "Prices haven’t been updated since {date} — they may have changed at eBag."
   },
   "settings": {
+    "style": "Breakfasts and shopping",
+    "breakfast": "Breakfast",
+    "shopping": "Shopping",
     "intro": "Check your settings for the week. We’ll keep them for next time too.",
     "budget": "Weekly budget",
     "weightGoal": "Weight and goal",

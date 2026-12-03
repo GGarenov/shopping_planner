@@ -1,5 +1,13 @@
 import { z } from "zod";
-import { ALLERGEN_OPTIONS, EXCLUDE_OPTIONS, PANTRY_OPTIONS } from "./options";
+import {
+  ALLERGEN_OPTIONS,
+  BREAKFAST_OPTIONS,
+  DEFAULT_BREAKFAST,
+  DEFAULT_SHOPPING,
+  EXCLUDE_OPTIONS,
+  PANTRY_OPTIONS,
+  SHOPPING_OPTIONS,
+} from "./options";
 
 /**
  * Validation messages below are translation keys of the "errors" namespace (messages/<locale>/errors.json).
@@ -46,6 +54,9 @@ export const profileInputSchema = z.object({
   exclude_tags: z.array(oneOf(EXCLUDE_OPTIONS)).default([]),
   allergens: z.array(oneOf(ALLERGEN_OPTIONS)).default([]),
   pantry: z.array(oneOf(PANTRY_OPTIONS)).default([]),
+  /** Stored in profiles.options (no columns of their own). */
+  breakfast_style: oneOf(BREAKFAST_OPTIONS).default(DEFAULT_BREAKFAST),
+  shopping_style: oneOf(SHOPPING_OPTIONS).default(DEFAULT_SHOPPING),
   consent: z.literal(true, { error: "consentRequired" }),
 });
 
@@ -73,7 +84,7 @@ export interface ProfileRow {
   exclude_tags: string[];
   allergens: string[];
   pantry: string[];
-  options: { consent_at?: string; kcal_tolerance?: number } & Record<string, unknown>;
+  options: { consent_at?: string; kcal_tolerance?: number; breakfast_style?: string; shopping_style?: string } & Record<string, unknown>;
   targets_override: { kcal_min: number; kcal_max: number; protein_min: number } | null;
 }
 

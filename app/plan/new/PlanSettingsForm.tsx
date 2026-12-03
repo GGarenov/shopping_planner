@@ -8,13 +8,17 @@ import { computeTargets, type Activity, type Goal, type Sex } from "@/lib/planne
 import {
   ACTIVITY_OPTIONS,
   ALLERGEN_OPTIONS,
+  BREAKFAST_OPTIONS,
   DIET_OPTIONS,
   EXCLUDE_OPTIONS,
   GOAL_OPTIONS,
   PANTRY_OPTIONS,
   SEX_OPTIONS,
+  SHOPPING_OPTIONS,
   dietKey,
+  type BreakfastStyle,
   type Diet,
+  type ShoppingStyle,
 } from "@/lib/profile/options";
 import { PlanLoading } from "@/components/PlanLoading";
 import type { TeaserRecipe } from "@/lib/recipes/teaser";
@@ -33,6 +37,8 @@ export interface SettingsValues {
   exclude_tags: string[];
   allergens: string[];
   pantry: string[];
+  breakfast_style: BreakfastStyle;
+  shopping_style: ShoppingStyle;
   manual: boolean;
   kcal_min: string;
   kcal_max: string;
@@ -82,6 +88,8 @@ export function PlanSettingsForm({ initial, teaser = [] }: { initial: SettingsVa
         exclude_tags: v.exclude_tags,
         allergens: v.allergens,
         pantry: v.pantry,
+        breakfast_style: v.breakfast_style,
+        shopping_style: v.shopping_style,
         targets: v.manual ? { mode: "manual", kcal_min: v.kcal_min, kcal_max: v.kcal_max, protein_min: v.protein_min } : { mode: "auto" },
       });
       if (res.error) return gen.setError(res.error);
@@ -216,6 +224,36 @@ export function PlanSettingsForm({ initial, teaser = [] }: { initial: SettingsVa
           selected={v.allergens}
           onToggle={(x) => set("allergens", toggle(v.allergens, x))}
         />
+      </section>
+
+      <section className="card flex flex-col gap-3" aria-labelledby="s-style">
+        <h2 id="s-style" className="text-lg font-semibold">
+          {t("style")}
+        </h2>
+        <h3 className="font-medium">{t("breakfast")}</h3>
+        <div role="radiogroup" aria-label={t("breakfast")} className="flex flex-col gap-2">
+          {BREAKFAST_OPTIONS.map((o) => (
+            <Choice
+              key={o.value}
+              checked={v.breakfast_style === o.value}
+              onClick={() => set("breakfast_style", o.value)}
+              label={opt(`breakfast.${o.value}.label`, o.label)}
+              sub={opt(`breakfast.${o.value}.hint`, o.hint)}
+            />
+          ))}
+        </div>
+        <h3 className="font-medium">{t("shopping")}</h3>
+        <div role="radiogroup" aria-label={t("shopping")} className="flex flex-col gap-2">
+          {SHOPPING_OPTIONS.map((o) => (
+            <Choice
+              key={o.value}
+              checked={v.shopping_style === o.value}
+              onClick={() => set("shopping_style", o.value)}
+              label={opt(`shopping.${o.value}.label`, o.label)}
+              sub={opt(`shopping.${o.value}.hint`, o.hint)}
+            />
+          ))}
+        </div>
       </section>
 
       <details className="card flex flex-col gap-3">

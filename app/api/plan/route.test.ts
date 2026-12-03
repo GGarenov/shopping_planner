@@ -117,10 +117,13 @@ describe("POST /api/plan", () => {
     generatePlan.mockResolvedValueOnce(ok());
     const res = await POST();
     expect(res.status).toBe(200);
-    expect(await res.json()).toMatchObject({ id: "plan-9", varied: null });
+    expect(await res.json()).toMatchObject({ id: "plan-9", varied: null, cheapest: false });
     expect(generatePlan).toHaveBeenCalledTimes(1);
     const { profile: p } = generatePlan.mock.calls[0]![0];
     expect(p).toMatchObject({ budget_eur: 50, weight_kg: 52, exclude_tags: ["pork"], avoid_recipes: [], diagnose: true, deadline_s: 40 });
+    // the plan styles from profiles.options (defaults for older profiles) and a fresh random seed
+    expect(p).toMatchObject({ breakfast_style: "mixed", shopping_style: "balanced" });
+    expect(Number.isInteger(p.variety_seed)).toBe(true);
     const [insert] = fake.writes("plans", "insert");
     expect(insert!.payload).toMatchObject({
       user_id: USER.id,

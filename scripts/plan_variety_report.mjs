@@ -1,6 +1,7 @@
 // Variety report for the planner (agents/plan_update.md): runs fixed reference profiles against the local data
 // files and prints a markdown table, so plans before and after a planner change can be compared.
 //   node scripts/plan_variety_report.mjs            (npm run plan:variety)
+//   node scripts/plan_variety_report.mjs --old      the same profiles with the pre-Phase-1 settings
 // Uses data/ebag_products.json: refresh it first for current prices
 //   (npm run ebag:sync -- --dry-run --no-details --export: crawls eBag, writes nothing to the database).
 import fs from "node:fs";
@@ -36,6 +37,8 @@ async function run(label, profile) {
     breakfasts: new Set(breakfasts.map((m) => m.recipe_id)).size,
     eggs: breakfasts.filter((m) => byId.get(m.recipe_id)?.protein === "eggs").length,
     checkout: out.checkout_eur,
+    relaxed: !!out.solver.variety_relaxed,
+    fallback: !!out.solver.budget_fallback,
     seconds: out.solver.total_seconds,
     week: out.plan.map((d) => d.meals.map((m) => `${m.slot[0].toUpperCase()}: ${m.recipe_id}`).join(", ")),
   };
@@ -43,25 +46,47 @@ async function run(label, profile) {
 
 const overlap = (a, b) => (a.ok && b.ok ? `${[...a.ids].filter((x) => b.ids.has(x)).length}/${a.distinct}` : "–");
 
-const male = await run("Male 94 kg, lose", MALE);
-const female = await run("Female 50 kg, lose", FEMALE);
-const maleNew = await run("Male 94 kg, new plan", { ...MALE, avoid_recipes: male.ok ? [...male.ids] : [] });
-const veg = await run("Male 94 kg, vegetarian", { ...MALE, diet: "vegetarian" });
-const rows = [male, female, maleNew, veg];
+// --old: the planner as it was before Phase 1 (cheapest plan, no breakfast rules, no randomness), for comparison.
+const OLD = process.argv.includes("--old")
+  ? {
+      shopping_style: "economical",
+      breakfast_style: null,
+      max_repeats_per_slot: {},
+      variety_seed: null,
+      candidates_by_slot: { breakfast: 6 },
+      avoid_penalty_eur: 0.4,
+    }
+  : null;
+const P = (profile, extra = {}) => ({ ...profile, breakfast_style: "mixed", ...extra, ...(OLD ?? {}) });
+
+const male = await run("Male 94 kg, lose", P(MALE, { variety_seed: 1 }));
+const female = await run("Female 50 kg, lose", P(FEMALE, { variety_seed: 2 }));
+const maleNew = await run("Male 94 kg, new plan", P(MALE, { variety_seed: 3, avoid_recipes: male.ok ? [...male.ids] : [] }));
+const rows = [male, female, maleNew];
+rows.push(await run("Male 94 kg, vegetarian", P(MALE, { variety_seed: 4, diet: "vegetarian" })));
+rows.push(await run("Female 50 kg, vegetarian", P(FEMALE, { variety_seed: 5, diet: "vegetarian" })));
+if (!OLD) {
+  rows.push(await run("Male 94 kg, economical", P(MALE, { variety_seed: 1, shopping_style: "economical" })));
+  rows.push(await run("Male 94 kg, breakfast eggs", P(MALE, { variety_seed: 1, breakfast_style: "eggs" })));
+  rows.push(await run("Male 94 kg, breakfast sweet", P(MALE, { variety_seed: 1, breakfast_style: "sweet" })));
+}
 
 console.log(
-  `Data: ${recipes.length} recipes, ${products.length} products (${readJson("data/ebag_products.json")._about?.fetched ?? "?"})\n`,
+  `Data: ${recipes.length} recipes, ${products.length} products (${readJson("data/ebag_products.json")._about?.fetched ?? "?"})${OLD ? " — OLD planner settings" : ""}
+`,
 );
 console.log("| Scenario | Targets | Distinct recipes / meals | Distinct breakfasts | Egg breakfasts | Checkout EUR | Time s |");
 console.log("|---|---|---|---|---|---|---|");
 for (const r of rows)
   console.log(
     r.ok
-      ? `| ${r.label} | ${r.targets} | ${r.distinct}/${r.meals} | ${r.breakfasts}/7 | ${r.eggs}/7 | ${r.checkout.toFixed(2)} | ${r.seconds.toFixed(1)} |`
+      ? `| ${r.label}${r.relaxed ? " (variety rules relaxed)" : ""}${r.fallback ? " (cheapest plan: budget)" : ""} | ${r.targets} | ${r.distinct}/${r.meals} | ${r.breakfasts}/7 | ${r.eggs}/7 | ${r.checkout.toFixed(2)} | ${r.seconds.toFixed(1)} |`
       : `| ${r.label} | no plan: ${r.reason} | | | | | |`,
   );
-console.log(`\nShared recipes male vs female: ${overlap(male, female)}; male first plan vs "new plan": ${overlap(male, maleNew)}`);
+console.log(`
+Shared recipes male vs female: ${overlap(male, female)}; male first plan vs "new plan": ${overlap(male, maleNew)}`);
 for (const r of rows.filter((r) => r.ok)) {
-  console.log(`\n${r.label}:`);
+  console.log(`
+${r.label}:`);
   r.week.forEach((d, i) => console.log(`  Day ${i + 1}: ${d}`));
 }

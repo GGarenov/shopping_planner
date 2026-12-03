@@ -84,6 +84,20 @@ export interface PlanProfile {
   slots?: Slot[];
   /** Max uses of one recipe per week (default 4; never twice a day). */
   max_repeats?: number;
+  /** Max uses of one recipe per week in one slot (default: breakfast 2, so at least 4 different breakfasts). */
+  max_repeats_per_slot?: Partial<Record<Slot, number>>;
+  /** Breakfasts: eggs = at least 4 egg breakfasts a week; mixed = at least 3 egg and 2 other; sweet / none = no rule.
+   *  Scaled to `days`. Skipped when the diet or exclusions leave no egg breakfasts. */
+  breakfast_style?: BreakfastStyle | null;
+  /** economical = cheapest plan; balanced (default) = pays a little for variety (see VARIETY below). */
+  shopping_style?: ShoppingStyle;
+  /** Seed for the small random cost per recipe that makes repeated plans and different people differ. The same seed
+   *  gives the same plan. Without a seed: no randomness (scripts, tests). */
+  variety_seed?: number | null;
+  /** Per-slot candidate counts (default: breakfast 10, others `candidates_per_slot`). */
+  candidates_by_slot?: Partial<Record<Slot, number>>;
+  /** Overrides the shopping style's VARIETY values (tuning). */
+  variety?: Partial<{ noise: number; repeat: number; avoid: number }>;
   max_desserts_per_week?: number;
   /** Recipes to steer away from (e.g. the previous plan's), so "new plan" gives a different week. */
   avoid_recipes?: string[];
@@ -112,6 +126,40 @@ export interface PlanProfile {
 }
 
 export type Slot = "breakfast" | "lunch" | "dinner" | "snack";
+export type BreakfastStyle = "eggs" | "mixed" | "sweet";
+export type ShoppingStyle = "economical" | "balanced";
+type RuleLevel = 2 | 1 | 0;
+
+/** Stage-1 cost terms per shopping style, in EUR (they steer the choice; they are not money and not in the budget).
+ *  - noise: up to this much per use of a recipe, random per recipe from `variety_seed`: plans differ between runs and
+ *    people instead of always being the single cheapest combination.
+ *  - repeat: per use of a recipe beyond its first in the week: more different meals.
+ *  - avoid: per use of a recipe from the previous plan ("new plan").
+ *  Tuned with `npm run plan:variety` (agents/plan_update_baseline.md). */
+export const VARIETY: Record<ShoppingStyle, { noise: number; repeat: number; avoid: number }> = {
+  economical: { noise: 0.15, repeat: 0, avoid: 0.6 },
+  balanced: { noise: 0.5, repeat: 0.1, avoid: 1.0 },
+};
+
+/** Small seeded random generator (mulberry32): the same seed gives the same numbers. */
+export function seededRandom(seed: number): () => number {
+  let a = seed >>> 0;
+  return () => {
+    a = (a + 0x6d2b79f5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+/** Minimum egg / other breakfasts per week for a breakfast style, scaled to the number of days. */
+export function breakfastRule(style: BreakfastStyle | null | undefined, days: number): { eggs: number; other: number } {
+  const scale = (n: number) => Math.ceil((n * days) / 7);
+  if (style === "eggs") return { eggs: scale(4), other: 0 };
+  if (style === "mixed") return { eggs: scale(3), other: scale(2) };
+  return { eggs: 0, other: 0 };
+}
 
 export interface PlanItem {
   id: string;
@@ -160,6 +208,13 @@ export interface PlanOutput {
     stage1: { status: string; seconds: number };
     stage2: { status: string; seconds: number; kcal_window_widened_by: number };
     total_seconds: number;
+    /** The seed and style this plan was made with (same seed + same data = same plan). */
+    variety_seed?: number | null;
+    shopping_style?: ShoppingStyle;
+    /** true when the variety rules made a plan impossible and were relaxed for this plan. */
+    variety_relaxed?: boolean;
+    /** true when the plan with the variety settings did not fit the budget and this is the cheapest plan instead. */
+    budget_fallback?: boolean;
   };
   pantry: string[];
   plan: PlanDay[];
@@ -286,7 +341,40 @@ interface UsableRecipe extends Recipe {
   _score?: number;
 }
 
+/** The planner as before the variety rules: the cheapest plan (economical, no randomness, no breakfast rules). */
+export const CHEAPEST: Partial<PlanProfile> = {
+  shopping_style: "economical",
+  variety_seed: null,
+  breakfast_style: null,
+  max_repeats_per_slot: {},
+};
+
+/**
+ * Makes the weekly plan. The budget comes before variety: when the plan with the user's variety settings does not fit
+ * (variety means more ingredients, each bought as a whole pack: a 50 kg woman's week went from 53 to 79 EUR with some
+ * seeds), the cheapest plan is tried before saying "budget too low". That plan has `solver.budget_fallback`.
+ */
 export async function generatePlan(input: PlanInput, now: () => number = Date.now): Promise<PlanResult> {
+  const { profile } = input;
+  const varied =
+    (profile.shopping_style ?? "balanced") !== "economical" ||
+    profile.variety_seed != null ||
+    !!profile.breakfast_style ||
+    !(profile.max_repeats_per_slot && Object.keys(profile.max_repeats_per_slot).length === 0);
+  if (!varied) return generatePlanOnce(input, now);
+  const t0 = now();
+  const deadline = profile.deadline_s ?? 40;
+  const first = await generatePlanOnce({ ...input, profile: { ...profile, diagnose: false } }, now);
+  if (first.ok || first.reason === "no_recipes") return first;
+  const left = Math.max(5, deadline - (now() - t0) / 1000);
+  const res = await generatePlanOnce({ ...input, profile: { ...profile, ...CHEAPEST, deadline_s: left } }, now);
+  const log = [...first.log, `With the variety settings: ${first.reason}. Trying the cheapest plan.`, ...res.log];
+  if (!res.ok) return { ...res, log };
+  res.output.solver.budget_fallback = true;
+  return { ...res, log };
+}
+
+async function generatePlanOnce(input: PlanInput, now: () => number = Date.now): Promise<PlanResult> {
   const t00 = now();
   const log: string[] = [];
   const { profile } = input;
@@ -368,18 +456,38 @@ export async function generatePlan(input: PlanInput, now: () => number = Date.no
   const K = profile.candidates_per_slot ?? 6;
   const slots: Slot[] = profile.slots ?? ["breakfast", "lunch", "dinner", "snack"];
   const days = profile.days ?? 7;
+  const style: ShoppingStyle = profile.shopping_style ?? "balanced";
+  const variety = { ...VARIETY[style], ...profile.variety };
+  const perSlotMax: Partial<Record<Slot, number>> = profile.max_repeats_per_slot ?? { breakfast: 2 };
+  const bRule = breakfastRule(profile.breakfast_style, days);
+  const isEgg = (r: Recipe) => r.protein === "eggs";
   const candidates = {} as Record<Slot, UsableRecipe[]>;
   for (const s of slots) {
     const pool = usable.filter((r) => r.meal_types.some((m) => SLOT_TYPES[s].includes(m))).sort((a, b) => a._score! - b._score!);
-    const pick = new Set(pool.filter((r) => !r.treat).slice(0, K));
+    const k = profile.candidates_by_slot?.[s] ?? (s === "breakfast" ? Math.max(K, 10) : K);
+    const pick = new Set(pool.filter((r) => !r.treat).slice(0, k));
+    if (s === "breakfast") {
+      // Enough egg and other breakfasts for the breakfast rule and the per-slot limit, even when oats are cheaper.
+      const need = (n: number) => Math.max(3, Math.ceil(n / (perSlotMax.breakfast ?? 7)) + 1);
+      pool
+        .filter((r) => !r.treat && isEgg(r))
+        .slice(0, need(bRule.eggs))
+        .forEach((r) => pick.add(r));
+      pool
+        .filter((r) => !r.treat && !isEgg(r))
+        .slice(0, need(bRule.other))
+        .forEach((r) => pick.add(r));
+    }
     if (s === "lunch" || s === "dinner") {
       pool
         .filter((r) => FISH.has(r.protein ?? ""))
         .slice(0, 3)
         .forEach((r) => pick.add(r));
-      for (const g of MAIN_PROTEINS)
+      // The 2 cheapest of every protein group, meat-free ones included: without legumes, eggs, dairy and tofu here a
+      // vegetarian with a high protein target had only 6 candidates and no plan (2026-12-03).
+      for (const g of new Set(pool.map((r) => r.protein ?? "")))
         pool
-          .filter((r) => r.protein === g)
+          .filter((r) => (r.protein ?? "") === g)
           .slice(0, 2)
           .forEach((r) => pick.add(r));
     }
@@ -491,7 +599,17 @@ export async function generatePlan(input: PlanInput, now: () => number = Date.no
   );
 
   // ---------- 5. stage 1: choose meals ----------
-  function buildStage1(costPerG: Map<string, number>, pools: Record<Slot, UsableRecipe[]>, budgetFactor = 1) {
+  // Random cost per recipe from the seed (none without a seed), so plans differ between runs and people.
+  const noise = new Map<string, number>();
+  if (profile.variety_seed != null) {
+    const rnd = seededRandom(profile.variety_seed);
+    for (const r of [...usable].sort((a, b) => a.id.localeCompare(b.id))) noise.set(r.id, rnd() * variety.noise);
+  }
+  /** Variety rules by level (lower levels are fallbacks when the rules make a plan impossible, e.g. a vegetarian man
+   *  with 162 g protein a day, who needs the few high-protein dishes more often):
+   *  2 = all rules; 1 = no breakfast rules and max_repeats + 1; 0 = only "never twice a day". */
+  function buildStage1(costPerG: Map<string, number>, pools: Record<Slot, UsableRecipe[]>, budgetFactor = 1, level: RuleLevel = 2) {
+    const strict = level === 2;
     for (const r of usable) for (const it of r.items) delete it._vars;
     const m1 = newModel();
     const s1 = addMeals(m1, (_d, s) => pools[s], false);
@@ -522,16 +640,44 @@ export async function generatePlan(input: PlanInput, now: () => number = Date.no
     for (const [, list] of uses) {
       // Up to 4 uses a week (never twice a day): fewer distinct recipes = fewer half-used packs. With 2, most
       // realistic budgets got no plan (2026-11-23: male €98 → €68 checkout for the same targets).
-      m1.add(
-        list.map((v) => term(1, v.name)),
-        "<=",
-        profile.max_repeats ?? 4,
-      );
+      if (level > 0)
+        m1.add(
+          list.map((v) => term(1, v.name)),
+          "<=",
+          (profile.max_repeats ?? 4) + (level === 1 ? 1 : 0),
+        );
       for (let d = 0; d < days; d++)
         m1.add(
           list.filter((v) => v.d === d).map((v) => term(1, v.name)),
           "<=",
           1,
+        );
+      // Per-slot limit (breakfast 2×: at least 4 different breakfasts a week).
+      if (strict)
+        for (const [s, max] of Object.entries(perSlotMax) as [Slot, number][])
+          m1.add(
+            list.filter((v) => v.s === s).map((v) => term(1, v.name)),
+            "<=",
+            max,
+          );
+    }
+    // Breakfast style: at least N egg / other breakfasts (only as many as the candidates can give).
+    if (strict && slots.includes("breakfast")) {
+      const bx = s1.X.filter((v) => v.s === "breakfast");
+      const cap = (list: XVar[]) => new Set(list.map((v) => v.r.id)).size * (perSlotMax.breakfast ?? days);
+      const eggs = bx.filter((v) => isEgg(v.r));
+      const other = bx.filter((v) => !isEgg(v.r));
+      if (bRule.eggs)
+        m1.add(
+          eggs.map((v) => term(1, v.name)),
+          ">=",
+          Math.min(bRule.eggs, cap(eggs)),
+        );
+      if (bRule.other)
+        m1.add(
+          other.map((v) => term(1, v.name)),
+          ">=",
+          Math.min(bRule.other, cap(other)),
         );
     }
     m1.add(
@@ -547,9 +693,20 @@ export async function generatePlan(input: PlanInput, now: () => number = Date.no
             "<=",
             1,
           );
-    // Soft "something new": a small cost per use of an avoided recipe (added after the budget row, so it is not money).
+    // Variety costs (added after the budget row, so they are not money): "new plan", random per recipe, repeats.
     const avoid = new Set(profile.avoid_recipes ?? []);
-    if (avoid.size) for (const v of s1.X) if (avoid.has(v.r.id)) m1.obj.push(term(profile.avoid_penalty_eur ?? 0.4, v.name));
+    const avoidEur = profile.avoid_penalty_eur ?? variety.avoid;
+    for (const v of s1.X) {
+      const extra = (avoid.has(v.r.id) ? avoidEur : 0) + (noise.get(v.r.id) ?? 0);
+      if (extra > 0) m1.obj.push(term(extra, v.name));
+    }
+    if (variety.repeat > 0)
+      for (const list of uses.values()) {
+        if (list.length < 2) continue;
+        const e = `e_${rIndex.get(list[0]!.r)}`; // uses beyond the first: e >= uses - 1, e >= 0
+        m1.add([term(1, e), ...list.map((v) => term(-1, v.name))], ">=", -1);
+        m1.obj.push(term(variety.repeat, e));
+      }
     const minFish = profile.min_fish_per_week ?? 1;
     if (minFish > 0)
       m1.add(
@@ -765,10 +922,25 @@ export async function generatePlan(input: PlanInput, now: () => number = Date.no
     }
     return pools;
   }
+  function solveStage1(pools: Record<Slot, UsableRecipe[]>, budgetFactor: number, ruleLevel: RuleLevel) {
+    const built = buildStage1(costPerG, pools, budgetFactor, ruleLevel);
+    return { ...built, r1: solve(built.m1, stage1Opts) };
+  }
+
+  // The variety rules are relaxed (for this plan only) when they make it impossible: a plan with fewer rules beats no
+  // plan. Level 1 is tried only after a proven "infeasible"; level 0 after any failure of level 1.
+  let level: RuleLevel = 2;
   for (let round = 1; round <= rounds; round++) {
     if (round > 1 && !bestChosen) break;
-    const { m1, s1, weekly } = buildStage1(costPerG, round === 1 ? candidates : refinedPools(), round === 1 ? 1 : 1.15);
-    const r1 = solve(m1, stage1Opts);
+    let { s1, weekly, r1 } = solveStage1(round === 1 ? candidates : refinedPools(), round === 1 ? 1 : 1.15, level);
+    if (!r1.ok && round === 1 && r1.status === "Infeasible") {
+      for (const next of [1, 0] as const) {
+        level = next;
+        log.push(`Round 1: stage 1 ${r1.status} — trying with fewer variety rules (level ${level})`);
+        ({ s1, weekly, r1 } = solveStage1(candidates, 1, level));
+        if (r1.ok) break;
+      }
+    }
     if (!r1.ok) {
       log.push(`Round ${round}: stage 1 found no plan (${r1.status})`);
       if (round === 1) {
@@ -818,10 +990,16 @@ export async function generatePlan(input: PlanInput, now: () => number = Date.no
     let chosen = firstChosen;
     let diagnoseStage1: { status: string; seconds: number } | null = firstStage1;
     if (stage1Failed) {
-      const { m1, s1 } = buildStage1(costPerG, candidates, Infinity); // same, without the budget estimate
-      const r1 = solve(m1, stage1Opts);
-      diagnoseStage1 = { status: r1.status, seconds: r1.s };
+      let { m1, s1 } = buildStage1(costPerG, candidates, Infinity, level); // same, without the budget estimate
+      let r1 = solve(m1, stage1Opts);
       log.push(`Diagnose: stage 1 without budget ${r1.status} ${r1.s.toFixed(1)} s`);
+      while (!r1.ok && level > 0 && (level === 1 || r1.status === "Infeasible")) {
+        level = (level - 1) as RuleLevel;
+        ({ m1, s1 } = buildStage1(costPerG, candidates, Infinity, level));
+        r1 = solve(m1, stage1Opts);
+        log.push(`Diagnose: stage 1 without budget, variety rules level ${level}: ${r1.status} ${r1.s.toFixed(1)} s`);
+      }
+      diagnoseStage1 = { status: r1.status, seconds: r1.s };
       // Only a proven "infeasible" means the recipes can't do it; running out of time is not the user's problem.
       if (!r1.ok)
         return r1.status === "Infeasible"
@@ -859,6 +1037,9 @@ export async function generatePlan(input: PlanInput, now: () => number = Date.no
       stage1: best.stage1,
       stage2: { status: best.status, seconds: best.seconds, kcal_window_widened_by: best.tol },
       total_seconds: totalS,
+      variety_seed: profile.variety_seed ?? null,
+      shopping_style: style,
+      ...(level < 2 ? { variety_relaxed: true } : {}),
     },
     pantry: [...pantry],
     plan: best.plan,

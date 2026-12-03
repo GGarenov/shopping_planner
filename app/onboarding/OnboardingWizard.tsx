@@ -7,13 +7,17 @@ import type { Activity, Goal, Sex } from "@/lib/planner/targets";
 import {
   ACTIVITY_OPTIONS,
   ALLERGEN_OPTIONS,
+  BREAKFAST_OPTIONS,
   DIET_OPTIONS,
   EXCLUDE_OPTIONS,
   GOAL_OPTIONS,
   PANTRY_OPTIONS,
   SEX_OPTIONS,
+  SHOPPING_OPTIONS,
   dietKey,
+  type BreakfastStyle,
   type Diet,
+  type ShoppingStyle,
 } from "@/lib/profile/options";
 import { errorKey, profileInputSchema, type ErrorKey } from "@/lib/profile/schema";
 import { BudgetField, Chips, Choice, NumberField } from "@/components/form/fields";
@@ -35,6 +39,8 @@ export interface WizardValues {
   exclude_tags: string[];
   allergens: string[];
   pantry: string[];
+  breakfast_style: BreakfastStyle;
+  shopping_style: ShoppingStyle;
   consent: boolean;
 }
 
@@ -54,6 +60,7 @@ const STEPS: Step[] = [
   { key: "goal", fields: ["goal"] },
   { key: "budget", hint: true, fields: ["budget_eur"] },
   { key: "diet", fields: ["diet"] },
+  { key: "style", hint: true, fields: ["breakfast_style", "shopping_style"] },
   { key: "exclude", hint: true, fields: ["exclude_tags", "allergens"] },
   { key: "pantry", hint: true, fields: ["pantry"] },
   { key: "consent", fields: ["consent"] },
@@ -270,6 +277,35 @@ function StepBody({
     case 6:
       return (
         <>
+          <h2 className="font-semibold">{t("breakfast")}</h2>
+          <div role="radiogroup" aria-label={t("breakfast")} className="flex flex-col gap-3">
+            {BREAKFAST_OPTIONS.map((o) => (
+              <Choice
+                key={o.value}
+                checked={values.breakfast_style === o.value}
+                onClick={() => set("breakfast_style", o.value)}
+                label={to(`breakfast.${o.value}.label`)}
+                sub={to(`breakfast.${o.value}.hint`)}
+              />
+            ))}
+          </div>
+          <h2 className="mt-2 font-semibold">{t("shopping")}</h2>
+          <div role="radiogroup" aria-label={t("shopping")} className="flex flex-col gap-3">
+            {SHOPPING_OPTIONS.map((o) => (
+              <Choice
+                key={o.value}
+                checked={values.shopping_style === o.value}
+                onClick={() => set("shopping_style", o.value)}
+                label={to(`shopping.${o.value}.label`)}
+                sub={to(`shopping.${o.value}.hint`)}
+              />
+            ))}
+          </div>
+        </>
+      );
+    case 7:
+      return (
+        <>
           <h2 className="font-semibold">{t("dontEat")}</h2>
           <Chips
             options={chips(EXCLUDE_OPTIONS, "exclude")}
@@ -285,7 +321,7 @@ function StepBody({
           <p className="text-sm text-subtle">{t("allergyNote")}</p>
         </>
       );
-    case 7:
+    case 8:
       return (
         <Chips
           options={chips(PANTRY_OPTIONS, "pantry")}
@@ -293,7 +329,7 @@ function StepBody({
           onToggle={(v) => set("pantry", toggle(values.pantry, v))}
         />
       );
-    case 8:
+    case 9:
       return (
         <>
           {/* Just the checkbox (docs/notes/issues.md, 3); what we keep and why stays one tap away (GDPR). */}

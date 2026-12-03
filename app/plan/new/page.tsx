@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { getLocale, getTranslations } from "next-intl/server";
 import { requireCompleteProfile } from "@/lib/profile/load";
+import { planStyles } from "@/lib/profile/options";
 import { teaserRecipes } from "@/lib/recipes/teaser";
 import { PlanSettingsForm, type SettingsValues } from "./PlanSettingsForm";
 
@@ -24,6 +25,7 @@ export default async function NewPlanPage() {
     exclude_tags: p.exclude_tags,
     allergens: p.allergens,
     pantry: p.pantry,
+    ...planStyles(p.options),
     manual: !!o,
     kcal_min: o ? String(o.kcal_min) : "",
     kcal_max: o ? String(o.kcal_max) : "",

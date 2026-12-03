@@ -9,6 +9,7 @@ import { resolveTargets } from "@/lib/planner/targets";
 import { generatePlan, NO_RECIPES_MESSAGE_BG, type PlanDay, type PlanResult } from "@/lib/planner/plan";
 import { loadPlannerData } from "@/lib/planner/load";
 import { planWeekStart } from "@/lib/planner/week";
+import { planStyles } from "@/lib/profile/options";
 import { isComplete, type ProfileRow } from "@/lib/profile/schema";
 import { createClient } from "@/lib/supabase/server";
 
@@ -96,6 +97,10 @@ export const POST = apiHandler("POST /api/plan", async ({ log }) => {
     pantry: profile.pantry,
     targets_override: targets,
     avoid_recipes: avoid,
+    ...planStyles(profile.options),
+    // A new random seed for every plan: different weeks for different people and for each "new plan". Saved in
+    // plans.solver, so a plan can be made again.
+    variety_seed: Math.floor(Math.random() * 2 ** 31),
     // Stage 1 (choosing meals) needs ~6 s on a laptop and found no plan in time on the server (2026-11-24): the
     // budgeted run failed, and the user was told "budget too low". The deadlines below still cap the whole run.
     stage1_time_limit_s: 12,
@@ -151,5 +156,11 @@ export const POST = apiHandler("POST /api/plan", async ({ log }) => {
     total_s: (Date.now() - t0) / 1000,
     checkout: out.checkout_eur,
   });
-  return NextResponse.json({ id: saved.id, seconds: (Date.now() - t0) / 1000, varied: avoid.length ? varied : null });
+  return NextResponse.json({
+    id: saved.id,
+    seconds: (Date.now() - t0) / 1000,
+    varied: avoid.length ? varied : null,
+    // the varied plan did not fit the budget: this is the cheapest plan (the planner's budget fallback)
+    cheapest: !!out.solver.budget_fallback,
+  });
 });

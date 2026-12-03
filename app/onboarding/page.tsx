@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { getLocale, getTranslations } from "next-intl/server";
 import { getOptionalUserAndProfile } from "@/lib/profile/load";
-import { DEFAULT_PANTRY } from "@/lib/profile/options";
+import { DEFAULT_PANTRY, planStyles } from "@/lib/profile/options";
 import { isComplete } from "@/lib/profile/schema";
 import { teaserRecipes } from "@/lib/recipes/teaser";
 import { OnboardingWizard, type WizardValues } from "./OnboardingWizard";
@@ -27,6 +27,7 @@ export default async function OnboardingPage() {
     exclude_tags: profile?.exclude_tags ?? [],
     allergens: profile?.allergens ?? [],
     pantry: profile ? profile.pantry : DEFAULT_PANTRY,
+    ...planStyles(profile?.options),
     consent: !!profile?.options?.consent_at,
   };
 

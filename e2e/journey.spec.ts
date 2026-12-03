@@ -49,7 +49,7 @@ test("a new user goes from sign-up to a shopping list, then deletes the account"
     await expect(page).toHaveURL(/\/onboarding$/);
   });
 
-  await test.step("onboarding: nine short steps, with validation", async () => {
+  await test.step("onboarding: ten short steps, with validation", async () => {
     await expectAccessible(page, "onboarding");
     await page.getByRole("radio", { name: bg.options.sex.female }).click();
     await next();
@@ -66,6 +66,12 @@ test("a new user goes from sign-up to a shopping list, then deletes the account"
     await page.getByRole("radio", { name: "100 €" }).click();
     await next();
     await page.getByRole("radio", { name: bg.options.diet.none }).click();
+    await next();
+    await expect(page.getByRole("radio", { name: new RegExp(`^${bg.options.breakfast.mixed.label}`) })).toHaveAttribute(
+      "aria-checked",
+      "true",
+    );
+    await page.getByRole("radio", { name: new RegExp(`^${bg.options.breakfast.eggs.label}`) }).click();
     await next();
     await page.getByRole("button", { name: bg.options.exclude.pork }).click();
     await expect(page.getByRole("button", { name: bg.options.exclude.pork })).toHaveAttribute("aria-pressed", "true");

@@ -44,6 +44,7 @@ test("a guest goes from the start page to a plan without an account, then delete
     await next();
     await page.getByRole("radio", { name: bg.options.diet.none }).click();
     await next();
+    await next(); // breakfasts and shopping: keep the defaults
     await next(); // exclusions: none
     await next(); // pantry: keep the defaults
     // Only the checkbox shows; the details (with the 3-day note for guests) open on a tap.

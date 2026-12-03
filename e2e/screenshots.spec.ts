@@ -49,6 +49,7 @@ test("README screenshots", async ({ page }) => {
   await next();
   await page.getByRole("radio", { name: en.options.diet.none }).click();
   await next();
+  await next(); // breakfasts and shopping: keep the defaults
   await next();
   await next();
   await page.getByRole("checkbox", { name: en.onboarding.consentCheckbox }).check();

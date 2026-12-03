@@ -14,9 +14,15 @@ export async function saveProfile(input: unknown): Promise<SaveProfileResult> {
   if (!parsed.success) return { error: t(errorKey(parsed.error.issues[0]?.message)) };
 
   const { supabase, user, profile } = await getUserAndProfile();
-  const fields: Omit<typeof parsed.data, "consent"> & { consent?: true } = { ...parsed.data };
-  delete fields.consent; // consent is stored as options.consent_at, not a column
-  const options = { ...(profile?.options ?? {}), consent_at: profile?.options?.consent_at ?? new Date().toISOString() };
+  // consent and the two plan styles are stored in options, not columns
+  const { consent: _consent, breakfast_style, shopping_style, ...fields } = parsed.data;
+  void _consent;
+  const options = {
+    ...(profile?.options ?? {}),
+    consent_at: profile?.options?.consent_at ?? new Date().toISOString(),
+    breakfast_style,
+    shopping_style,
+  };
 
   const { error } = await supabase.from("profiles").upsert({ user_id: user.id, ...fields, options }, { onConflict: "user_id" });
   if (error) {

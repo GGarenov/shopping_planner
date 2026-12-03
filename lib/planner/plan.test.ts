@@ -3,10 +3,12 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 import { beforeAll, describe, expect, it } from "vitest";
 import {
+  breakfastRule,
   budgetMessageBg,
   generatePlan,
   NO_RECIPES_MESSAGE_BG,
   pickOffers,
+  seededRandom,
   type PlanInput,
   type PlanOutput,
   type PlanProfile,
@@ -144,4 +146,82 @@ describe("pickOffers", () => {
     expect(picked[0]).toMatchObject({ price: 1, macros: { source: "label" } });
     expect(picked).toHaveLength(2);
   });
+});
+
+describe("variety rules (agents/plan_update.md, Phase 1)", () => {
+  const recipes = new Map(data.recipes.map((r) => [r.id, r]));
+  const ids = (o: PlanOutput) => o.plan.flatMap((d) => d.meals.map((m) => m.recipe_id));
+  const breakfasts = (o: PlanOutput) => o.plan.flatMap((d) => d.meals.filter((m) => m.slot === "breakfast").map((m) => m.recipe_id));
+  const plan = async (extra: Partial<PlanProfile>) => {
+    const res = await generatePlan({ ...data, profile: { ...testProfile, ...extra } });
+    if (!res.ok) throw new Error(`no plan: ${res.reason} — ${res.log.join(" | ")}`);
+    return res.output;
+  };
+
+  it("breakfastRule scales to the number of days", () => {
+    expect(breakfastRule("eggs", 7)).toEqual({ eggs: 4, other: 0 });
+    expect(breakfastRule("mixed", 7)).toEqual({ eggs: 3, other: 2 });
+    expect(breakfastRule("sweet", 7)).toEqual({ eggs: 0, other: 0 });
+    expect(breakfastRule(null, 7)).toEqual({ eggs: 0, other: 0 });
+    expect(breakfastRule("mixed", 3)).toEqual({ eggs: 2, other: 1 });
+  });
+
+  it("seededRandom: the same seed gives the same numbers", () => {
+    const a = seededRandom(42),
+      b = seededRandom(42),
+      c = seededRandom(43);
+    const xs = [a(), a(), a()];
+    expect([b(), b(), b()]).toEqual(xs);
+    expect(c()).not.toBe(xs[0]);
+    for (const x of xs) {
+      expect(x).toBeGreaterThanOrEqual(0);
+      expect(x).toBeLessThan(1);
+    }
+  });
+
+  it("mixed breakfasts: no breakfast more than 2×, at least 3 with eggs and 2 without; the same seed gives the same plan", async () => {
+    const out = await plan({ breakfast_style: "mixed", variety_seed: 7 });
+    const b = breakfasts(out);
+    const counts = new Map<string, number>();
+    for (const id of b) counts.set(id, (counts.get(id) ?? 0) + 1);
+    expect(Math.max(...counts.values())).toBeLessThanOrEqual(2);
+    const eggs = b.filter((id) => recipes.get(id)?.protein === "eggs").length;
+    expect(eggs).toBeGreaterThanOrEqual(3);
+    expect(b.length - eggs).toBeGreaterThanOrEqual(2);
+    expect(out.solver.variety_seed).toBe(7);
+    expect(out.solver.variety_relaxed).toBeUndefined();
+    const again = await plan({ breakfast_style: "mixed", variety_seed: 7 });
+    expect(ids(again)).toEqual(ids(out));
+  }, 180_000);
+
+  it("egg breakfasts: at least 4 a week", async () => {
+    const out = await plan({ breakfast_style: "eggs", variety_seed: 1 });
+    expect(breakfasts(out).filter((id) => recipes.get(id)?.protein === "eggs").length).toBeGreaterThanOrEqual(4);
+  }, 180_000);
+
+  it("budget first: when the varied plan does not fit, the cheapest plan is made instead of 'budget too low'", async () => {
+    // a 50 kg woman, 55 EUR: with this seed the varied week costs ~79 EUR, the cheapest ~53 EUR (2026-12-03 data)
+    const res = await generatePlan({
+      ...data,
+      profile: {
+        ...testProfile,
+        sex: "female",
+        age: 30,
+        height_cm: 165,
+        weight_kg: 50,
+        budget_eur: 55,
+        breakfast_style: "mixed",
+        variety_seed: 5,
+      },
+    });
+    if (!res.ok) throw new Error(`no plan: ${res.reason} — ${res.log.join(" | ")}`);
+    expect(res.output.checkout_eur).toBeLessThanOrEqual(55 * 1.05);
+    expect(res.output.solver.budget_fallback).toBe(true);
+  }, 180_000);
+
+  it("a vegetarian with a high protein target still gets a plan (variety rules dropped), without meat or fish", async () => {
+    const out = await plan({ diet: "vegetarian", breakfast_style: "mixed", variety_seed: 4 });
+    const meat = new Set(["chicken", "turkey", "pork", "beef", "mixed_meat", "fish", "seafood"]);
+    for (const id of ids(out)) expect(meat.has(recipes.get(id)?.protein ?? "")).toBe(false);
+  }, 180_000);
 });

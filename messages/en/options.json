@@ -18,6 +18,15 @@
     "pescatarian": "Pescatarian (fish, no meat)",
     "soon": "Coming soon — we don't have enough vegan recipes yet"
   },
+  "breakfast": {
+    "eggs": { "label": "Mostly eggs", "hint": "At least 4 egg breakfasts a week" },
+    "mixed": { "label": "Mixed", "hint": "Eggs a few times a week, something sweet or dairy on the other days" },
+    "sweet": { "label": "Sweet and dairy", "hint": "Oats, yogurt, cottage cheese" }
+  },
+  "shopping": {
+    "economical": { "label": "Economical", "hint": "The cheapest plan. Meals repeat more often." },
+    "balanced": { "label": "Balanced", "hint": "More variety for a little more money" }
+  },
   "exclude": {
     "pork": "Pork",
     "red_meat": "Red meat",
