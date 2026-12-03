@@ -269,9 +269,11 @@ async function run() {
           categories: p.categories,
           pack_size: p.pack_size,
           sold_by: p.unit === "kg" ? "kg" : "piece",
+          // kept so lib/ebag/catalog.test.ts can rebuild data/ebag_products.json exactly from this file
+          ...(p.quantity_step !== 1 ? { quantity_step: p.quantity_step } : {}),
           price: price.regular,
           promo: price.promo,
-          ...(price.bundle_note ? { bundle_note: price.bundle_note } : {}),
+          ...(price.bundle_note ? { bundle_note: price.bundle_note, bundle: p.prices.bundle_discount_data } : {}),
           available: inStock(p),
           stock: p.stock,
           ingredient_id: links.get(p.id)?.ingredient_id ?? null,

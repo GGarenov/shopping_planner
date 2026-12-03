@@ -251,6 +251,32 @@ interface Offer {
   per_g: number;
   macros: Macros & { source: "label" | "usda" };
 }
+
+/** The products stage 2 may buy for one ingredient: the `n` cheapest per gram, counting the same pack (same price
+ *  and size, e.g. other flavours) once, plus the cheapest pack when it is not among them. Without that, a big
+ *  tub could be the only choice: 2026-12-03 the three cheapest whey offers per gram were 2.27 kg tubs at 73 EUR, so a
+ *  recipe with 30 g whey made the week cost 151 EUR instead of ~70 (31 g sachets at 1.68 EUR were left out).
+ *  Sorted by price per gram, so [0] stays the cheapest per gram. */
+export function pickOffers<T extends { price: number; usable_g: number; per_g: number; macros?: { source: string } }>(
+  list: T[],
+  n: number,
+): T[] {
+  // among equal packs, keep one with eBag label macros
+  const label = (o: T) => (o.macros?.source === "label" ? 0 : 1);
+  const sorted = [...list].sort((a, b) => a.per_g - b.per_g || label(a) - label(b));
+  const seen = new Set<string>();
+  const unique = sorted.filter((o) => {
+    const key = `${o.price}|${o.usable_g}`;
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+  const out = unique.slice(0, n);
+  const smallest = unique.reduce((a, b) => (b.price < a.price ? b : a));
+  if (!out.includes(smallest)) out.push(smallest);
+  return out;
+}
+
 interface UsableItem extends RecipeIngredient {
   ing: Ingredient;
   _vars?: Record<string, GTerm[]>;
@@ -292,7 +318,7 @@ export async function generatePlan(input: PlanInput, now: () => number = Date.no
     if (!offers.has(ing.id)) offers.set(ing.id, []);
     offers.get(ing.id)!.push({ product: p, usable_g: usable, price, per_g: price / usable, macros: offerMacros(p, ing) });
   }
-  for (const [id, list] of offers) offers.set(id, list.sort((a, b) => a.per_g - b.per_g).slice(0, profile.products_per_ingredient ?? 3));
+  for (const [id, list] of offers) offers.set(id, pickOffers(list, profile.products_per_ingredient ?? 3));
   const canGet = (id: string) => pantry.has(id) || offers.has(id);
   const est = (id: string) => {
     const ing = ingredients.get(id)!;

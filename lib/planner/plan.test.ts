@@ -2,7 +2,15 @@
 import { readFileSync } from "node:fs";
 import path from "node:path";
 import { beforeAll, describe, expect, it } from "vitest";
-import { budgetMessageBg, generatePlan, NO_RECIPES_MESSAGE_BG, type PlanInput, type PlanOutput, type PlanProfile } from "./plan";
+import {
+  budgetMessageBg,
+  generatePlan,
+  NO_RECIPES_MESSAGE_BG,
+  pickOffers,
+  type PlanInput,
+  type PlanOutput,
+  type PlanProfile,
+} from "./plan";
 
 const root = path.resolve(__dirname, "../..");
 const read = (rel: string) => JSON.parse(readFileSync(path.join(root, rel), "utf8"));
@@ -94,8 +102,12 @@ describe("generatePlan — no plan possible", () => {
     expect(res.message).toMatch(/^С бюджет 15 € .* около \d+ €/);
   }, 180_000);
 
-  it("not enough recipes for the diet: says so (vegan has no breakfasts yet)", async () => {
-    const res = await generatePlan({ ...data, profile: { ...testProfile, diet: "vegan" } });
+  it("not enough recipes for the diet: says so (vegan without vegan breakfasts)", async () => {
+    // The data has a couple of vegan breakfasts since 2026-12; take them out so no breakfast fits the diet.
+    const recipes = data.recipes.filter(
+      (r) => !((r.diets as string[] | undefined)?.includes("vegan") && r.meal_types.includes("breakfast")),
+    );
+    const res = await generatePlan({ ...data, recipes, profile: { ...testProfile, diet: "vegan" } });
     expect(res.ok).toBe(false);
     if (!res.ok) {
       expect(res.reason).toBe("no_recipes");
@@ -116,4 +128,20 @@ describe("generatePlan — new plan", () => {
     const shared = [...ids(second.output)].filter((id) => prev.has(id)).length;
     expect(shared).toBeLessThan(prev.size);
   }, 180_000);
+});
+
+describe("pickOffers", () => {
+  const o = (price: number, usable_g: number, source = "usda") => ({ price, usable_g, per_g: price / usable_g, macros: { source } });
+
+  it("counts the same pack (other flavours) once and keeps the cheapest pack", () => {
+    const tub = [o(72.97, 2270), o(72.97, 2270), o(72.97, 2270)];
+    const picked = pickOffers([...tub, o(36.49, 1000), o(39.17, 900), o(79.53, 908), o(1.68, 31)], 3);
+    expect(picked.map((p) => p.price)).toEqual([72.97, 36.49, 39.17, 1.68]);
+  });
+
+  it("keeps the cheapest per gram first and prefers label macros among equal packs", () => {
+    const picked = pickOffers([o(2, 100), o(1, 100), o(1, 100, "label")], 3);
+    expect(picked[0]).toMatchObject({ price: 1, macros: { source: "label" } });
+    expect(picked).toHaveLength(2);
+  });
 });

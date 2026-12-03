@@ -13,7 +13,7 @@ import {
   type LinkedProduct,
   type SyncIngredient,
 } from "./catalog";
-import type { ProductDetails } from "./parse";
+import type { ProductDetails, RawPrices } from "./parse";
 
 const read = (f: string) => JSON.parse(readFileSync(path.resolve(__dirname, "../../data", f), "utf8"));
 
@@ -25,7 +25,9 @@ type Saved = {
   categories: number[];
   pack_size: string;
   sold_by: string;
+  quantity_step?: number;
   price: number | null;
+  bundle?: RawPrices["bundle_discount_data"];
   promo: number | null;
   available: boolean;
   stock: number | null;
@@ -41,8 +43,8 @@ for (const p of saved.products)
   catalog.set(p.id, {
     ...p,
     unit: p.sold_by === "kg" ? "kg" : "pcs",
-    quantity_step: 1,
-    prices: { unit_delta: p.price, promo_unit_delta: p.promo },
+    quantity_step: p.quantity_step ?? 1,
+    prices: { unit_delta: p.price, promo_unit_delta: p.promo, bundle_discount_data: p.bundle ?? null },
     is_available: p.available,
   });
 
