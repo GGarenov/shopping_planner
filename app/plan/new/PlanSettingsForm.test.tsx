@@ -96,6 +96,13 @@ describe("PlanSettingsForm («Нов план»)", () => {
     await waitFor(() => expect(savePlanSettings).toHaveBeenCalledWith(expect.objectContaining({ nutrition_mode: "mediterranean" })));
   });
 
+  it("the third shopping style, Quality / Organic, can be chosen and is saved", async () => {
+    const { user } = renderWithIntl(<PlanSettingsForm initial={initial} />);
+    await user.click(screen.getByRole("radio", { name: /Качество \/ Био/ }));
+    await user.click(submit());
+    await waitFor(() => expect(savePlanSettings).toHaveBeenCalledWith(expect.objectContaining({ shopping_style: "quality" })));
+  });
+
   it("manual targets start from the computed values and are sent as manual", async () => {
     const { user } = renderWithIntl(<PlanSettingsForm initial={initial} />);
     const t = computeTargets({ ...body, weight_kg: 52, goal: "lose" });

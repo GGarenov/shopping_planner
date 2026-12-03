@@ -229,6 +229,7 @@ async function run() {
         available: p.available,
         price: p.price?.regular ?? null,
         promo: p.price?.promo ?? null,
+        organic: !!p.organic,
         updated_at: new Date().toISOString(),
       })),
       "ebag_id",

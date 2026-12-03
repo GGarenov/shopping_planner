@@ -8,6 +8,7 @@ import {
   generatePlan,
   MODE_RULES,
   NO_RECIPES_MESSAGE_BG,
+  organicOffers,
   pickOffers,
   RED_MEAT,
   seededRandom,
@@ -271,5 +272,47 @@ describe("nutrition modes (agents/plan_update.md, Phase 2)", () => {
     const meals = out.plan.flatMap((d) => d.meals.filter((x) => x.slot !== "snack"));
     const tagged = meals.filter((x) => recipes.get(x.recipe_id)?.tags?.includes("high_protein")).length;
     expect(tagged / meals.length).toBeGreaterThanOrEqual(0.6);
+  }, 180_000);
+});
+
+describe("shopping style Quality / Organic (agents/plan_update.md, Phase 3)", () => {
+  const offer = (price: number, usable_g: number, organic = false) => ({ price, usable_g, per_g: price / usable_g, product: { organic } });
+
+  it("organicOffers adds the cheapest organic per gram and the cheapest organic pack, if not picked already", () => {
+    const cheap = offer(1, 500);
+    const bioBig = offer(6, 1000, true); // 0.006 per g
+    const bioSmall = offer(4, 400, true); // 0.01 per g, cheaper pack
+    const bioDear = offer(9, 500, true);
+    expect(organicOffers([cheap, bioBig, bioSmall, bioDear], [cheap])).toEqual([bioBig, bioSmall]);
+    expect(organicOffers([cheap, bioBig], [cheap, bioBig])).toEqual([]);
+    expect(organicOffers([cheap], [cheap])).toEqual([]);
+  });
+
+  it("Quality buys organic products where they exist and stays within the budget", async () => {
+    const run = async (shopping_style: "balanced" | "quality") => {
+      const res = await generatePlan({ ...data, profile: { ...testProfile, breakfast_style: "mixed", variety_seed: 1, shopping_style } });
+      if (!res.ok) throw new Error(`no plan: ${res.reason} — ${res.log.join(" | ")}`);
+      return res.output;
+    };
+    const quality = await run("quality");
+    const organic = quality.shopping.filter((s) => s.organic);
+    expect(organic.length).toBeGreaterThanOrEqual(3);
+    expect(quality.checkout_eur).toBeLessThanOrEqual(testProfile.budget_eur);
+    expect(quality.solver.shopping_style).toBe("quality");
+    // every product marked organic in the list is organic in the data
+    const products = new Map(data.products.map((p) => [p.ebag_id, p]));
+    for (const s of organic) expect(products.get(s.ebag_id)?.organic).toBe(true);
+    const balanced = await run("balanced");
+    expect(organic.length).toBeGreaterThan(balanced.shopping.filter((s) => s.organic).length);
+  }, 180_000);
+
+  it("Quality never goes over a tight budget for organic products", async () => {
+    // test profile (96 kg man): a Balanced week costs ~86–88 EUR (seed 1, 2026-12-03 data)
+    const res = await generatePlan({
+      ...data,
+      profile: { ...testProfile, budget_eur: 90, breakfast_style: "mixed", variety_seed: 1, shopping_style: "quality" },
+    });
+    if (!res.ok) throw new Error(`no plan: ${res.reason} — ${res.log.join(" | ")}`);
+    expect(res.output.checkout_eur).toBeLessThanOrEqual(90);
   }, 180_000);
 });

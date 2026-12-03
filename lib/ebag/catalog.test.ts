@@ -7,6 +7,7 @@ import {
   addBrowseItem,
   buildProducts,
   inStock,
+  isOrganic,
   linkProducts,
   pickDetailsTodo,
   type CatalogItem,
@@ -67,6 +68,23 @@ describe("eBag sync steps", () => {
     expect(products.length).toBe(old.length);
     const byId = new Map(products.map((p) => [p.ebag_id, p]));
     for (const o of old) expect(byId.get(o.ebag_id)).toEqual(o);
+  });
+
+  it("organic: an eBag Bio category or Био/Bio as a word in the name", () => {
+    expect(isOrganic("Кисело мляко Олимпус 2%", [1897])).toBe(true); // Био млечни продукти
+    expect(isOrganic("Био краставица", [3])).toBe(true);
+    expect(isOrganic("Овесени ядки BIO 500 г")).toBe(true);
+    expect(isOrganic("Органичен мед 400 г")).toBe(true);
+    expect(isOrganic("Organic Quinoa")).toBe(true);
+    expect(isOrganic("Кисело мляко Биофреш 2%", [2])).toBe(false);
+    expect(isOrganic("Biotin таблетки")).toBe(false);
+    expect(isOrganic("Пилешко филе", [490])).toBe(false);
+  });
+
+  it("the saved data marks organic products (237 of them on 2026-12-03)", () => {
+    const organic = productsDoc.products.filter((p) => p.organic);
+    expect(organic.length).toBeGreaterThan(100);
+    for (const p of productsDoc.products) expect(typeof p.organic, String(p.ebag_id)).toBe("boolean");
   });
 
   it("stock rule: available with quantity 0 is out of stock", () => {

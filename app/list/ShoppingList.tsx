@@ -119,6 +119,7 @@ export function ShoppingList({
                   <div className="flex shrink-0 flex-col items-end gap-1">
                     <span className="font-semibold tabular-nums">{eur(it.cost, locale)}</span>
                     {it.promo && <span className="badge-promo">{t("promo")}</span>}
+                    {it.organic && <span className="badge-organic">{t("organic")}</span>}
                     <a
                       href={it.url}
                       target="_blank"

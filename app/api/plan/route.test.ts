@@ -143,6 +143,13 @@ describe("POST /api/plan", () => {
     expect(p.targets_override?.protein_min).toBe(114);
   });
 
+  it("the Quality / Organic shopping style from profiles.options reaches the planner", async () => {
+    setup({ profileRow: { ...profile, options: { ...profile.options, shopping_style: "quality" } } });
+    generatePlan.mockResolvedValueOnce(ok());
+    await POST();
+    expect(generatePlan.mock.calls[0]![0].profile.shopping_style).toBe("quality");
+  });
+
   it("profiles made before the nutrition mode: vegetarian diet → Vegetarian mode, otherwise Balanced", async () => {
     setup({ profileRow: { ...profile, diet: "vegetarian" } });
     generatePlan.mockResolvedValueOnce(ok());

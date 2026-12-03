@@ -24,6 +24,9 @@ export const CRAWL_CATEGORIES: Record<number, string> = {
   4189: "Био ядки и семена",
 };
 
+// eBag's organic ("Био") categories: a product listed in one of them is organic (products.organic).
+export const ORGANIC_CATEGORIES: number[] = [1881, 1886, 1892, 1897, 1904, 4189];
+
 // Category groups used by ingredients.json "match.categories".
 export const CATEGORY_GROUPS: Record<string, number[]> = {
   fresh: [3, 1886, 1161],

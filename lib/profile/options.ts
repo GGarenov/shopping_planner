@@ -62,6 +62,7 @@ export const BREAKFAST_OPTIONS: { value: BreakfastStyle; label: string; hint: st
 export const SHOPPING_OPTIONS: { value: ShoppingStyle; label: string; hint: string }[] = [
   { value: "economical", label: "Икономично", hint: "Най-евтиният план, по-често едни и същи ястия" },
   { value: "balanced", label: "Баланс", hint: "Повече разнообразие за малко повече пари" },
+  { value: "quality", label: "Качество / Био", hint: "Био продукти, когато eBag ги има, в рамките на бюджета" },
 ];
 
 export const DEFAULT_BREAKFAST: BreakfastStyle = "mixed";

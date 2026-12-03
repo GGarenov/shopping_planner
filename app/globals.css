@@ -93,6 +93,9 @@ body {
   .badge-promo {
     @apply rounded-full bg-promo px-2 py-0.5 text-xs font-extrabold text-promo-fg;
   }
+  .badge-organic {
+    @apply rounded-full bg-accent-soft px-2 py-0.5 text-xs font-extrabold text-accent;
+  }
   .slot-tag {
     @apply self-start rounded-full px-2 py-0.5 text-[11px] font-extrabold tracking-wide uppercase;
   }

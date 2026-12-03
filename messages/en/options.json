@@ -24,7 +24,8 @@
   },
   "shopping": {
     "economical": { "label": "Economical", "hint": "The cheapest plan. Meals repeat more often." },
-    "balanced": { "label": "Balanced", "hint": "More variety for a little more money" }
+    "balanced": { "label": "Balanced", "hint": "More variety for a little more money" },
+    "quality": { "label": "Quality / Organic", "hint": "Organic products when eBag has them, within your budget. Usually costs more." }
   },
   "exclude": {
     "pork": "Pork",

@@ -29,6 +29,7 @@ interface Product {
   available: boolean;
   price?: { regular: number | null; promo: number | null };
   last_seen?: string;
+  organic?: boolean;
 }
 
 const readJson = <T>(rel: string): T => JSON.parse(fs.readFileSync(path.join(ROOT, rel), "utf8")) as T;
@@ -110,6 +111,7 @@ await upsert(
     available: p.available,
     price: p.price?.regular ?? null,
     promo: p.price?.promo ?? null,
+    organic: !!p.organic,
   })),
   "ebag_id",
 );

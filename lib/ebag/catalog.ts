@@ -1,7 +1,7 @@
 // Pure steps of the daily eBag sync (ported 1:1 from the former scripts/sync_ebag.mjs): normalise crawled items,
 // link them to ingredients, pick which product details to fetch, and rebuild the linked product list.
 // I/O (eBag calls, Supabase, files) lives in scripts/sync.ts.
-import { CATEGORY_GROUPS, GLOBAL_EXCLUDE, SYNC } from "./config.ts";
+import { CATEGORY_GROUPS, GLOBAL_EXCLUDE, ORGANIC_CATEGORIES, SYNC } from "./config.ts";
 import {
   buildMatchers,
   parsePack,
@@ -39,6 +39,14 @@ export interface Overrides {
   link?: Record<string, string>;
 }
 
+/** "Био"/"Bio"/"organic" as a whole word (not "Биофреш" or "Biotin"). */
+const ORGANIC_NAME = /(^|[^\p{L}])(био|bio|органич\p{L}*|organic)(?=[^\p{L}]|$)/iu;
+
+/** Organic product: listed in one of eBag's Bio categories, or "Био"/"Bio" in the name (eBag also sells organic
+ *  products outside those categories, e.g. "Био краставица" under fruit and vegetables). */
+export const isOrganic = (name: string, categories: number[] = []): boolean =>
+  categories.some((c) => ORGANIC_CATEGORIES.includes(c)) || ORGANIC_NAME.test(name);
+
 /** A row of data/ebag_products.json / products.data. */
 export interface LinkedProduct {
   ebag_id: number;
@@ -55,6 +63,8 @@ export interface LinkedProduct {
   price: ReturnType<typeof parsePrices>;
   label: Record<string, unknown> | null;
   may_contain?: string[];
+  /** Organic (isOrganic): the Quality shopping style prefers these. */
+  organic?: boolean;
   needs_review: boolean;
   review_reasons?: string[];
   first_seen: string;
@@ -230,6 +240,7 @@ export function buildProducts(args: {
       price: parsePrices(p.prices, pack.grams),
       label: det.label ? { ...det.label, ...(pack.ml ? { basis: "per_100ml" } : {}) } : null,
       ...(det.may_contain_celery ? { may_contain: ["celery"] } : {}),
+      organic: isOrganic(p.name, p.categories),
       needs_review: reasons.length > 0,
       ...(reasons.length ? { review_reasons: reasons } : {}),
       first_seen: old?.first_seen ?? today,
@@ -245,6 +256,7 @@ export function buildProducts(args: {
         stock: p.stock,
         price: parsePrices(p.prices, old.pack?.grams ?? pack.grams),
         label: old.label ?? entry.label,
+        organic: entry.organic,
         first_seen: old.first_seen ?? today,
         last_seen: today,
       };
@@ -256,7 +268,8 @@ export function buildProducts(args: {
   for (const old of args.oldProducts) {
     if (catalog.has(old.ebag_id) || args.excluded.has(old.ebag_id)) continue;
     const lastSeen = old.last_seen ?? args.oldFetched ?? today;
-    if (daysBetween(lastSeen, today) <= SYNC.dropUnseenAfterDays) products.push({ ...old, available: false, last_seen: lastSeen });
+    if (daysBetween(lastSeen, today) <= SYNC.dropUnseenAfterDays)
+      products.push({ ...old, available: false, last_seen: lastSeen, organic: old.organic ?? isOrganic(old.name) });
   }
   products.sort((a, b) => a.ingredient_id.localeCompare(b.ingredient_id) || (a.price.per_kg ?? 1e9) - (b.price.per_kg ?? 1e9));
   return { products, unknownIngredient };

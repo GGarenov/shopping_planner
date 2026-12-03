@@ -64,6 +64,8 @@ export interface Product {
   pack: { label: string; grams: number | null; drained_grams?: number | null };
   price: { regular: number | null; promo: number | null };
   label?: ({ valid?: boolean; basis?: string } & Partial<Record<Macro, number | null>>) | null;
+  /** Organic (sync: eBag Bio category or "Био" in the name). The Quality shopping style prefers these. */
+  organic?: boolean;
 }
 
 export interface PlanProfile {
@@ -92,7 +94,8 @@ export interface PlanProfile {
   breakfast_style?: BreakfastStyle | null;
   /** Recipe rules of the nutrition mode (MODE_RULES); the targets come from computeTargets / targets_override. */
   nutrition_mode?: NutritionMode | null;
-  /** economical = cheapest plan; balanced (default) = pays a little for variety (see VARIETY below). */
+  /** economical = cheapest plan; balanced (default) = pays a little for variety (see VARIETY below); quality = as
+   *  balanced, and organic products where eBag has them, within the budget (ORGANIC_PRICE_WEIGHT). */
   shopping_style?: ShoppingStyle;
   /** Seed for the small random cost per recipe that makes repeated plans and different people differ. The same seed
    *  gives the same plan. Without a seed: no randomness (scripts, tests). */
@@ -135,7 +138,7 @@ export interface PlanProfile {
 
 export type Slot = "breakfast" | "lunch" | "dinner" | "snack";
 export type BreakfastStyle = "eggs" | "mixed" | "sweet";
-export type ShoppingStyle = "economical" | "balanced";
+export type ShoppingStyle = "economical" | "balanced" | "quality";
 type RuleLevel = 2 | 1 | 0;
 
 /** What each nutrition mode changes in the plan (agents/nutrition_modes.md). Numbers are per 7 days.
@@ -163,7 +166,13 @@ export const MODE_RULES: Record<
 export const VARIETY: Record<ShoppingStyle, { noise: number; repeat: number; avoid: number }> = {
   economical: { noise: 0.15, repeat: 0, avoid: 0.6 },
   balanced: { noise: 0.5, repeat: 0.1, avoid: 1.0 },
+  quality: { noise: 0.5, repeat: 0.1, avoid: 1.0 },
 };
+
+/** Quality shopping style: stage 2 counts an organic pack at this share of its price when choosing products, so it
+ *  picks organic when it costs up to 1 / 0.5 = 2× the conventional pack. The budget row uses real prices, so the
+ *  checkout stays within the budget. */
+export const ORGANIC_PRICE_WEIGHT = 0.5;
 
 /** Small seeded random generator (mulberry32): the same seed gives the same numbers. */
 export function seededRandom(seed: number): () => number {
@@ -217,6 +226,8 @@ export interface ShoppingItem {
   usable_g: number;
   eaten_cost: number;
   macros_source: "label" | "usda";
+  /** Organic product (shown as "Био" in the shopping list). Absent in plans made before Phase 3. */
+  organic?: boolean;
   alternatives: { ebag_id: number; name: string; price: number; usable_g: number; unit: "kg" | "pcs" }[];
 }
 
@@ -333,6 +344,16 @@ interface Offer {
   macros: Macros & { source: "label" | "usda" };
 }
 
+/** The organic offers added for the Quality style: the cheapest per gram and the cheapest pack (pickOffers keeps
+ *  only the cheapest per gram, and organic is rarely among them). */
+export function organicOffers<T extends { price: number; per_g: number; product: { organic?: boolean } }>(list: T[], picked: T[]): T[] {
+  const org = list.filter((o) => o.product.organic && !picked.includes(o));
+  if (!org.length) return [];
+  const perG = org.reduce((a, b) => (b.per_g < a.per_g ? b : a));
+  const pack = org.reduce((a, b) => (b.price < a.price ? b : a));
+  return perG === pack ? [perG] : [perG, pack];
+}
+
 /** The products stage 2 may buy for one ingredient: the `n` cheapest per gram, counting the same pack (same price
  *  and size, e.g. other flavours) once, plus the cheapest pack when it is not among them. Without that, a big
  *  tub could be the only choice: 2026-12-03 the three cheapest whey offers per gram were 2.27 kg tubs at 73 EUR, so a
@@ -432,7 +453,11 @@ async function generatePlanOnce(input: PlanInput, now: () => number = Date.now):
     if (!offers.has(ing.id)) offers.set(ing.id, []);
     offers.get(ing.id)!.push({ product: p, usable_g: usable, price, per_g: price / usable, macros: offerMacros(p, ing) });
   }
-  for (const [id, list] of offers) offers.set(id, pickOffers(list, profile.products_per_ingredient ?? 3));
+  const quality = profile.shopping_style === "quality";
+  for (const [id, list] of offers) {
+    const picked = pickOffers(list, profile.products_per_ingredient ?? 3);
+    offers.set(id, quality ? [...picked, ...organicOffers(list, picked)] : picked);
+  }
   const canGet = (id: string) => pantry.has(id) || offers.has(id);
   const est = (id: string) => {
     const ing = ingredients.get(id)!;
@@ -780,7 +805,13 @@ async function generatePlanOnce(input: PlanInput, now: () => number = Date.now):
     iid: string;
     j: number;
   }
-  function stage2(chosen: Map<string, UsableRecipe>, budget = profile.budget_eur, timeLimit = profile.stage2_time_limit_s ?? 10) {
+  /** `organic`: prefer organic products (Quality style); off for the "how much would it cost" diagnosis. */
+  function stage2(
+    chosen: Map<string, UsableRecipe>,
+    budget = profile.budget_eur,
+    timeLimit = profile.stage2_time_limit_s ?? 10,
+    organic = quality,
+  ) {
     let r2!: ReturnType<typeof solve>;
     let U!: Map<string, UVar[]>;
     let B!: BVar[];
@@ -850,7 +881,7 @@ async function generatePlanOnce(input: PlanInput, now: () => number = Date.now):
           B.push({ name: b, offer: o, iid, j });
           m2.generals.push(b);
           m2.bounds.push(` 0 <= ${b} <= 50`);
-          m2.obj.push(term(o.price, b));
+          m2.obj.push(term(o.price * (organic && o.product.organic ? ORGANIC_PRICE_WEIGHT : 1), b));
           const usesT: string[] = [];
           for (let d = 0; d < days; d++) {
             const u = U.get(`${d}|${iid}`)?.find((x) => x.j === j);
@@ -920,6 +951,7 @@ async function generatePlanOnce(input: PlanInput, now: () => number = Date.now):
           usable_g: Math.round(n * o.usable_g),
           eaten_cost: Math.round((usedG / o.usable_g) * o.price * 100) / 100,
           macros_source: o.macros.source,
+          organic: !!p.organic,
           alternatives: offers
             .get(b.iid)!
             .filter((_, j) => j !== b.j)
@@ -1059,7 +1091,7 @@ async function generatePlanOnce(input: PlanInput, now: () => number = Date.now):
       chosen = new Map();
       for (const v of s1.X) if (r1.val(v.name) > 0.5) chosen.set(`${v.d}_${v.s}`, v.r);
     }
-    const free = chosen ? stage2(chosen, Infinity, Math.min(6, profile.stage2_time_limit_s ?? 10)) : null;
+    const free = chosen ? stage2(chosen, Infinity, Math.min(6, profile.stage2_time_limit_s ?? 10), false) : null;
     if (free?.ok) {
       log.push(`Diagnose: cheapest plan found without the budget: ${free.checkout.toFixed(2)} EUR`);
       // The budgeted solves can fail by running out of time (slow server), not only by money. If the plan found
