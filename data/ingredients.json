@@ -2,7 +2,7 @@
   "_about": {
     "description": "Generic ingredients the planner works with. Macros come from USDA FoodData Central and are filled in by scripts/fill_usda_macros.mjs from usda.fdc_id; do not edit per_100g by hand. eBag products link here via ingredient_id in ebag_products.json.",
     "version": 2,
-    "updated": "2026-11-23",
+    "updated": "2026-12-03",
     "macros_basis": "per 100 g edible portion, raw/uncooked unless the USDA description says otherwise",
     "edible_fraction": "share of the bought weight you actually eat (peel, core, shell, bone). edible_fraction_rules override it per product when the product name matches (e.g. fillet = 1.0).",
     "allergens": "EU 14 allergen list: gluten, milk, eggs, fish, crustaceans, molluscs, peanuts, nuts, soy, sesame, celery, mustard, lupin, sulphites",
@@ -7389,6 +7389,286 @@
       },
       "unit_weight_g": 80,
       "unit_weight_note": "One piece of root."
+    },
+    {
+      "id": "lyutenitsa",
+      "name_en": "Lyutenitsa (roasted pepper and tomato relish)",
+      "name_bg": "Лютеница",
+      "aisle": "canned",
+      "per_100g": {
+        "kcal": 85,
+        "protein_g": 1.8,
+        "fat_g": 3.5,
+        "carbs_g": 11,
+        "fiber_g": 2.5,
+        "sugar_g": 7,
+        "sat_fat_g": 0.4,
+        "sodium_mg": 600
+      },
+      "manual_per_100g": {
+        "kcal": 85,
+        "protein_g": 1.8,
+        "fat_g": 3.5,
+        "carbs_g": 11,
+        "fiber_g": 2.5,
+        "sugar_g": 7,
+        "sat_fat_g": 0.4,
+        "sodium_mg": 600
+      },
+      "edible_fraction": 1,
+      "diets": [
+        "vegan",
+        "vegetarian",
+        "pescatarian"
+      ],
+      "tags": [],
+      "allergens": [],
+      "notes": "No USDA equivalent: manual values from typical Bulgarian labels (75-110 kcal/100 g). Prefer the product label.",
+      "match": {
+        "include": [
+          "\\bлютениц"
+        ],
+        "exclude": [
+          "чипс",
+          "крекер",
+          "солет",
+          "\\bсос\\b",
+          "хабанеро",
+          "чипотле",
+          "пикантн",
+          "\\bлюта\\b",
+          "сандвич",
+          "питка"
+        ],
+        "categories": [
+          "staples"
+        ]
+      }
+    },
+    {
+      "id": "filo_pastry",
+      "name_en": "Filo pastry sheets (кори за баница)",
+      "name_bg": "Кори за баница",
+      "aisle": "bakery",
+      "usda": {
+        "fdc_id": 172791,
+        "dataset": "sr_legacy",
+        "description": "Phyllo dough"
+      },
+      "per_100g": {
+        "kcal": 299,
+        "protein_g": 7.1,
+        "fat_g": 6,
+        "carbs_g": 52.6,
+        "fiber_g": 1.9,
+        "sugar_g": 0.18,
+        "sat_fat_g": 1.47,
+        "sodium_mg": 483
+      },
+      "edible_fraction": 1,
+      "diets": [
+        "vegan",
+        "vegetarian",
+        "pescatarian"
+      ],
+      "tags": [
+        "gluten"
+      ],
+      "allergens": [
+        "gluten"
+      ],
+      "match": {
+        "include": [
+          "кори за баница",
+          "точени кори",
+          "фило тесто"
+        ],
+        "exclude": [
+          "без глутен",
+          "микс",
+          "брауни",
+          "курабийк"
+        ],
+        "categories": [
+          "bakery"
+        ]
+      }
+    },
+    {
+      "id": "cream_cheese",
+      "name_en": "Cream cheese, plain",
+      "name_bg": "Крема сирене",
+      "aisle": "dairy",
+      "usda": {
+        "fdc_id": 173418,
+        "dataset": "sr_legacy",
+        "description": "Cheese, cream"
+      },
+      "per_100g": {
+        "kcal": 350,
+        "protein_g": 6.15,
+        "fat_g": 34.44,
+        "carbs_g": 5.52,
+        "fiber_g": 0,
+        "sugar_g": 3.76,
+        "sat_fat_g": 20.21,
+        "sodium_mg": 314
+      },
+      "edible_fraction": 1,
+      "diets": [
+        "vegetarian",
+        "pescatarian",
+        "low_carb"
+      ],
+      "tags": [
+        "dairy"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "notes": "Light and protein versions are leaner; prefer the product label.",
+      "match": {
+        "include": [
+          "крема? сирене"
+        ],
+        "exclude": [
+          "milka",
+          "подправк",
+          "билки",
+          "краставиц",
+          "сьомга",
+          "козе",
+          "розмарин",
+          "папая",
+          "ананас",
+          "паприка",
+          "див лук",
+          "маслини",
+          "шарена сол",
+          "катък",
+          "роле",
+          "пеперони",
+          "чушлета",
+          "веган",
+          "алтернатива",
+          "violife",
+          "kiri",
+          "с йогурт",
+          "чесън"
+        ],
+        "categories": [
+          "dairy"
+        ]
+      }
+    },
+    {
+      "id": "kefir",
+      "name_en": "Kefir, plain",
+      "name_bg": "Кефир",
+      "aisle": "dairy",
+      "usda": {
+        "fdc_id": 170904,
+        "dataset": "sr_legacy",
+        "description": "Kefir, lowfat, plain, LIFEWAY"
+      },
+      "per_100g": {
+        "kcal": 43,
+        "protein_g": 3.79,
+        "fat_g": 1.02,
+        "carbs_g": 4.77,
+        "fiber_g": 0,
+        "sugar_g": 4.61,
+        "sat_fat_g": 0.66,
+        "sodium_mg": 40
+      },
+      "edible_fraction": 1,
+      "density_g_per_ml": 1.03,
+      "diets": [
+        "vegetarian",
+        "pescatarian",
+        "low_carb"
+      ],
+      "tags": [
+        "dairy"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "notes": "USDA lowfat kefir; Bulgarian kefir is 1.5-4 % fat. Prefer the product label.",
+      "match": {
+        "include": [
+          "\\bкефир"
+        ],
+        "exclude": [
+          "ягод",
+          "боровин",
+          "плод",
+          "манго",
+          "кокос",
+          "грейпфрут",
+          "ванил",
+          "козе",
+          "закваска",
+          "зърна",
+          "соев"
+        ],
+        "categories": [
+          "dairy"
+        ]
+      }
+    },
+    {
+      "id": "smoked_salmon",
+      "name_en": "Smoked salmon, sliced",
+      "name_bg": "Пушена сьомга",
+      "aisle": "fish",
+      "usda": {
+        "fdc_id": 173687,
+        "dataset": "sr_legacy",
+        "description": "Fish, salmon, chinook, smoked"
+      },
+      "per_100g": {
+        "kcal": 117,
+        "protein_g": 18.28,
+        "fat_g": 4.32,
+        "carbs_g": 0,
+        "fiber_g": 0,
+        "sugar_g": 0,
+        "sat_fat_g": 0.93,
+        "sodium_mg": 672
+      },
+      "edible_fraction": 1,
+      "diets": [
+        "pescatarian",
+        "low_carb"
+      ],
+      "tags": [
+        "fish"
+      ],
+      "allergens": [
+        "fish"
+      ],
+      "match": {
+        "include": [
+          "пушен\\w* (филе от )?(дива )?сьомга",
+          "филе от пушена сьомга",
+          "сьомга\\w*.*\\bпушен"
+        ],
+        "exclude": [
+          "крема",
+          "паста",
+          "салата",
+          "хайвер",
+          "сандвич",
+          "пастет",
+          "с крем",
+          "суши",
+          "котлет"
+        ],
+        "categories": [
+          "meat_fish"
+        ]
+      }
     }
   ]
 }

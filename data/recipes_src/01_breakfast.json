@@ -256,6 +256,445 @@
         "Поръсете с натрошено сирене и магданоз и сервирайте направо в тигана."
       ],
       "tags": ["high_protein", "one_pan"]
+    },
+    {
+      "id": "barkani_yaitsa_domati_sirene",
+      "name": "Бъркани яйца с домати и сирене",
+      "meal_types": ["breakfast"], "protein": "eggs", "cuisine": "bulgarian",
+      "prep_min": 5, "cook_min": 6,
+      "ingredients": [
+        { "id": "egg", "min_g": 120, "max_g": 240, "step_g": 60 },
+        { "id": "tomato", "min_g": 80, "max_g": 150 },
+        { "id": "feta_cheese", "min_g": 30, "max_g": 60 },
+        { "id": "butter", "g": 5 },
+        { "id": "black_pepper", "g": 0.5 },
+        { "id": "parsley", "g": 3 },
+        { "id": "bread_wholewheat", "min_g": 0, "max_g": 70, "step_g": 35, "note": "за сервиране" }
+      ],
+      "steps": [
+        "Нарежете доматите на кубчета и натрошете сиренето.",
+        "Разтопете маслото в тиган и задушете доматите 2–3 минути, докато пуснат сок и той се изпари.",
+        "Добавете разбитите яйца и сиренето и бъркайте на слаб огън 2–3 минути, докато яйцата се стегнат, но останат сочни.",
+        "Поръсете с черен пипер и нарязан магданоз и сервирайте с филия хляб."
+      ],
+      "tags": ["high_protein", "quick", "one_pan"]
+    },
+    {
+      "id": "barkani_yaitsa_gabi_kashkaval",
+      "name": "Бъркани яйца с гъби и кашкавал",
+      "meal_types": ["breakfast"], "protein": "eggs", "cuisine": "bulgarian",
+      "prep_min": 5, "cook_min": 8,
+      "ingredients": [
+        { "id": "egg", "min_g": 120, "max_g": 240, "step_g": 60 },
+        { "id": "mushrooms", "min_g": 60, "max_g": 120 },
+        { "id": "kashkaval", "min_g": 20, "max_g": 50 },
+        { "id": "onion", "g": 20 },
+        { "id": "olive_oil", "g": 5 },
+        { "id": "salt", "g": 1 },
+        { "id": "black_pepper", "g": 0.5 },
+        { "id": "bread_wholewheat", "min_g": 0, "max_g": 70, "step_g": 35, "note": "за сервиране" }
+      ],
+      "steps": [
+        "Нарежете гъбите на филийки и лука на ситно, настържете кашкавала.",
+        "Запържете лука и гъбите в зехтина 4–5 минути, докато гъбите омекнат и водата им се изпари.",
+        "Изсипете разбитите със солта и пипера яйца и бъркайте на слаб огън 2 минути.",
+        "Добавете кашкавала, разбъркайте още веднъж, докато се разтопи, и сервирайте."
+      ],
+      "tags": ["high_protein", "quick", "one_pan"]
+    },
+    {
+      "id": "parzheni_filiyki_sirene",
+      "name": "Пържени филийки със сирене",
+      "meal_types": ["breakfast"], "protein": "eggs", "cuisine": "bulgarian",
+      "prep_min": 5, "cook_min": 8,
+      "ingredients": [
+        { "id": "bread_white", "min_g": 70, "max_g": 140, "step_g": 35 },
+        { "id": "egg", "min_g": 60, "max_g": 120, "step_g": 60 },
+        { "id": "milk_low_fat", "g": 30 },
+        { "id": "feta_cheese", "min_g": 30, "max_g": 60 },
+        { "id": "sunflower_oil", "g": 10 },
+        { "id": "yogurt_whole", "min_g": 0, "max_g": 150, "note": "за сервиране" }
+      ],
+      "steps": [
+        "Разбийте яйцата с млякото в дълбока чиния.",
+        "Потопете филиите от двете страни, докато поемат сместа.",
+        "Изпържете ги в загрятото олио на среден огън по 2 минути от всяка страна, до златисто.",
+        "Сложете ги за кратко върху кухненска хартия и ги поръсете с натрошеното сирене, докато са още топли.",
+        "Сервирайте с чаша кисело мляко."
+      ],
+      "tags": ["family", "quick"]
+    },
+    {
+      "id": "yaitsa_na_ochi_spanak_sirene",
+      "name": "Яйца на очи със спанак и сирене",
+      "meal_types": ["breakfast"], "protein": "eggs", "cuisine": "bulgarian",
+      "prep_min": 3, "cook_min": 7,
+      "ingredients": [
+        { "id": "egg", "min_g": 120, "max_g": 180, "step_g": 60 },
+        { "id": "spinach_fresh", "min_g": 80, "max_g": 150 },
+        { "id": "feta_cheese", "min_g": 20, "max_g": 50 },
+        { "id": "butter", "g": 5 },
+        { "id": "garlic", "g": 2 },
+        { "id": "black_pepper", "g": 0.5 },
+        { "id": "bread_wholewheat", "min_g": 0, "max_g": 70, "step_g": 35, "note": "за сервиране" }
+      ],
+      "steps": [
+        "Разтопете маслото в тиган и задушете спанака с нарязания чесън 1–2 минути, докато омекне.",
+        "Разпределете спанака по дъното на тигана и направете с лъжица гнезда за яйцата.",
+        "Счупете яйцата в гнездата, поръсете със сиренето и пипера.",
+        "Гответе под капак на слаб огън 4–5 минути, докато белтъците се стегнат, а жълтъците останат меки."
+      ],
+      "tags": ["high_protein", "quick", "one_pan", "low_carb_friendly"]
+    },
+    {
+      "id": "omlet_chushki_kashkaval",
+      "name": "Омлет с печени чушки и кашкавал",
+      "meal_types": ["breakfast", "dinner"], "protein": "eggs", "cuisine": "bulgarian",
+      "prep_min": 5, "cook_min": 8,
+      "ingredients": [
+        { "id": "egg", "min_g": 120, "max_g": 240, "step_g": 60 },
+        { "id": "pepper_sweet", "min_g": 60, "max_g": 120 },
+        { "id": "kashkaval", "min_g": 20, "max_g": 50 },
+        { "id": "onion", "g": 20 },
+        { "id": "sunflower_oil", "g": 5 },
+        { "id": "salt", "g": 1 },
+        { "id": "bread_wholewheat", "min_g": 0, "max_g": 70, "step_g": 35, "note": "за сервиране" }
+      ],
+      "steps": [
+        "Нарежете чушките на ивици и лука на ситно, настържете кашкавала.",
+        "Задушете чушките и лука в олиото 4–5 минути, докато омекнат.",
+        "Залейте с разбитите със солта яйца и гответе на слаб огън под капак 3–4 минути.",
+        "Поръсете с кашкавала, прегънете омлета на две и сервирайте, щом кашкавалът се разтопи."
+      ],
+      "tags": ["high_protein", "quick", "one_pan"]
+    },
+    {
+      "id": "sirene_po_shopski",
+      "name": "Сирене по шопски",
+      "meal_types": ["breakfast", "dinner"], "protein": "dairy", "cuisine": "bulgarian",
+      "prep_min": 10, "cook_min": 20,
+      "ingredients": [
+        { "id": "feta_cheese", "min_g": 60, "max_g": 120 },
+        { "id": "tomato", "min_g": 80, "max_g": 150 },
+        { "id": "pepper_sweet", "min_g": 50, "max_g": 100 },
+        { "id": "egg", "min_g": 60, "max_g": 120, "step_g": 60 },
+        { "id": "butter", "g": 5 },
+        { "id": "parsley", "g": 3 },
+        { "id": "bread_wholewheat", "min_g": 0, "max_g": 70, "step_g": 35, "note": "за сервиране" }
+      ],
+      "steps": [
+        "Загрейте фурната на 200 °C.",
+        "Намажете гювече (или малка огнеупорна купа) с маслото, наредете на пластове натрошеното сирене, нарязаните домати и чушки.",
+        "Покрийте и печете 12–15 минути, докато сиренето започне да се топи.",
+        "Счупете отгоре яйцата и печете непокрито още 5–6 минути, докато белтъкът се стегне.",
+        "Поръсете с магданоз и сервирайте топло с хляб."
+      ],
+      "tags": ["high_protein", "low_carb_friendly"]
+    },
+    {
+      "id": "kartofi_s_yaitsa",
+      "name": "Картофи с яйца на тиган",
+      "meal_types": ["breakfast", "dinner"], "protein": "eggs", "cuisine": "bulgarian",
+      "prep_min": 10, "cook_min": 20,
+      "ingredients": [
+        { "id": "potato", "min_g": 150, "max_g": 300 },
+        { "id": "egg", "min_g": 120, "max_g": 180, "step_g": 60 },
+        { "id": "onion", "g": 30 },
+        { "id": "feta_cheese", "min_g": 0, "max_g": 40 },
+        { "id": "sunflower_oil", "g": 10 },
+        { "id": "paprika", "g": 1 },
+        { "id": "salt", "g": 1.5 },
+        { "id": "parsley", "g": 3 }
+      ],
+      "steps": [
+        "Обелете картофите и ги нарежете на малки кубчета, а лука на ситно.",
+        "Запържете картофите в олиото на среден огън под капак 12–15 минути, като ги обръщате, докато омекнат и се зачервят.",
+        "Добавете лука, солта и червения пипер и гответе още 2 минути.",
+        "Залейте с разбитите яйца и бъркайте 2–3 минути, докато се стегнат.",
+        "Поръсете с натрошено сирене и магданоз."
+      ],
+      "tags": ["family", "one_pan"]
+    },
+    {
+      "id": "yaitsa_tikvichki_sirene",
+      "name": "Яйца с тиквички и сирене",
+      "meal_types": ["breakfast", "dinner"], "protein": "eggs", "cuisine": "bulgarian",
+      "prep_min": 5, "cook_min": 10,
+      "ingredients": [
+        { "id": "zucchini", "min_g": 120, "max_g": 250 },
+        { "id": "egg", "min_g": 120, "max_g": 180, "step_g": 60 },
+        { "id": "feta_cheese", "min_g": 30, "max_g": 50 },
+        { "id": "olive_oil", "g": 5 },
+        { "id": "garlic", "g": 2 },
+        { "id": "dill", "g": 3 },
+        { "id": "bread_wholewheat", "min_g": 0, "max_g": 70, "step_g": 35, "note": "за сервиране" }
+      ],
+      "steps": [
+        "Настържете тиквичките на едро ренде и ги изстискайте леко от сока.",
+        "Задушете ги в зехтина с нарязания чесън 5–6 минути, докато омекнат.",
+        "Добавете разбитите яйца и натрошеното сирене и бъркайте на слаб огън 2–3 минути.",
+        "Поръсете с нарязан копър и сервирайте."
+      ],
+      "tags": ["high_protein", "quick", "one_pan", "low_carb_friendly"]
+    },
+    {
+      "id": "filiya_lyutenitsa_sirene_yaitse",
+      "name": "Филия с лютеница, сирене и варено яйце",
+      "meal_types": ["breakfast"], "protein": "eggs", "cuisine": "bulgarian",
+      "prep_min": 5, "cook_min": 10,
+      "ingredients": [
+        { "id": "bread_wholewheat", "min_g": 35, "max_g": 105, "step_g": 35 },
+        { "id": "lyutenitsa", "min_g": 20, "max_g": 50 },
+        { "id": "feta_cheese", "min_g": 30, "max_g": 60 },
+        { "id": "egg", "min_g": 60, "max_g": 120, "step_g": 60 },
+        { "id": "cucumber", "min_g": 0, "max_g": 80 }
+      ],
+      "steps": [
+        "Сварете яйцата 9–10 минути, охладете ги в студена вода и ги обелете.",
+        "Намажете филиите с лютеницата и поръсете с натрошеното сирене.",
+        "Сервирайте с яйцата, нарязани на половинки, и резенчета краставица."
+      ],
+      "tags": ["quick", "family"]
+    },
+    {
+      "id": "tortila_yaitsa_spanak_sirene",
+      "name": "Тортила с яйца, спанак и сирене",
+      "meal_types": ["breakfast"], "protein": "eggs", "cuisine": "international",
+      "prep_min": 5, "cook_min": 6,
+      "ingredients": [
+        { "id": "tortilla", "min_g": 60, "max_g": 120, "step_g": 60 },
+        { "id": "egg", "min_g": 120, "max_g": 180, "step_g": 60 },
+        { "id": "spinach_fresh", "min_g": 40, "max_g": 80 },
+        { "id": "feta_cheese", "min_g": 20, "max_g": 40 },
+        { "id": "olive_oil", "g": 5 },
+        { "id": "black_pepper", "g": 0.5 }
+      ],
+      "steps": [
+        "Задушете спанака в зехтина за 1 минута.",
+        "Добавете разбитите с пипера яйца и сиренето и бъркайте 2 минути, докато се стегнат.",
+        "Затоплете тортилата на сух тиган по 20–30 секунди от страна.",
+        "Сложете плънката в средата, завийте я на руло и я разрежете наполовина."
+      ],
+      "tags": ["high_protein", "quick"]
+    },
+    {
+      "id": "yaicheni_mafini_zelenchutsi",
+      "name": "Яйчени мъфини със зеленчуци и кашкавал",
+      "meal_types": ["breakfast", "snack"], "protein": "eggs", "cuisine": "fitness",
+      "prep_min": 10, "cook_min": 20, "batch_servings": 3, "keeps_days": 3,
+      "ingredients": [
+        { "id": "egg", "min_g": 120, "max_g": 180, "step_g": 60 },
+        { "id": "pepper_sweet", "min_g": 40, "max_g": 80 },
+        { "id": "spinach_fresh", "min_g": 20, "max_g": 40 },
+        { "id": "kashkaval", "min_g": 20, "max_g": 40 },
+        { "id": "onion", "g": 15 },
+        { "id": "sunflower_oil", "g": 3 },
+        { "id": "salt", "g": 1 }
+      ],
+      "steps": [
+        "Загрейте фурната на 180 °C и намажете форма за мъфини с олиото.",
+        "Нарежете на ситно чушката, спанака и лука, настържете кашкавала.",
+        "Разбийте яйцата със солта, добавете зеленчуците и кашкавала и разбъркайте.",
+        "Разпределете сместа във формичките до 3/4 и печете 18–20 минути, докато се стегнат.",
+        "Изстинали, се пазят в хладилника до 3 дни; затоплете ги за 30 секунди в микровълновата."
+      ],
+      "tags": ["high_protein", "meal_prep", "low_carb_friendly"]
+    },
+    {
+      "id": "palachinki_banan_yaitsa",
+      "name": "Палачинки от банан и яйца",
+      "meal_types": ["breakfast"], "protein": "eggs", "cuisine": "fitness",
+      "prep_min": 5, "cook_min": 10,
+      "ingredients": [
+        { "id": "banana", "min_g": 80, "max_g": 150 },
+        { "id": "egg", "min_g": 120, "max_g": 180, "step_g": 60 },
+        { "id": "oats_rolled", "min_g": 0, "max_g": 30 },
+        { "id": "cinnamon", "g": 1 },
+        { "id": "butter", "g": 3 },
+        { "id": "greek_yogurt", "min_g": 0, "max_g": 150, "note": "за сервиране" },
+        { "id": "honey", "min_g": 0, "max_g": 10 }
+      ],
+      "steps": [
+        "Намачкайте банана с вилица на пюре.",
+        "Добавете яйцата, канелата и по желание овесените ядки и разбъркайте до гладка смес.",
+        "Намажете незалепващ тиган с малко масло и изпечете малки палачинки по 1–2 минути от страна на среден огън.",
+        "Сервирайте с гръцки йогурт и малко мед."
+      ],
+      "tags": ["quick", "sweet", "high_protein"]
+    },
+    {
+      "id": "popara_sirene",
+      "name": "Попара със сирене",
+      "meal_types": ["breakfast"], "protein": "dairy", "cuisine": "bulgarian",
+      "prep_min": 3, "cook_min": 5,
+      "ingredients": [
+        { "id": "bread_white", "min_g": 70, "max_g": 140, "step_g": 35 },
+        { "id": "milk_whole", "min_g": 200, "max_g": 300 },
+        { "id": "feta_cheese", "min_g": 40, "max_g": 80 },
+        { "id": "butter", "g": 10 }
+      ],
+      "steps": [
+        "Натрошете хляба (най-добре от предишния ден) на хапки в дълбока купа.",
+        "Загрейте млякото почти до кипване и го залейте върху хляба.",
+        "Добавете натрошеното сирене и маслото и разбъркайте.",
+        "Оставете 1–2 минути хлябът да поеме млякото и сервирайте топла."
+      ],
+      "tags": ["quick", "family"]
+    },
+    {
+      "id": "banitsa_sirene_izvara",
+      "name": "Баница със сирене и извара",
+      "meal_types": ["breakfast"], "protein": "dairy", "cuisine": "bulgarian",
+      "prep_min": 20, "cook_min": 35, "batch_servings": 6, "keeps_days": 3,
+      "ingredients": [
+        { "id": "filo_pastry", "min_g": 60, "max_g": 90 },
+        { "id": "feta_cheese", "min_g": 40, "max_g": 70 },
+        { "id": "cottage_cheese_lowfat", "min_g": 50, "max_g": 100 },
+        { "id": "egg", "g": 40 },
+        { "id": "yogurt_whole", "g": 40 },
+        { "id": "sunflower_oil", "g": 8 },
+        { "id": "yogurt_low_fat", "min_g": 0, "max_g": 200, "note": "за айрян: разбийте с малко студена вода и щипка сол" }
+      ],
+      "steps": [
+        "Загрейте фурната на 200 °C и намажете тава с малко от олиото.",
+        "Разбъркайте натрошеното сирене, изварата, яйцата и киселото мляко за плънката.",
+        "Подреждайте корите една по една в тавата, като на всяка втора пръскате с олио и разстилате от плънката.",
+        "Намажете най-горната кора с олио, нарежете баницата на парчета и я печете 30–35 минути до златисто.",
+        "Оставете я 10 минути под кърпа да омекне. Сервирайте с айрян; останалата баница се пази в хладилника до 3 дни."
+      ],
+      "tags": ["family", "meal_prep"]
+    },
+    {
+      "id": "tiganitsi_kiselo_mlyako_med",
+      "name": "Тиганици с кисело мляко и мед",
+      "meal_types": ["breakfast"], "protein": "dairy", "cuisine": "bulgarian",
+      "prep_min": 10, "cook_min": 15, "batch_servings": 2, "keeps_days": 1,
+      "ingredients": [
+        { "id": "flour_wheat", "min_g": 50, "max_g": 90 },
+        { "id": "yogurt_whole", "min_g": 80, "max_g": 150 },
+        { "id": "egg", "g": 30 },
+        { "id": "baking_powder", "g": 2 },
+        { "id": "sunflower_oil", "g": 8 },
+        { "id": "honey", "min_g": 10, "max_g": 20 },
+        { "id": "cottage_cheese_lowfat", "min_g": 0, "max_g": 150, "note": "за сервиране" }
+      ],
+      "steps": [
+        "Разбъркайте киселото мляко с яйцето и щипка сол.",
+        "Прибавете брашното, смесено с бакпулвера, и разбъркайте до гъсто тесто без бучки.",
+        "Пържете тиганиците в малко загрято олио, като слагате по 1 супена лъжица тесто, по 1–2 минути от страна до златисто.",
+        "Сервирайте с мед и по желание с извара."
+      ],
+      "tags": ["family", "sweet"]
+    },
+    {
+      "id": "domashno_myusli_kefir_yabalka",
+      "name": "Домашно мюсли с кефир и ябълка",
+      "meal_types": ["breakfast"], "protein": "dairy", "cuisine": "international",
+      "prep_min": 5, "cook_min": 0,
+      "ingredients": [
+        { "id": "oats_rolled", "min_g": 40, "max_g": 80 },
+        { "id": "kefir", "min_g": 200, "max_g": 350 },
+        { "id": "apple", "min_g": 80, "max_g": 150 },
+        { "id": "walnuts", "min_g": 10, "max_g": 25 },
+        { "id": "cinnamon", "g": 1 },
+        { "id": "honey", "min_g": 0, "max_g": 10 }
+      ],
+      "steps": [
+        "Залейте овесените ядки с кефира и оставете 10 минути (или цяла нощ в хладилника) да омекнат.",
+        "Настържете ябълката на едро ренде и я добавете с канелата.",
+        "Поръсете с натрошените орехи и по желание с малко мед."
+      ],
+      "tags": ["no_cook", "quick", "meal_prep"]
+    },
+    {
+      "id": "tost_krema_sirene_syomga",
+      "name": "Тост с крема сирене, краставица и пушена сьомга",
+      "meal_types": ["breakfast"], "protein": "fish", "cuisine": "international",
+      "prep_min": 5, "cook_min": 3,
+      "ingredients": [
+        { "id": "bread_wholewheat", "min_g": 70, "max_g": 105, "step_g": 35 },
+        { "id": "cream_cheese", "min_g": 20, "max_g": 40 },
+        { "id": "smoked_salmon", "min_g": 40, "max_g": 80 },
+        { "id": "cucumber", "min_g": 40, "max_g": 80 },
+        { "id": "dill", "g": 2 },
+        { "id": "lemon", "g": 5 },
+        { "id": "black_pepper", "g": 0.3 }
+      ],
+      "steps": [
+        "Препечете филиите в тостер или на сух тиган.",
+        "Намажете ги с крема сиренето и наредете тънки резенчета краставица.",
+        "Сложете отгоре сьомгата, покапете с лимонов сок и поръсете с копър и черен пипер."
+      ],
+      "tags": ["high_protein", "quick", "omega3"]
+    },
+    {
+      "id": "proteinova_ovesena_kasha_fastacheno_maslo",
+      "name": "Протеинова овесена каша с фъстъчено масло",
+      "meal_types": ["breakfast"], "protein": "dairy", "cuisine": "fitness",
+      "prep_min": 3, "cook_min": 5,
+      "ingredients": [
+        { "id": "oats_rolled", "min_g": 40, "max_g": 80 },
+        { "id": "milk_low_fat", "min_g": 150, "max_g": 250 },
+        { "id": "whey_protein", "min_g": 15, "max_g": 30 },
+        { "id": "peanut_butter", "min_g": 10, "max_g": 20 },
+        { "id": "banana", "min_g": 0, "max_g": 100 }
+      ],
+      "steps": [
+        "Сварете овесените ядки в млякото 3–4 минути на слаб огън, като разбърквате.",
+        "Свалете от котлона, оставете 1 минута да поизстине и вмесете протеина (в гореща каша се пресича).",
+        "Сервирайте с лъжица фъстъчено масло и нарязан банан."
+      ],
+      "tags": ["high_protein", "quick", "sweet"]
+    },
+    {
+      "id": "tofu_skrambal_spanak_domati",
+      "name": "Тофу „бъркани яйца“ със спанак и домати",
+      "meal_types": ["breakfast", "dinner"], "protein": "tofu", "cuisine": "international",
+      "prep_min": 5, "cook_min": 8,
+      "ingredients": [
+        { "id": "tofu", "min_g": 120, "max_g": 220 },
+        { "id": "spinach_fresh", "min_g": 50, "max_g": 100 },
+        { "id": "tomato", "min_g": 60, "max_g": 120 },
+        { "id": "onion", "g": 30 },
+        { "id": "olive_oil", "g": 7 },
+        { "id": "paprika", "g": 1 },
+        { "id": "cumin", "g": 0.5 },
+        { "id": "salt", "g": 1 },
+        { "id": "black_pepper", "g": 0.5 },
+        { "id": "bread_wholewheat", "min_g": 0, "max_g": 70, "step_g": 35, "note": "за сервиране" }
+      ],
+      "steps": [
+        "Отцедете тофуто, подсушете го с кухненска хартия и го натрошете с вилица на дребни парченца.",
+        "Запържете ситно нарязания лук в зехтина 2 минути, добавете тофуто, червения пипер, кимиона, солта и черния пипер.",
+        "Гответе 4–5 минути, като бъркате, докато тофуто леко се зачерви.",
+        "Добавете нарязаните домати и спанака и гответе още 2 минути, докато спанакът омекне."
+      ],
+      "tags": ["high_protein", "quick", "one_pan"]
+    },
+    {
+      "id": "domashen_humus_hlyab_zelenchutsi",
+      "name": "Домашен хумус с пълнозърнест хляб и зеленчуци",
+      "meal_types": ["breakfast", "snack"], "protein": "legumes", "cuisine": "international",
+      "prep_min": 10, "cook_min": 0,
+      "ingredients": [
+        { "id": "chickpeas_canned", "min_g": 80, "max_g": 150 },
+        { "id": "tahini", "min_g": 10, "max_g": 20 },
+        { "id": "lemon", "g": 10 },
+        { "id": "garlic", "g": 2 },
+        { "id": "olive_oil", "g": 5 },
+        { "id": "cumin", "g": 0.5 },
+        { "id": "salt", "g": 1 },
+        { "id": "bread_wholewheat", "min_g": 35, "max_g": 105, "step_g": 35 },
+        { "id": "cucumber", "min_g": 50, "max_g": 100 },
+        { "id": "carrot", "min_g": 40, "max_g": 80 }
+      ],
+      "steps": [
+        "Отцедете нахута, като запазите 2–3 супени лъжици от течността.",
+        "Пасирайте нахута с тахана, лимоновия сок, чесъна, кимиона, солта и толкова от течността, колкото е нужно за гладък крем.",
+        "Сложете хумуса в купичка и полейте със зехтина.",
+        "Сервирайте с филиите хляб и нарязани на пръчици краставица и морков."
+      ],
+      "tags": ["no_cook", "fiber"]
     }
   ]
 }

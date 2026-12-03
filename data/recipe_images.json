@@ -606,5 +606,133 @@
     "site": "1001recepti.com",
     "score": 0.31,
     "fetched": "2026-11-23"
+  },
+  "barkani_yaitsa_domati_sirene": {
+    "file": "/recipes/barkani_yaitsa_domati_sirene-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=3874-burkani-iaica-po-grucki-s-domati-sirene-chesun-i-rigan",
+    "source_title": "Страпацада - бъркани яйца по гръцки с домати, сирене, чесън и риган",
+    "site": "1001recepti.com",
+    "score": 1.07,
+    "fetched": "2026-12-03"
+  },
+  "barkani_yaitsa_gabi_kashkaval": {
+    "file": "/recipes/barkani_yaitsa_gabi_kashkaval-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=100912-burkani-iaica-s-gubi",
+    "source_title": "Бъркани яйца с гъби",
+    "site": "1001recepti.com",
+    "score": 0.9,
+    "fetched": "2026-12-03"
+  },
+  "parzheni_filiyki_sirene": {
+    "file": "/recipes/parzheni_filiyki_sirene-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=2437-purjeni-filiiki-s-voda",
+    "source_title": "Пържени филийки с вода",
+    "site": "1001recepti.com",
+    "score": 1.13,
+    "fetched": "2026-12-03"
+  },
+  "yaitsa_na_ochi_spanak_sirene": {
+    "file": "/recipes/yaitsa_na_ochi_spanak_sirene-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=733-spanacheni-gnezda",
+    "source_title": "Спаначени гнезда с яйца на очи, сирене, лук и чесън на фурна",
+    "site": "1001recepti.com",
+    "score": 1.07,
+    "fetched": "2026-12-03"
+  },
+  "omlet_chushki_kashkaval": {
+    "file": "/recipes/omlet_chushki_kashkaval-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=4221-omlet-s-plunka-ot-zelenchuci-grah-domati-i-chushki",
+    "source_title": "Омлет с плънка от зеленчуци – грах, домати и чушки",
+    "site": "1001recepti.com",
+    "score": 1.07,
+    "fetched": "2026-12-03"
+  },
+  "sirene_po_shopski": {
+    "file": "/recipes/sirene_po_shopski-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=104952-vegetarianski-guvecheta-sus-sirene-po-shopski-na-furna",
+    "source_title": "Вегетариански гювечета със сирене по шопски на фурна",
+    "site": "1001recepti.com",
+    "score": 1.09,
+    "fetched": "2026-12-03"
+  },
+  "yaitsa_tikvichki_sirene": {
+    "file": "/recipes/yaitsa_tikvichki_sirene-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=121562-graten-s-tikvichki-iaica-i-kashkaval",
+    "source_title": "Гратен с тиквички, яйца и кашкавал",
+    "site": "1001recepti.com",
+    "score": 1.11,
+    "fetched": "2026-12-03"
+  },
+  "tortila_yaitsa_spanak_sirene": {
+    "file": "/recipes/tortila_yaitsa_spanak_sirene-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=3305-rap-s-presni-zelenchuci-iaica-i-kolbas",
+    "source_title": "Рап с пресни зеленчуци, яйца и колбас",
+    "site": "1001recepti.com",
+    "score": 1.09,
+    "fetched": "2026-12-03"
+  },
+  "yaicheni_mafini_zelenchutsi": {
+    "file": "/recipes/yaicheni_mafini_zelenchutsi-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=121362-iaicheni-mufini-s-luk-chushka-slanina-i-kashkaval",
+    "source_title": "Яйчени мъфини с лук, чушка, сланина и кашкавал",
+    "site": "1001recepti.com",
+    "score": 0.86,
+    "fetched": "2026-12-03"
+  },
+  "palachinki_banan_yaitsa": {
+    "file": "/recipes/palachinki_banan_yaitsa-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=3670-amerikanski-palachinki-s-banani",
+    "source_title": "Американски палачинки с банани",
+    "site": "1001recepti.com",
+    "score": 1.13,
+    "fetched": "2026-12-03"
+  },
+  "banitsa_sirene_izvara": {
+    "file": "/recipes/banitsa_sirene_izvara-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=121057-tradicionna-banica-s-izvara-i-bialo-salamureno-sirene",
+    "source_title": "Традиционна баница с извара и бяло саламурено сирене",
+    "site": "1001recepti.com",
+    "score": 1.09,
+    "fetched": "2026-12-03"
+  },
+  "domashno_myusli_kefir_yabalka": {
+    "file": "/recipes/domashno_myusli_kefir_yabalka-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=2220-lesna-i-polezna-zakuska-s-kiselo-mliako-i-med",
+    "source_title": "Лесна и полезна закуска с кисело мляко, пресни черни (сини) боровинки, мед и овсени ядки (мюсли)",
+    "site": "1001recepti.com",
+    "score": 1,
+    "fetched": "2026-12-03"
+  },
+  "tost_krema_sirene_syomga": {
+    "file": "/recipes/tost_krema_sirene_syomga-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=112479-sandvichi-s-iaica-benedikt-i-pushena-sioomga",
+    "source_title": "Сандвичи с яйца Бенедикт и пушена сьомга",
+    "site": "1001recepti.com",
+    "score": 1.11,
+    "fetched": "2026-12-03"
+  },
+  "proteinova_ovesena_kasha_fastacheno_maslo": {
+    "file": "/recipes/proteinova_ovesena_kasha_fastacheno_maslo-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=4062-ovesena-kasha-s-banani-i-fustucheno-maslo",
+    "source_title": "Овесена каша с банани и фъстъчено масло",
+    "site": "1001recepti.com",
+    "score": 1.13,
+    "fetched": "2026-12-03"
+  },
+  "tofu_skrambal_spanak_domati": {
+    "file": "/recipes/tofu_skrambal_spanak_domati-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=118993-burkano-tofu-vurhu-prepechen-hliab-s-koriandur",
+    "source_title": "Бъркано тофу върху препечен хляб с кориандър",
+    "site": "1001recepti.com",
+    "score": 0.53,
+    "fetched": "2026-12-03"
+  },
+  "domashen_humus_hlyab_zelenchutsi": {
+    "file": "/recipes/domashen_humus_hlyab_zelenchutsi-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=113858-lesen-i-mnogo-vkusen-domashen-humus",
+    "source_title": "Лесен и много вкусен домашен хумус",
+    "site": "1001recepti.com",
+    "score": 0.55,
+    "fetched": "2026-12-03"
   }
 }
