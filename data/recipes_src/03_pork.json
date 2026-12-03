@@ -125,6 +125,248 @@
         "Сол обикновено не е нужна – киселото зеле е достатъчно солено."
       ],
       "tags": ["family", "meal_prep", "low_carb_friendly"]
+    },
+    {
+      "id": "svinska_kavarma_gyuvech",
+      "name": "Свинска кавърма в гювеч",
+      "meal_types": ["lunch", "dinner"], "protein": "pork", "cuisine": "bulgarian",
+      "prep_min": 15, "cook_min": 45, "batch_servings": 2, "keeps_days": 2,
+      "ingredients": [
+        { "id": "pork_shoulder", "min_g": 150, "max_g": 230 },
+        { "id": "mushrooms", "g": 80 },
+        { "id": "onion", "g": 50 },
+        { "id": "pepper_sweet", "g": 60 },
+        { "id": "tomato", "g": 80 },
+        { "id": "sunflower_oil", "g": 8 },
+        { "id": "paprika", "g": 1.5 },
+        { "id": "savory_dried", "g": 0.5 },
+        { "id": "salt", "g": 1.5 },
+        { "id": "egg", "min_g": 0, "max_g": 60, "step_g": 60, "note": "по желание отгоре" },
+        { "id": "bread_wholewheat", "min_g": 0, "max_g": 70, "step_g": 35, "note": "за сервиране" }
+      ],
+      "steps": [
+        "Нарежете месото на хапки и го запържете в олиото 8–10 минути.",
+        "Добавете нарязаните лук, чушка и гъби и задушете още 8 минути.",
+        "Добавете доматите, червения пипер, чубрицата и солта, разпределете в гювечета и налейте малко вода.",
+        "Печете покрито на 200 °C 25 минути. По желание счупете отгоре яйце и печете още 5–6 минути непокрито."
+      ],
+      "tags": ["family", "high_protein"]
+    },
+    {
+      "id": "svinski_shishcheta_kartofi",
+      "name": "Свински шишчета с печени картофи",
+      "meal_types": ["lunch", "dinner"], "protein": "pork", "cuisine": "bulgarian",
+      "prep_min": 20, "cook_min": 35,
+      "ingredients": [
+        { "id": "pork_shoulder", "min_g": 150, "max_g": 230 },
+        { "id": "pepper_sweet", "g": 60 },
+        { "id": "onion", "g": 40 },
+        { "id": "potato", "min_g": 150, "max_g": 250 },
+        { "id": "sunflower_oil", "g": 10 },
+        { "id": "paprika", "g": 1.5 },
+        { "id": "black_pepper", "g": 0.5 },
+        { "id": "salt", "g": 2 },
+        { "id": "cucumber", "min_g": 0, "max_g": 120, "note": "салата за сервиране" }
+      ],
+      "steps": [
+        "Нарежете месото, чушката и лука на едри парчета и ги нанижете последователно на шишове.",
+        "Нарежете картофите на резени, разбъркайте ги с половината олио, сол и червен пипер и ги наредете в тава.",
+        "Наредете шишовете върху картофите, намажете ги с останалото олио и поръсете с черен пипер.",
+        "Печете на 220 °C 30–35 минути, като обърнете шишовете по средата. Сервирайте със салата."
+      ],
+      "tags": ["family", "high_protein"]
+    },
+    {
+      "id": "svinsko_s_praz",
+      "name": "Свинско с праз",
+      "meal_types": ["lunch", "dinner"], "protein": "pork", "cuisine": "bulgarian",
+      "prep_min": 15, "cook_min": 50, "batch_servings": 4, "keeps_days": 3,
+      "ingredients": [
+        { "id": "pork_shoulder", "min_g": 150, "max_g": 230 },
+        { "id": "leek", "min_g": 150, "max_g": 250 },
+        { "id": "tomato_paste", "g": 10 },
+        { "id": "sunflower_oil", "g": 8 },
+        { "id": "paprika", "g": 1.5 },
+        { "id": "black_pepper", "g": 0.5 },
+        { "id": "salt", "g": 1.5 },
+        { "id": "bread_wholewheat", "min_g": 0, "max_g": 70, "step_g": 35, "note": "за сервиране" }
+      ],
+      "steps": [
+        "Нарежете месото на кубчета и го запържете в олиото 8–10 минути.",
+        "Налейте гореща вода колкото да го покрие и задушете под капак 25 минути.",
+        "Добавете праза, нарязан на кръгчета, червения пипер, доматеното пюре и солта.",
+        "Гответе още 15–20 минути, докато празът омекне и сосът се сгъсти. Поръсете с черен пипер."
+      ],
+      "tags": ["family", "meal_prep", "low_carb_friendly"]
+    },
+    {
+      "id": "svinsko_kartofi_furna",
+      "name": "Свинско с картофи на фурна",
+      "meal_types": ["lunch", "dinner"], "protein": "pork", "cuisine": "bulgarian",
+      "prep_min": 15, "cook_min": 70, "batch_servings": 4, "keeps_days": 3,
+      "ingredients": [
+        { "id": "pork_shoulder", "min_g": 150, "max_g": 230 },
+        { "id": "potato", "min_g": 150, "max_g": 250 },
+        { "id": "onion", "g": 40 },
+        { "id": "sunflower_oil", "g": 8 },
+        { "id": "paprika", "g": 1.5 },
+        { "id": "savory_dried", "g": 0.5 },
+        { "id": "salt", "g": 2 },
+        { "id": "yogurt_whole", "min_g": 0, "max_g": 150, "note": "за сервиране" }
+      ],
+      "steps": [
+        "Загрейте фурната на 200 °C.",
+        "Нарежете месото и обелените картофи на едри парчета, а лука на полумесеци.",
+        "Разбъркайте всичко в тава с олиото, червения пипер, чубрицата и солта и налейте чаша вода.",
+        "Печете покрито 40 минути, после непокрито още 25–30 минути, докато се зачерви.",
+        "Сервирайте с кисело мляко."
+      ],
+      "tags": ["family", "meal_prep"]
+    },
+    {
+      "id": "svinsko_oriz_chushki",
+      "name": "Свинско с ориз и чушки",
+      "meal_types": ["lunch", "dinner"], "protein": "pork", "cuisine": "bulgarian",
+      "prep_min": 15, "cook_min": 40, "batch_servings": 3, "keeps_days": 3,
+      "ingredients": [
+        { "id": "pork_shoulder", "min_g": 140, "max_g": 220 },
+        { "id": "rice_white", "min_g": 50, "max_g": 80 },
+        { "id": "pepper_sweet", "g": 80 },
+        { "id": "onion", "g": 40 },
+        { "id": "tomatoes_canned", "g": 60 },
+        { "id": "sunflower_oil", "g": 8 },
+        { "id": "paprika", "g": 1.5 },
+        { "id": "salt", "g": 1.5 }
+      ],
+      "steps": [
+        "Запържете нарязаното на кубчета месо в олиото 8 минути.",
+        "Добавете лука и чушките и задушете 5 минути, после червения пипер и измития ориз и бъркайте 1 минута.",
+        "Добавете доматите, солта и двойно количество гореща вода спрямо ориза.",
+        "Печете във фурна на 200 °C 25–30 минути, докато оризът поеме водата."
+      ],
+      "tags": ["family", "meal_prep"]
+    },
+    {
+      "id": "svinsko_file_gorchichen_sos_bulgur",
+      "name": "Свинско филе с горчичен сос и булгур",
+      "meal_types": ["lunch", "dinner"], "protein": "pork", "cuisine": "international",
+      "prep_min": 10, "cook_min": 25,
+      "ingredients": [
+        { "id": "pork_tenderloin", "min_g": 130, "max_g": 220 },
+        { "id": "mustard", "g": 10 },
+        { "id": "honey", "g": 5 },
+        { "id": "greek_yogurt", "g": 40 },
+        { "id": "bulgur", "min_g": 50, "max_g": 80 },
+        { "id": "olive_oil", "g": 6 },
+        { "id": "salt", "g": 1.5 },
+        { "id": "black_pepper", "g": 0.5 },
+        { "id": "broccoli_frozen", "min_g": 0, "max_g": 150 }
+      ],
+      "steps": [
+        "Сварете булгура в двойно количество подсолена вода 12–15 минути. По желание сварете на пара броколи.",
+        "Нарежете филето на медальони с дебелина 2 см, посолете ги и ги запечете в зехтина по 3–4 минути от страна.",
+        "Свалете тигана от котлона, добавете горчицата, меда и 2 супени лъжици вода и разбъркайте; накрая вмесете йогурта.",
+        "Сервирайте медальоните със соса, булгура и броколите."
+      ],
+      "tags": ["high_protein", "quick"]
+    },
+    {
+      "id": "svinsko_sladko_kiselo_oriz",
+      "name": "Свинско в сладко-кисел сос с ориз",
+      "meal_types": ["lunch", "dinner"], "protein": "pork", "cuisine": "international",
+      "prep_min": 15, "cook_min": 20,
+      "ingredients": [
+        { "id": "pork_tenderloin", "min_g": 130, "max_g": 220 },
+        { "id": "pepper_sweet", "g": 80 },
+        { "id": "carrot", "g": 40 },
+        { "id": "onion", "g": 30 },
+        { "id": "rice_white", "min_g": 50, "max_g": 90 },
+        { "id": "soy_sauce", "g": 10 },
+        { "id": "honey", "g": 10 },
+        { "id": "vinegar", "g": 10 },
+        { "id": "tomato_paste", "g": 10 },
+        { "id": "sunflower_oil", "g": 8 }
+      ],
+      "steps": [
+        "Сварете ориза.",
+        "Нарежете месото на тънки ивици и го запържете в олиото на силен огън 4–5 минути.",
+        "Добавете чушката, моркова и лука, нарязани на ивици, и гответе 4 минути.",
+        "Разбъркайте соевия сос, меда, оцета, доматеното пюре и 3 супени лъжици вода, залейте и гответе 2 минути до гъст сос. Сервирайте с ориза."
+      ],
+      "tags": ["high_protein", "quick"]
+    },
+    {
+      "id": "svinski_medalyoni_pecheni_zelenchutsi",
+      "name": "Свински медальони с печени зеленчуци",
+      "meal_types": ["lunch", "dinner"], "protein": "pork", "cuisine": "international",
+      "prep_min": 15, "cook_min": 30,
+      "ingredients": [
+        { "id": "pork_tenderloin", "min_g": 130, "max_g": 220 },
+        { "id": "zucchini", "g": 100 },
+        { "id": "pepper_sweet", "g": 80 },
+        { "id": "sweet_potato", "min_g": 100, "max_g": 200 },
+        { "id": "olive_oil", "g": 10 },
+        { "id": "garlic", "g": 3 },
+        { "id": "oregano", "g": 1 },
+        { "id": "salt", "g": 2 },
+        { "id": "black_pepper", "g": 0.5 }
+      ],
+      "steps": [
+        "Загрейте фурната на 210 °C.",
+        "Нарежете зеленчуците на парчета, разбъркайте ги с половината зехтин, чесъна, ригана и солта и печете 25 минути.",
+        "Нарежете филето на медальони, посолете и поръсете с черен пипер.",
+        "Запечете ги в останалия зехтин по 3–4 минути от страна и ги сервирайте със зеленчуците."
+      ],
+      "tags": ["high_protein", "low_carb_friendly"]
+    },
+    {
+      "id": "svinsko_pyure_zadusheni_zelenchutsi",
+      "name": "Свинско задушено с картофено пюре",
+      "meal_types": ["lunch", "dinner"], "protein": "pork", "cuisine": "bulgarian",
+      "prep_min": 15, "cook_min": 60, "batch_servings": 3, "keeps_days": 3,
+      "ingredients": [
+        { "id": "pork_shoulder", "min_g": 140, "max_g": 220 },
+        { "id": "onion", "g": 50 },
+        { "id": "carrot", "g": 40 },
+        { "id": "potato", "min_g": 150, "max_g": 250 },
+        { "id": "milk_low_fat", "g": 60 },
+        { "id": "butter", "g": 5 },
+        { "id": "sunflower_oil", "g": 6 },
+        { "id": "paprika", "g": 1 },
+        { "id": "salt", "g": 2 },
+        { "id": "peas_frozen", "min_g": 0, "max_g": 80 }
+      ],
+      "steps": [
+        "Запържете нарязаното на кубчета месо в олиото, добавете лука и моркова и задушете 5 минути.",
+        "Налейте вода колкото да покрие, добавете червения пипер и половината сол и гответе под капак 45 минути. В последните 10 минути добавете граха.",
+        "Сварете обелените картофи, отцедете ги и ги намачкайте с млякото, маслото и останалата сол.",
+        "Сервирайте месото със соса върху пюрето."
+      ],
+      "tags": ["family", "meal_prep"]
+    },
+    {
+      "id": "svinsko_byal_bob_furna",
+      "name": "Свинско с бял боб на фурна",
+      "meal_types": ["lunch", "dinner"], "protein": "pork", "cuisine": "bulgarian",
+      "prep_min": 15, "cook_min": 100, "batch_servings": 4, "keeps_days": 4,
+      "ingredients": [
+        { "id": "pork_shoulder", "min_g": 100, "max_g": 170 },
+        { "id": "beans_white_dry", "min_g": 50, "max_g": 80 },
+        { "id": "onion", "g": 50 },
+        { "id": "carrot", "g": 30 },
+        { "id": "tomato_paste", "g": 15 },
+        { "id": "sunflower_oil", "g": 6 },
+        { "id": "mint_dried", "g": 1 },
+        { "id": "paprika", "g": 1.5 },
+        { "id": "salt", "g": 2 }
+      ],
+      "steps": [
+        "Накиснете боба от вечерта и го сварете 50–60 минути в прясна вода, докато почти омекне.",
+        "Запържете нарязаното месо в олиото 8 минути, добавете лука и моркова и задушете още 5 минути.",
+        "Добавете червения пипер и доматеното пюре и разбъркайте.",
+        "Прехвърлете месото и боба с малко от водата му в глинена тава, добавете солта и джоджена и печете на 200 °C 35–40 минути."
+      ],
+      "tags": ["family", "meal_prep", "fiber"]
     }
   ]
 }

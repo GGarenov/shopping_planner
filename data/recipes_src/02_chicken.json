@@ -203,6 +203,250 @@
         "Оставете месото да почине 3 минути, нарежете го и сервирайте с булгура и зеленчуците."
       ],
       "tags": ["high_protein", "meal_prep"]
+    },
+    {
+      "id": "pileshka_yahniya_kartofi",
+      "name": "Пилешка яхния с картофи",
+      "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "bulgarian",
+      "prep_min": 15, "cook_min": 45, "batch_servings": 4, "keeps_days": 3,
+      "ingredients": [
+        { "id": "chicken_thigh", "min_g": 150, "max_g": 250 },
+        { "id": "potato", "min_g": 150, "max_g": 250 },
+        { "id": "onion", "g": 50 },
+        { "id": "carrot", "g": 50 },
+        { "id": "tomato_paste", "g": 15 },
+        { "id": "sunflower_oil", "g": 8 },
+        { "id": "paprika", "g": 1.5 },
+        { "id": "salt", "g": 2 },
+        { "id": "parsley", "g": 3 }
+      ],
+      "steps": [
+        "Нарежете пилешкото на парчета и го запържете в олиото 5–6 минути, докато побелее.",
+        "Добавете нарязаните лук и морков и задушете още 5 минути.",
+        "Добавете червения пипер и доматеното пюре, разбъркайте и налейте гореща вода колкото да покрие месото.",
+        "Варете 15 минути, добавете картофите на кубчета и солта и гответе още 20–25 минути, докато картофите омекнат.",
+        "Поръсете с магданоз."
+      ],
+      "tags": ["family", "meal_prep"]
+    },
+    {
+      "id": "pile_kiselo_zele_furna",
+      "name": "Пиле с кисело зеле на фурна",
+      "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "bulgarian",
+      "prep_min": 15, "cook_min": 60, "batch_servings": 4, "keeps_days": 3,
+      "ingredients": [
+        { "id": "chicken_thigh", "min_g": 150, "max_g": 250 },
+        { "id": "sauerkraut", "min_g": 150, "max_g": 250 },
+        { "id": "rice_white", "min_g": 0, "max_g": 50 },
+        { "id": "onion", "g": 40 },
+        { "id": "sunflower_oil", "g": 8 },
+        { "id": "paprika", "g": 1.5 },
+        { "id": "black_pepper", "g": 0.5 }
+      ],
+      "steps": [
+        "Загрейте фурната на 200 °C.",
+        "Нарежете зелето на ивици, а лука на ситно, и ги задушете в олиото 8–10 минути.",
+        "Добавете червения пипер и по желание измития ориз и разбъркайте.",
+        "Прехвърлете в тава, наредете отгоре пилешкото, поръсете с черен пипер и налейте чаша вода.",
+        "Печете покрито 30 минути и непокрито още 25–30 минути, докато пилето се зачерви."
+      ],
+      "tags": ["family", "meal_prep", "low_carb_friendly"]
+    },
+    {
+      "id": "pileshko_gaben_sos_pyure",
+      "name": "Пилешко филе в гъбен сос с картофено пюре",
+      "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "international",
+      "prep_min": 15, "cook_min": 30,
+      "ingredients": [
+        { "id": "chicken_breast", "min_g": 120, "max_g": 220 },
+        { "id": "mushrooms", "min_g": 100, "max_g": 150 },
+        { "id": "potato", "min_g": 150, "max_g": 250 },
+        { "id": "milk_low_fat", "g": 80 },
+        { "id": "greek_yogurt", "g": 40 },
+        { "id": "onion", "g": 30 },
+        { "id": "butter", "g": 8 },
+        { "id": "garlic", "g": 3 },
+        { "id": "salt", "g": 2 }
+      ],
+      "steps": [
+        "Сварете обелените картофи в подсолена вода 18–20 минути, отцедете ги и ги намачкайте с млякото и половината масло.",
+        "Нарежете пилешкото на ивици и го запечете в останалото масло 5–6 минути. Извадете го.",
+        "В същия тиган задушете лука, гъбите и чесъна 6–7 минути.",
+        "Върнете пилето, свалете от котлона и вмесете гръцкия йогурт.",
+        "Сервирайте с пюрето."
+      ],
+      "tags": ["high_protein", "family"]
+    },
+    {
+      "id": "pileshki_kyufteta_tikvichki",
+      "name": "Пилешки кюфтета с тиквички на фурна",
+      "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "fitness",
+      "prep_min": 20, "cook_min": 25, "batch_servings": 3, "keeps_days": 3,
+      "ingredients": [
+        { "id": "minced_chicken", "min_g": 120, "max_g": 200 },
+        { "id": "zucchini", "g": 60 },
+        { "id": "egg", "g": 20 },
+        { "id": "oats_rolled", "g": 15 },
+        { "id": "onion", "g": 20 },
+        { "id": "garlic", "g": 2 },
+        { "id": "dill", "g": 3 },
+        { "id": "salt", "g": 1.5 },
+        { "id": "olive_oil", "g": 4 },
+        { "id": "yogurt_whole", "min_g": 0, "max_g": 150, "note": "за сервиране" },
+        { "id": "tomato", "min_g": 0, "max_g": 150, "note": "салата за сервиране" }
+      ],
+      "steps": [
+        "Загрейте фурната на 200 °C.",
+        "Настържете тиквичките, изстискайте ги добре и ги смесете с каймата, яйцето, овесените ядки, ситно нарязания лук, чесъна, копъра и солта.",
+        "Оформете кюфтета, наредете ги в тава с хартия за печене и ги намажете със зехтина.",
+        "Печете 20–25 минути, като ги обърнете по средата.",
+        "Сервирайте с кисело мляко и салата."
+      ],
+      "tags": ["high_protein", "meal_prep"]
+    },
+    {
+      "id": "pileshki_drobcheta_luk_oriz",
+      "name": "Пилешки дробчета с лук и ориз",
+      "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "bulgarian",
+      "prep_min": 10, "cook_min": 25,
+      "ingredients": [
+        { "id": "chicken_liver", "min_g": 120, "max_g": 200 },
+        { "id": "onion", "g": 80 },
+        { "id": "rice_white", "min_g": 50, "max_g": 80 },
+        { "id": "sunflower_oil", "g": 8 },
+        { "id": "paprika", "g": 1 },
+        { "id": "black_pepper", "g": 0.5 },
+        { "id": "salt", "g": 1.5 },
+        { "id": "parsley", "g": 3 }
+      ],
+      "steps": [
+        "Сварете ориза в подсолена вода според указанията на опаковката.",
+        "Почистете дробчетата и ги нарежете на по-малки парчета.",
+        "Запържете нарязания на полумесеци лук в олиото до златисто, добавете дробчетата и ги гответе 6–8 минути, като разбърквате.",
+        "Подправете с червен и черен пипер и сол и сервирайте с ориза, поръсени с магданоз."
+      ],
+      "tags": ["high_protein", "budget", "quick"]
+    },
+    {
+      "id": "pileshki_gardi_kashkaval_domati",
+      "name": "Пилешки гърди с кашкавал и домати на фурна",
+      "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "international",
+      "prep_min": 10, "cook_min": 25,
+      "ingredients": [
+        { "id": "chicken_breast", "min_g": 130, "max_g": 220 },
+        { "id": "tomato", "g": 80 },
+        { "id": "kashkaval", "min_g": 20, "max_g": 40 },
+        { "id": "oregano", "g": 1 },
+        { "id": "olive_oil", "g": 5 },
+        { "id": "salt", "g": 1 },
+        { "id": "potato", "min_g": 0, "max_g": 200, "note": "печени картофи за гарнитура" }
+      ],
+      "steps": [
+        "Загрейте фурната на 200 °C.",
+        "Срежете пилешките гърди хоризонтално на по-тънки пържоли, посолете ги и ги наредете в тава, намазана със зехтина.",
+        "Наредете отгоре резени домат, поръсете с ригана и печете 15 минути.",
+        "Поръсете с настъргания кашкавал и печете още 8–10 минути. По желание печете до тях картофи на резени."
+      ],
+      "tags": ["high_protein", "low_carb_friendly"]
+    },
+    {
+      "id": "pileshko_brokoli_soev_sos_oriz",
+      "name": "Пилешко с броколи в соев сос и ориз",
+      "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "international",
+      "prep_min": 10, "cook_min": 20,
+      "ingredients": [
+        { "id": "chicken_breast", "min_g": 120, "max_g": 220 },
+        { "id": "broccoli_frozen", "min_g": 100, "max_g": 200 },
+        { "id": "rice_white", "min_g": 50, "max_g": 90 },
+        { "id": "soy_sauce", "g": 15 },
+        { "id": "honey", "g": 5 },
+        { "id": "garlic", "g": 3 },
+        { "id": "ginger", "g": 4 },
+        { "id": "sunflower_oil", "g": 8 }
+      ],
+      "steps": [
+        "Сварете ориза.",
+        "Нарежете пилешкото на хапки и го запържете в олиото на силен огън 5–6 минути.",
+        "Добавете броколите, чесъна и настъргания джинджифил и гответе 4–5 минути.",
+        "Разбъркайте соевия сос с меда и 2 супени лъжици вода, залейте и гответе още 1–2 минути, докато сосът загъстее.",
+        "Сервирайте с ориза."
+      ],
+      "tags": ["high_protein", "quick"]
+    },
+    {
+      "id": "pileshko_sote_chushki_kus_kus",
+      "name": "Пилешко соте с чушки и кус-кус",
+      "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "international",
+      "prep_min": 10, "cook_min": 15,
+      "ingredients": [
+        { "id": "chicken_breast", "min_g": 120, "max_g": 220 },
+        { "id": "pepper_sweet", "g": 100 },
+        { "id": "onion", "g": 40 },
+        { "id": "couscous", "min_g": 50, "max_g": 80 },
+        { "id": "olive_oil", "g": 8 },
+        { "id": "paprika", "g": 1.5 },
+        { "id": "cumin", "g": 0.5 },
+        { "id": "salt", "g": 1.5 },
+        { "id": "parsley", "g": 3 }
+      ],
+      "steps": [
+        "Залейте кус-куса с равно количество вряла подсолена вода, покрийте и оставете 5 минути.",
+        "Нарежете пилешкото и чушките на ивици, а лука на полумесеци.",
+        "Запържете пилешкото в зехтина 5 минути, добавете зеленчуците и подправките и гответе още 5–6 минути.",
+        "Разрохкайте кус-куса с вилица и сервирайте със сотето, поръсено с магданоз."
+      ],
+      "tags": ["high_protein", "quick", "one_pan"]
+    },
+    {
+      "id": "pileshki_stripsove_furna_dip",
+      "name": "Хрупкави пилешки стрипсове на фурна с йогуртов дип",
+      "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "fitness",
+      "prep_min": 15, "cook_min": 20,
+      "ingredients": [
+        { "id": "chicken_breast", "min_g": 130, "max_g": 220 },
+        { "id": "oats_rolled", "g": 25 },
+        { "id": "egg", "g": 30 },
+        { "id": "paprika", "g": 1 },
+        { "id": "salt", "g": 1.5 },
+        { "id": "sunflower_oil", "g": 4 },
+        { "id": "greek_yogurt", "min_g": 50, "max_g": 100 },
+        { "id": "garlic", "g": 2 },
+        { "id": "dill", "g": 2 },
+        { "id": "cucumber", "min_g": 0, "max_g": 120, "note": "салата за сервиране" }
+      ],
+      "steps": [
+        "Загрейте фурната на 210 °C.",
+        "Смелете овесените ядки на едро с червения пипер и солта.",
+        "Нарежете пилешкото на ивици, потопете ги в разбитото яйце и ги овъргаляйте в овесената смес.",
+        "Наредете в тава с хартия, напръскайте с олиото и печете 15–18 минути, като ги обърнете по средата.",
+        "За дипа разбъркайте йогурта с чесъна и копъра. Сервирайте със салата."
+      ],
+      "tags": ["high_protein", "family"]
+    },
+    {
+      "id": "pileshki_butcheta_kiselo_mlyako_bulgur",
+      "name": "Пилешки бутчета в кисело мляко с булгур",
+      "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "international",
+      "prep_min": 15, "cook_min": 45, "batch_servings": 2, "keeps_days": 3,
+      "ingredients": [
+        { "id": "chicken_thigh", "min_g": 150, "max_g": 250 },
+        { "id": "yogurt_whole", "g": 60 },
+        { "id": "garlic", "g": 3 },
+        { "id": "paprika", "g": 1.5 },
+        { "id": "cumin", "g": 0.5 },
+        { "id": "lemon", "g": 10 },
+        { "id": "salt", "g": 1.5 },
+        { "id": "bulgur", "min_g": 50, "max_g": 80 },
+        { "id": "tomato", "g": 80 },
+        { "id": "olive_oil", "g": 5 }
+      ],
+      "steps": [
+        "Разбъркайте киселото мляко с чесъна, подправките, лимоновия сок и солта и намажете пилешкото. Оставете поне 30 минути в хладилника.",
+        "Печете пилето във фурна на 200 °C 35–40 минути, докато се зачерви.",
+        "Междувременно задушете булгура 2 минути в зехтина, добавете нарязания домат и двойно количество гореща вода и гответе 12–15 минути.",
+        "Сервирайте пилето върху булгура."
+      ],
+      "tags": ["high_protein", "meal_prep"]
     }
   ]
 }

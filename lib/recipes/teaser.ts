@@ -10,7 +10,11 @@ export interface TeaserRecipe {
   photo: string;
 }
 
-const ALL = (recipes.recipes as { id: string; name: string }[]).filter((r) => recipePhoto(r.id));
+// Photos that need a credit line (Wikimedia Commons licences) are left out: the teaser shows no captions.
+const ALL = (recipes.recipes as { id: string; name: string }[]).filter((r) => {
+  const p = recipePhoto(r.id);
+  return p && !p.credit;
+});
 
 /** `n` different recipes with photos, in random order. */
 export function teaserRecipes(locale: string, n = 7, random = Math.random): TeaserRecipe[] {

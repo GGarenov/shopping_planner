@@ -261,6 +261,223 @@
         "Оставете в хладилника 15 минути, докато шоколадът се стегне."
       ],
       "tags": ["sweet", "fruit", "quick"]
+    },
+    {
+      "id": "pechena_tikva_med_orehi",
+      "name": "Печена тиква с мед и орехи",
+      "meal_types": ["dessert", "snack"], "protein": "none", "cuisine": "bulgarian",
+      "prep_min": 10, "cook_min": 40, "batch_servings": 4, "keeps_days": 3, "treat": true,
+      "ingredients": [
+        { "id": "pumpkin", "min_g": 150, "max_g": 250 },
+        { "id": "walnuts", "min_g": 10, "max_g": 20 },
+        { "id": "honey", "min_g": 8, "max_g": 15 },
+        { "id": "cinnamon", "g": 1 },
+        { "id": "greek_yogurt", "min_g": 0, "max_g": 100, "note": "за сервиране" }
+      ],
+      "steps": [
+        "Загрейте фурната на 200 °C.",
+        "Обелете тиквата, почистете семките и я нарежете на парчета с дебелина около 2 см.",
+        "Наредете парчетата в тава с хартия за печене, поръсете с канела и налейте 2–3 супени лъжици вода на дъното.",
+        "Печете 35–40 минути, докато тиквата омекне и леко се карамелизира по краищата.",
+        "Сервирайте топла или студена, полята с мед и поръсена с натрошени орехи, по желание с лъжица гръцки йогурт."
+      ],
+      "tags": ["sweet", "autumn", "no_added_sugar"]
+    },
+    {
+      "id": "tikveni_mafini_ovesni",
+      "name": "Тиквени мъфини с овесени ядки",
+      "meal_types": ["dessert", "snack"], "protein": "eggs", "cuisine": "fitness",
+      "prep_min": 15, "cook_min": 25, "batch_servings": 6, "keeps_days": 4, "treat": true,
+      "ingredients": [
+        { "id": "pumpkin", "min_g": 50, "max_g": 80 },
+        { "id": "oats_rolled", "min_g": 25, "max_g": 40 },
+        { "id": "egg", "g": 20 },
+        { "id": "yogurt_whole", "g": 25 },
+        { "id": "honey", "min_g": 8, "max_g": 12 },
+        { "id": "walnuts", "min_g": 0, "max_g": 10 },
+        { "id": "baking_powder", "g": 1.5 },
+        { "id": "cinnamon", "g": 1 },
+        { "id": "sunflower_oil", "g": 1 }
+      ],
+      "steps": [
+        "Загрейте фурната на 180 °C и намажете форма за 6 мъфина с олиото.",
+        "Сварете или изпечете тиквата до омекване и я намачкайте на пюре (можете да ползвате и печена тиква от предния ден).",
+        "Смелете овесените ядки на брашно в блендер.",
+        "Разбъркайте тиквеното пюре, яйцата, киселото мляко и меда, добавете овесеното брашно, бакпулвера, канелата и нарязаните орехи.",
+        "Разпределете във формичките и печете 22–25 минути, докато клечка излезе суха."
+      ],
+      "tags": ["sweet", "meal_prep", "autumn", "no_added_sugar"]
+    },
+    {
+      "id": "energiyni_topcheta_furmi_kakao",
+      "name": "Енергийни топчета от фурми, овесени ядки и какао",
+      "meal_types": ["dessert", "snack"], "protein": "none", "cuisine": "fitness",
+      "prep_min": 15, "cook_min": 0, "batch_servings": 6, "keeps_days": 7, "treat": true,
+      "ingredients": [
+        { "id": "dates", "min_g": 25, "max_g": 35 },
+        { "id": "oats_rolled", "min_g": 15, "max_g": 25 },
+        { "id": "almonds", "min_g": 8, "max_g": 15 },
+        { "id": "cocoa_powder", "g": 4 },
+        { "id": "peanut_butter", "min_g": 0, "max_g": 8 }
+      ],
+      "steps": [
+        "Ако фурмите са сухи, накиснете ги в гореща вода за 10 минути и ги отцедете. Отстранете костилките, ако има.",
+        "Смелете бадемите и овесените ядки в блендер на едро.",
+        "Добавете фурмите, какаото и по желание фъстъченото масло и пасирайте до лепкава маса.",
+        "С мокри ръце оформете топчета колкото орех (по 3 на порция).",
+        "Приберете в кутия в хладилника; издържат до седмица."
+      ],
+      "tags": ["sweet", "no_bake", "meal_prep", "no_added_sugar"]
+    },
+    {
+      "id": "shokoladov_mus_avokado_banan",
+      "name": "Шоколадов мус от авокадо и банан",
+      "meal_types": ["dessert", "snack"], "protein": "none", "cuisine": "fitness",
+      "prep_min": 10, "cook_min": 0, "treat": true,
+      "ingredients": [
+        { "id": "avocado", "min_g": 60, "max_g": 100 },
+        { "id": "banana", "min_g": 60, "max_g": 100 },
+        { "id": "cocoa_powder", "min_g": 8, "max_g": 12 },
+        { "id": "honey", "min_g": 0, "max_g": 10 },
+        { "id": "vanilla", "g": 0.5 },
+        { "id": "berries_frozen", "min_g": 0, "max_g": 50, "note": "за сервиране" }
+      ],
+      "steps": [
+        "Обелете авокадото и банана и ги нарежете на парчета.",
+        "Пасирайте ги с какаото, ванилията и по желание мед до гладък, кадифен крем.",
+        "Разпределете в чаша и охладете поне 15 минути.",
+        "Сервирайте с няколко горски плода отгоре."
+      ],
+      "tags": ["sweet", "no_bake", "quick", "no_added_sugar"]
+    },
+    {
+      "id": "oriz_s_mlyako_kanela",
+      "name": "Мляко с ориз и канела",
+      "meal_types": ["dessert", "snack"], "protein": "dairy", "cuisine": "bulgarian",
+      "prep_min": 5, "cook_min": 30, "batch_servings": 4, "keeps_days": 3, "treat": true,
+      "ingredients": [
+        { "id": "rice_white", "min_g": 25, "max_g": 40 },
+        { "id": "milk_low_fat", "min_g": 200, "max_g": 250 },
+        { "id": "honey", "min_g": 8, "max_g": 15 },
+        { "id": "vanilla", "g": 0.5 },
+        { "id": "cinnamon", "g": 1 }
+      ],
+      "steps": [
+        "Измийте ориза и го сварете в малко вода (колкото да го покрие) 5 минути, докато водата попие.",
+        "Добавете млякото и варете на много слаб огън 20–25 минути, като бъркате често, за да не загори.",
+        "Когато сгъстее, свалете от котлона и вмесете ванилията и меда.",
+        "Разпределете в купички, поръсете с канела и охладете."
+      ],
+      "tags": ["sweet", "family", "meal_prep"]
+    },
+    {
+      "id": "pecheni_krushi_izvara_kanela",
+      "name": "Печени круши с извара и канела",
+      "meal_types": ["dessert", "snack"], "protein": "dairy", "cuisine": "international",
+      "prep_min": 10, "cook_min": 25, "treat": true,
+      "ingredients": [
+        { "id": "pear", "min_g": 150, "max_g": 200 },
+        { "id": "cottage_cheese_lowfat", "min_g": 60, "max_g": 120 },
+        { "id": "honey", "min_g": 5, "max_g": 10 },
+        { "id": "walnuts", "min_g": 0, "max_g": 15 },
+        { "id": "cinnamon", "g": 1 }
+      ],
+      "steps": [
+        "Загрейте фурната на 190 °C.",
+        "Разрежете крушите наполовина и с лъжичка издълбайте семките.",
+        "Разбъркайте изварата с половината мед и канелата и напълнете крушите.",
+        "Печете 20–25 минути, докато крушите омекнат.",
+        "Полейте с останалия мед и поръсете с натрошени орехи."
+      ],
+      "tags": ["sweet", "fruit", "high_protein"]
+    },
+    {
+      "id": "parfe_grutski_yogurt_gorski_plodove",
+      "name": "Парфе с гръцки йогурт, горски плодове и овесени ядки",
+      "meal_types": ["dessert", "snack"], "protein": "dairy", "cuisine": "fitness",
+      "prep_min": 7, "cook_min": 3, "treat": true,
+      "ingredients": [
+        { "id": "greek_yogurt", "min_g": 150, "max_g": 250 },
+        { "id": "berries_frozen", "min_g": 60, "max_g": 120 },
+        { "id": "oats_rolled", "min_g": 15, "max_g": 30 },
+        { "id": "honey", "min_g": 5, "max_g": 12 },
+        { "id": "almonds", "min_g": 0, "max_g": 10 }
+      ],
+      "steps": [
+        "Препечете овесените ядки и нарязаните бадеми на сух тиган 2–3 минути, докато замирише.",
+        "Размразете горските плодове или ги затоплете за минута с малко от меда.",
+        "В чаша редувайте пластове йогурт, плодове и препечени ядки.",
+        "Завършете с мед отгоре и сервирайте веднага, докато ядките са хрупкави."
+      ],
+      "tags": ["sweet", "high_protein", "quick"]
+    },
+    {
+      "id": "bananov_hlyab_orehi",
+      "name": "Бананов хляб без захар, с орехи",
+      "meal_types": ["dessert", "snack"], "protein": "eggs", "cuisine": "international",
+      "prep_min": 15, "cook_min": 50, "batch_servings": 8, "keeps_days": 5, "treat": true,
+      "ingredients": [
+        { "id": "banana", "min_g": 50, "max_g": 60 },
+        { "id": "oats_rolled", "min_g": 20, "max_g": 30 },
+        { "id": "flour_wheat", "g": 12 },
+        { "id": "egg", "g": 15 },
+        { "id": "yogurt_whole", "g": 20 },
+        { "id": "walnuts", "min_g": 5, "max_g": 12 },
+        { "id": "sunflower_oil", "g": 4 },
+        { "id": "baking_powder", "g": 1.5 },
+        { "id": "cinnamon", "g": 0.5 }
+      ],
+      "steps": [
+        "Загрейте фурната на 175 °C и постелете форма за кекс с хартия за печене.",
+        "Намачкайте много узрелите банани на пюре и разбъркайте с яйцата, киселото мляко и олиото.",
+        "Смелете овесените ядки на брашно и ги смесете с пшеничното брашно, бакпулвера и канелата.",
+        "Обединете двете смеси, добавете натрошените орехи и изсипете във формата.",
+        "Печете 45–50 минути, докато клечка излезе суха. Изстинал, нарежете на 8 филии."
+      ],
+      "tags": ["sweet", "meal_prep", "no_added_sugar", "family"]
+    },
+    {
+      "id": "proteinov_mus_skir_kakao",
+      "name": "Протеинов шоколадов мус от скир",
+      "meal_types": ["dessert", "snack"], "protein": "dairy", "cuisine": "fitness",
+      "prep_min": 5, "cook_min": 0, "treat": true,
+      "ingredients": [
+        { "id": "skyr", "min_g": 150, "max_g": 250 },
+        { "id": "cocoa_powder", "min_g": 6, "max_g": 10 },
+        { "id": "honey", "min_g": 5, "max_g": 12 },
+        { "id": "vanilla", "g": 0.5 },
+        { "id": "dark_chocolate", "min_g": 0, "max_g": 10 },
+        { "id": "strawberries", "min_g": 0, "max_g": 80, "note": "за сервиране" }
+      ],
+      "steps": [
+        "Разбийте скира с какаото, меда и ванилията с телена бъркалка до гладък, пухкав крем.",
+        "Разпределете в чаша и охладете 10 минути.",
+        "Поръсете с настърган черен шоколад и сервирайте с ягоди."
+      ],
+      "tags": ["sweet", "high_protein", "quick", "no_bake"]
+    },
+    {
+      "id": "biskviti_fastacheno_maslo_ovesni",
+      "name": "Бисквити от фъстъчено масло и овесени ядки",
+      "meal_types": ["dessert", "snack"], "protein": "none", "cuisine": "fitness",
+      "prep_min": 10, "cook_min": 12, "batch_servings": 6, "keeps_days": 7, "treat": true,
+      "ingredients": [
+        { "id": "peanut_butter", "min_g": 15, "max_g": 20 },
+        { "id": "oats_rolled", "min_g": 15, "max_g": 25 },
+        { "id": "banana", "min_g": 20, "max_g": 30 },
+        { "id": "egg", "g": 10 },
+        { "id": "honey", "min_g": 3, "max_g": 6 },
+        { "id": "baking_powder", "g": 0.5 },
+        { "id": "dark_chocolate", "min_g": 0, "max_g": 5 }
+      ],
+      "steps": [
+        "Загрейте фурната на 180 °C и постелете тава с хартия за печене.",
+        "Намачкайте банана и го разбъркайте с фъстъченото масло, яйцето и меда.",
+        "Добавете овесените ядки, бакпулвера и по желание нарязания шоколад и разбъркайте.",
+        "Оформете 12 малки бисквити (по 2 на порция) и ги сплескайте с вилица.",
+        "Печете 10–12 минути и ги оставете да изстинат върху тавата, преди да ги местите."
+      ],
+      "tags": ["sweet", "meal_prep", "no_added_sugar"]
     }
   ]
 }

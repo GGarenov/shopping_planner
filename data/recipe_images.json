@@ -663,14 +663,6 @@
     "score": 1.11,
     "fetched": "2026-12-03"
   },
-  "tortila_yaitsa_spanak_sirene": {
-    "file": "/recipes/tortila_yaitsa_spanak_sirene-400.webp",
-    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=3305-rap-s-presni-zelenchuci-iaica-i-kolbas",
-    "source_title": "Рап с пресни зеленчуци, яйца и колбас",
-    "site": "1001recepti.com",
-    "score": 1.09,
-    "fetched": "2026-12-03"
-  },
   "yaicheni_mafini_zelenchutsi": {
     "file": "/recipes/yaicheni_mafini_zelenchutsi-400.webp",
     "source_url": "https://www.1001recepti.com/recipe/?recipe_id=121362-iaicheni-mufini-s-luk-chushka-slanina-i-kashkaval",
@@ -733,6 +725,692 @@
     "source_title": "Лесен и много вкусен домашен хумус",
     "site": "1001recepti.com",
     "score": 0.55,
+    "fetched": "2026-12-03"
+  },
+  "pechena_tikva_med_orehi": {
+    "file": "/recipes/pechena_tikva_med_orehi-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=107162-pechena-tikva-matilda-v-zaharen-sirop-s-med-orehi-stafidi-i-rom",
+    "source_title": "Печена тиква Матилда в захарен сироп с мед, орехи и ром",
+    "site": "1001recepti.com",
+    "score": 1.07,
+    "fetched": "2026-12-03"
+  },
+  "tikveni_mafini_ovesni": {
+    "file": "/recipes/tikveni_mafini_ovesni-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=114729-bananovo-tikveni-mufini",
+    "source_title": "Бананово-тиквени мъфини",
+    "site": "1001recepti.com",
+    "score": 1.13,
+    "fetched": "2026-12-03"
+  },
+  "energiyni_topcheta_furmi_kakao": {
+    "file": "/recipes/energiyni_topcheta_furmi_kakao-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=114653-energiini-topcheta-s-kakao-stafidi-kinoa-i-oveseni-iadki",
+    "source_title": "Енергийни топчета с какао, стафиди, киноа и овесени ядки",
+    "site": "1001recepti.com",
+    "score": 0.96,
+    "fetched": "2026-12-03"
+  },
+  "shokoladov_mus_avokado_banan": {
+    "file": "/recipes/shokoladov_mus_avokado_banan-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=112554-shokoladov-mus-s-avokado",
+    "source_title": "Шоколадов мус с авокадо",
+    "site": "1001recepti.com",
+    "score": 0.9,
+    "fetched": "2026-12-03"
+  },
+  "oriz_s_mlyako_kanela": {
+    "file": "/recipes/oriz_s_mlyako_kanela-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=2362-mliako-s-oriz-i-kanela",
+    "source_title": "Мляко с ориз и канела",
+    "site": "1001recepti.com",
+    "score": 1.15,
+    "fetched": "2026-12-03"
+  },
+  "pecheni_krushi_izvara_kanela": {
+    "file": "/recipes/pecheni_krushi_izvara_kanela-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=587-krushi-s-rom-i-kanela",
+    "source_title": "Печени круши с ром и канела на фурна",
+    "site": "1001recepti.com",
+    "score": 0.88,
+    "fetched": "2026-12-03"
+  },
+  "parfe_grutski_yogurt_gorski_plodove": {
+    "file": "/recipes/parfe_grutski_yogurt_gorski_plodove-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=118230-hrupkavo-parfe-s-kiselo-mliako-banan-iadki-shokolad-i-med",
+    "source_title": "Хрупкаво парфе с кисело мляко, банан, ядки, шоколад и мед",
+    "site": "1001recepti.com",
+    "score": 0.42,
+    "fetched": "2026-12-03"
+  },
+  "bananov_hlyab_orehi": {
+    "file": "/recipes/bananov_hlyab_orehi-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=4244-bananov-hliab-keks-sladkish-s-kiselo-mliako-orehi-i-med",
+    "source_title": "Бананов хляб / кекс / сладкиш с кисело мляко, орехи и мед",
+    "site": "1001recepti.com",
+    "score": 0.82,
+    "fetched": "2026-12-03"
+  },
+  "biskviti_fastacheno_maslo_ovesni": {
+    "file": "/recipes/biskviti_fastacheno_maslo_ovesni-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=113131-biskvitki-s-oveseni-iadki-stafidi-i-fustucheno-maslo-bez-pechene",
+    "source_title": "Бисквитки с овесени ядки, стафиди и фъстъчено масло без печене",
+    "site": "1001recepti.com",
+    "score": 1.11,
+    "fetched": "2026-12-03"
+  },
+  "salata_kinoa_nahut_sirene": {
+    "file": "/recipes/salata_kinoa_nahut_sirene-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=120492-salata-s-kinoa-nahut-domati-i-sirene-feta",
+    "source_title": "Салата с киноа, нахут, домати и сирене фета",
+    "site": "1001recepti.com",
+    "score": 1.11,
+    "fetched": "2026-12-03"
+  },
+  "tabule_bulgur_nahut": {
+    "file": "/recipes/tabule_bulgur_nahut-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=119716-salata-tabule-s-nahut-i-bulgur",
+    "source_title": "Салата табуле с нахут и булгур",
+    "site": "1001recepti.com",
+    "score": 1.13,
+    "fetched": "2026-12-03"
+  },
+  "bob_chorba_dzhodzhen": {
+    "file": "/recipes/bob_chorba_dzhodzhen-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=1897-bob-chorba-klasicheska-recepta",
+    "source_title": "Боб чорба - класическа рецепта",
+    "site": "1001recepti.com",
+    "score": 0.8,
+    "fetched": "2026-12-03"
+  },
+  "leshta_yahniya": {
+    "file": "/recipes/leshta_yahniya-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=1620-iahniia-ot-leshta-i-gubi",
+    "source_title": "Яхния от леща и гъби",
+    "site": "1001recepti.com",
+    "score": 1.13,
+    "fetched": "2026-12-03"
+  },
+  "chushki_byurek_na_furna": {
+    "file": "/recipes/chushki_byurek_na_furna-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=110426-panirani-chushki-burek-sus-sirene-na-furna",
+    "source_title": "Панирани чушки бюрек със сирене на фурна",
+    "site": "1001recepti.com",
+    "score": 1.11,
+    "fetched": "2026-12-03"
+  },
+  "zelenchukov_gyuvech_sirene_yaitse": {
+    "file": "/recipes/zelenchukov_gyuvech_sirene_yaitse-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=117711-bulgarski-zelenchukov-guvech",
+    "source_title": "Български зеленчуков гювеч",
+    "site": "1001recepti.com",
+    "score": 1.13,
+    "fetched": "2026-12-03"
+  },
+  "musaka_leshta": {
+    "file": "/recipes/musaka_leshta-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=959-musaka-s-leshta",
+    "source_title": "Постна мусака с леща, картофи, моркови и чушки и заливка от яйца, мляко и сметана на фурна",
+    "site": "1001recepti.com",
+    "score": 0.97,
+    "fetched": "2026-12-03"
+  },
+  "spanak_oriz_sirene": {
+    "file": "/recipes/spanak_oriz_sirene-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=1475-spanak-s-oriz-i-stafidi",
+    "source_title": "Спанак с ориз и стафиди",
+    "site": "1001recepti.com",
+    "score": 1.13,
+    "fetched": "2026-12-03"
+  },
+  "bob_na_furna": {
+    "file": "/recipes/bob_na_furna-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=100079-bob-po-trakiiski-na-furna",
+    "source_title": "Боб по тракийски на фурна",
+    "site": "1001recepti.com",
+    "score": 1.13,
+    "fetched": "2026-12-03"
+  },
+  "makaroni_na_furna_sirene_yaitsa": {
+    "file": "/recipes/makaroni_na_furna_sirene_yaitsa-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=3692-makaroni-sus-sirene-chedur-i-parmezan-po-amerikanski-na-furna",
+    "source_title": "Макарони със сирене чедър и пармезан по американски на фурна",
+    "site": "1001recepti.com",
+    "score": 1.09,
+    "fetched": "2026-12-03"
+  },
+  "musaka_tikvichki": {
+    "file": "/recipes/musaka_tikvichki-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=738-musaka-s-tikvichki",
+    "source_title": "Турска мусака с тиквички",
+    "site": "1001recepti.com",
+    "score": 1.13,
+    "fetched": "2026-12-03"
+  },
+  "falafel_na_furna_yogurtov_sos": {
+    "file": "/recipes/falafel_na_furna_yogurtov_sos-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=3951-pecheni-falafeli-ot-leshta-s-magdanod-i-chesun-na-furna",
+    "source_title": "Печени фалафели от леща с магданод и чесън на фурна",
+    "site": "1001recepti.com",
+    "score": 0.61,
+    "fetched": "2026-12-03"
+  },
+  "tofu_kari_tikva_oriz": {
+    "file": "/recipes/tofu_kari_tikva_oriz-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=115470-kuri-s-tofu-gubi-i-zelenchuci",
+    "source_title": "Къри с тофу, гъби и зеленчуци",
+    "site": "1001recepti.com",
+    "score": 0.65,
+    "fetched": "2026-12-03"
+  },
+  "rizoto_gabi_parmezan": {
+    "file": "/recipes/rizoto_gabi_parmezan-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=118450-gubeno-rizoto",
+    "source_title": "Гъбено ризото",
+    "site": "1001recepti.com",
+    "score": 1.15,
+    "fetched": "2026-12-03"
+  },
+  "pitsa_tortila_motsarela_zelenchutsi": {
+    "file": "/recipes/pitsa_tortila_motsarela_zelenchutsi-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=118999-vegetarianska-pica-s-mocarela-parmezan-i-zelenchuci",
+    "source_title": "Вегетарианска пица с моцарела, пармезан и зеленчуци",
+    "site": "1001recepti.com",
+    "score": 0.75,
+    "fetched": "2026-12-03"
+  },
+  "filiya_lyutenitsa_sirene_yaitse": {
+    "file": "/recipes/filiya_lyutenitsa_sirene_yaitse-400.webp",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%D0%9B%D1%83%D1%82%D0%B5%D0%BD%D0%B8%D1%86%D0%B0.jpg",
+    "source_title": "Лутеница",
+    "site": "Wikimedia Commons",
+    "credit": "Чакаровска, CC BY-SA 4.0",
+    "score": 1,
+    "fetched": "2026-12-03"
+  },
+  "tortila_yaitsa_spanak_sirene": {
+    "file": "/recipes/tortila_yaitsa_spanak_sirene-400.webp",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%D0%A2%D0%BE%D1%80%D1%82%D0%B8%D1%99%D0%B8_%D1%81%D0%BE_%D1%98%D0%B0%D1%98%D1%86%D0%B5_%D0%B8_%D1%81%D0%BF%D0%B0%D0%BD%D0%B0%D1%9C.jpg",
+    "source_title": "Тортиљи_со_јајце_и_спанаќ",
+    "site": "Wikimedia Commons",
+    "credit": "Gordana Adzieva, CC0",
+    "score": 1,
+    "fetched": "2026-12-03"
+  },
+  "popara_sirene": {
+    "file": "/recipes/popara_sirene-400.webp",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D0%BF%D0%B0%D1%80%D0%B0_(Popara).jpg",
+    "source_title": "Попара_(Popara)",
+    "site": "Wikimedia Commons",
+    "credit": "Чакаровска, CC BY-SA 4.0",
+    "score": 1,
+    "fetched": "2026-12-03"
+  },
+  "salata_bob_tsarevitsa_yaitse": {
+    "file": "/recipes/salata_bob_tsarevitsa_yaitse-400.webp",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bean_and_corn_salad,_with_peppers_etc._-_San_Francisco.jpg",
+    "source_title": "Bean_and_corn_salad,_with_peppers_etc._-_San_Francisco",
+    "site": "Wikimedia Commons",
+    "credit": "Daderot, CC0",
+    "score": 1,
+    "fetched": "2026-12-03"
+  },
+  "chili_bob_bez_meso": {
+    "file": "/recipes/chili_bob_bez_meso-400.webp",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Chilli_sine_carne_Zur_Tanne_Harsdorf.jpg",
+    "source_title": "Chilli_sine_carne_Zur_Tanne_Harsdorf",
+    "site": "Wikimedia Commons",
+    "credit": "Benreis, CC BY-SA 4.0",
+    "score": 1,
+    "fetched": "2026-12-03"
+  },
+  "proteinov_mus_skir_kakao": {
+    "file": "/recipes/proteinov_mus_skir_kakao-400.webp",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Chocolate_mousse_-_stonesoup.jpg",
+    "source_title": "Chocolate_mousse_-_stonesoup",
+    "site": "Wikimedia Commons",
+    "credit": "jules / stonesoup, CC BY 2.0",
+    "score": 1,
+    "fetched": "2026-12-03"
+  },
+  "pileshka_yahniya_kartofi": {
+    "file": "/recipes/pileshka_yahniya_kartofi-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=996-pile-s-grah",
+    "source_title": "Пилешка яхния с грах, моркови и картофи",
+    "site": "1001recepti.com",
+    "score": 1.11,
+    "fetched": "2026-12-03"
+  },
+  "pile_kiselo_zele_furna": {
+    "file": "/recipes/pile_kiselo_zele_furna-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=2647-pulneno-koledno-pile-sus-zele",
+    "source_title": "Пълнено коледно пиле с ориз и дробчета, печено в тава с кисело зеле на фурна",
+    "site": "1001recepti.com",
+    "score": 1.03,
+    "fetched": "2026-12-03"
+  },
+  "pileshko_gaben_sos_pyure": {
+    "file": "/recipes/pileshko_gaben_sos_pyure-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=121528-sote-ot-gubi-s-pileshko-file-i-kartofeno-pure",
+    "source_title": "Соте от гъби с пилешко филе и картофено пюре",
+    "site": "1001recepti.com",
+    "score": 0.82,
+    "fetched": "2026-12-03"
+  },
+  "pileshki_kyufteta_tikvichki": {
+    "file": "/recipes/pileshki_kyufteta_tikvichki-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=102090-pecheni-kufteta-ot-pileshko-meso-i-tikvichki-na-gril-tigan",
+    "source_title": "Печени кюфтета от пилешко месо и тиквички на грил тиган и запечени на фурна",
+    "site": "1001recepti.com",
+    "score": 1.05,
+    "fetched": "2026-12-03"
+  },
+  "pileshki_drobcheta_luk_oriz": {
+    "file": "/recipes/pileshki_drobcheta_luk_oriz-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=106901-purjeni-zadusheni-pileshki-drobcheta-s-oriz-kuri-luk-i-smetana-na-tigan",
+    "source_title": "Пържени / задушени пилешки дробчета с ориз, къри, лук и сметана на тиган",
+    "site": "1001recepti.com",
+    "score": 1.05,
+    "fetched": "2026-12-03"
+  },
+  "pileshki_gardi_kashkaval_domati": {
+    "file": "/recipes/pileshki_gardi_kashkaval_domati-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=713-pileshki-rulca-s-krushi",
+    "source_title": "Печени пълнени пилешки рулца от пържоли с плънка от круши и кашкавал под фолио на фурна",
+    "site": "1001recepti.com",
+    "score": 0.99,
+    "fetched": "2026-12-03"
+  },
+  "pileshko_brokoli_soev_sos_oriz": {
+    "file": "/recipes/pileshko_brokoli_soev_sos_oriz-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=1542-pileshko-file-glazirano-v-soev-sos",
+    "source_title": "Пилешко филе глазирано в соев сос, кафява захар, оцет и портокалов сок, печено на фурна с гарнитура от броколи на пара и бял ориз",
+    "site": "1001recepti.com",
+    "score": 0.91,
+    "fetched": "2026-12-03"
+  },
+  "pileshko_sote_chushki_kus_kus": {
+    "file": "/recipes/pileshko_sote_chushki_kus_kus-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=120511-pileshko-sote-sus-zelenchuci",
+    "source_title": "Пилешко соте със зеленчуци",
+    "site": "1001recepti.com",
+    "score": 0.65,
+    "fetched": "2026-12-03"
+  },
+  "pileshki_stripsove_furna_dip": {
+    "file": "/recipes/pileshki_stripsove_furna_dip-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=113100-hrupkavi-pileshki-krilca-s-chesun-i-parmezan-pechen-na-furna",
+    "source_title": "Хрупкави пилешки крилца с чесън и пармезан печен на фурна",
+    "site": "1001recepti.com",
+    "score": 0.63,
+    "fetched": "2026-12-03"
+  },
+  "pileshki_butcheta_kiselo_mlyako_bulgur": {
+    "file": "/recipes/pileshki_butcheta_kiselo_mlyako_bulgur-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=113432-hrupkavi-sochni-pileshki-butcheta-na-furna",
+    "source_title": "Хрупкави сочни пилешки бутчета на фурна",
+    "site": "1001recepti.com",
+    "score": 1.11,
+    "fetched": "2026-12-03"
+  },
+  "svinska_kavarma_gyuvech": {
+    "file": "/recipes/svinska_kavarma_gyuvech-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=104060-kavurma-sus-svinsko-meso-morkovi-gubi-domati-i-luk-v-guvech",
+    "source_title": "Кавърма със свинско месо, моркови, гъби, доматен сос и лук в гювеч",
+    "site": "1001recepti.com",
+    "score": 1.03,
+    "fetched": "2026-12-03"
+  },
+  "svinski_shishcheta_kartofi": {
+    "file": "/recipes/svinski_shishcheta_kartofi-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=1560-svinski-shishcheta",
+    "source_title": "Печени свински шишчета с чушки на фурна, поднесени с гарнитура от пресни картофки соте",
+    "site": "1001recepti.com",
+    "score": 1.03,
+    "fetched": "2026-12-03"
+  },
+  "svinsko_s_praz": {
+    "file": "/recipes/svinsko_s_praz-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=380-smokinova-kavurma",
+    "source_title": "Свинска кавърма със сушени смокини и праз",
+    "site": "1001recepti.com",
+    "score": 1.09,
+    "fetched": "2026-12-03"
+  },
+  "svinsko_kartofi_furna": {
+    "file": "/recipes/svinsko_kartofi_furna-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=116360-svinsko-file-s-pecheni-kartofi-i-zelenchuci-na-furna",
+    "source_title": "Свинско филе с печени картофи и зеленчуци на фурна",
+    "site": "1001recepti.com",
+    "score": 1.09,
+    "fetched": "2026-12-03"
+  },
+  "svinsko_oriz_chushki": {
+    "file": "/recipes/svinsko_oriz_chushki-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=1247-slavianski-guvech",
+    "source_title": "Славянски гювеч със свинско месо от бут, домати, ориз, чушки и маслини в тава",
+    "site": "1001recepti.com",
+    "score": 1.01,
+    "fetched": "2026-12-03"
+  },
+  "svinsko_file_gorchichen_sos_bulgur": {
+    "file": "/recipes/svinsko_file_gorchichen_sos_bulgur-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=110752-svinsko-kontra-file-s-meden-sos",
+    "source_title": "Свинско контра филе с меден сос",
+    "site": "1001recepti.com",
+    "score": 0.75,
+    "fetched": "2026-12-03"
+  },
+  "svinsko_sladko_kiselo_oriz": {
+    "file": "/recipes/svinsko_sladko_kiselo_oriz-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=3921-svinsko-sus-sladko-kisel-sos-s-ananas-cheri-domati-i-grah-i-garnitura-s-oriz",
+    "source_title": "Пържено свинско месо със сладко кисел сос с ананас, чери домати и грах и гарнитура с ориз",
+    "site": "1001recepti.com",
+    "score": 1.01,
+    "fetched": "2026-12-03"
+  },
+  "svinski_medalyoni_pecheni_zelenchutsi": {
+    "file": "/recipes/svinski_medalyoni_pecheni_zelenchutsi-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=101455-svinsko-meso-sus-zelenchuci-po-kitaiski",
+    "source_title": "Задушено свинско бон филе със зеленчуци (чушки, лук и моркови) по китайски на уок тиган",
+    "site": "1001recepti.com",
+    "score": 1.01,
+    "fetched": "2026-12-03"
+  },
+  "svinsko_pyure_zadusheni_zelenchutsi": {
+    "file": "/recipes/svinsko_pyure_zadusheni_zelenchutsi-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=121816-zadusheni-svinski-kotleti-sus-sos-ot-kiseli-krastavichki-i-kartofeno-pure",
+    "source_title": "Задушени свински котлети със сос от кисели краставички и картофено пюре",
+    "site": "1001recepti.com",
+    "score": 1.07,
+    "fetched": "2026-12-03"
+  },
+  "svinsko_byal_bob_furna": {
+    "file": "/recipes/svinsko_byal_bob_furna-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=101699-pechen-bial-bob-s-pusheni-svinski-gurdi-na-furna",
+    "source_title": "Печен бял боб с пушени свински гърди на фурна",
+    "site": "1001recepti.com",
+    "score": 1.09,
+    "fetched": "2026-12-03"
+  },
+  "teleshko_vareno_zelenchutsi": {
+    "file": "/recipes/teleshko_vareno_zelenchutsi-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=1341-teleshko-vareno",
+    "source_title": "Вкусно телешко варено със зеленчуци - картофи, моркови и лук - класическа телешка супа",
+    "site": "1001recepti.com",
+    "score": 1.03,
+    "fetched": "2026-12-03"
+  },
+  "teleshki_gulash_kartofi": {
+    "file": "/recipes/teleshki_gulash_kartofi-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=118610-ungarski-gulash-s-teleshko-meso-i-kartofi",
+    "source_title": "Унгарски гулаш с телешко месо и картофи",
+    "site": "1001recepti.com",
+    "score": 1.11,
+    "fetched": "2026-12-03"
+  },
+  "teleshko_gabi_pyure": {
+    "file": "/recipes/teleshko_gabi_pyure-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=121019-teleshko-burginioon-s-gubi-i-kartofeno-pure",
+    "source_title": "Телешко бургиньон с гъби и картофено пюре",
+    "site": "1001recepti.com",
+    "score": 1.13,
+    "fetched": "2026-12-03"
+  },
+  "kebapcheta_furna_pecheni_chushki": {
+    "file": "/recipes/kebapcheta_furna_pecheni_chushki-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=103359-kebapcheta-na-skara",
+    "source_title": "Кебапчета на скара",
+    "site": "1001recepti.com",
+    "score": 1.13,
+    "fetched": "2026-12-03"
+  },
+  "teleshko_stir_fry_brokoli_oriz": {
+    "file": "/recipes/teleshko_stir_fry_brokoli_oriz-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=116622-orientalski-uok-sus-skaridi-teleshko-i-brokoli",
+    "source_title": "Ориенталски уок със скариди, телешко и броколи",
+    "site": "1001recepti.com",
+    "score": 1.09,
+    "fetched": "2026-12-03"
+  },
+  "tikvichki_palneni_kayma": {
+    "file": "/recipes/tikvichki_palneni_kayma-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=120666-tikvichki-pulneni-s-kinoa-i-kaima",
+    "source_title": "Тиквички, пълнени с киноа и кайма",
+    "site": "1001recepti.com",
+    "score": 1.13,
+    "fetched": "2026-12-03"
+  },
+  "makaroni_kayma_furna": {
+    "file": "/recipes/makaroni_kayma_furna-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=112754-pasticio-grucko-iastie-s-makaroni-domaten-sos-s-kaima-i-sos-beshamel-na-furna",
+    "source_title": "Пастицио – гръцко ястие с макарони, доматен сос с кайма и сос Бешамел на фурна",
+    "site": "1001recepti.com",
+    "score": 1.03,
+    "fetched": "2026-12-03"
+  },
+  "kyufteta_doma_sos_oriz": {
+    "file": "/recipes/kyufteta_doma_sos_oriz-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=120566-kufteta-s-oriz-i-domaten-sos",
+    "source_title": "Кюфтета с ориз и доматен сос",
+    "site": "1001recepti.com",
+    "score": 1.15,
+    "fetched": "2026-12-03"
+  },
+  "burger_marulya_sladki_kartofi": {
+    "file": "/recipes/burger_marulya_sladki_kartofi-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=112421-sochni-kufteta-ot-teleshko-meso-za-burgeri",
+    "source_title": "Сочни кюфтета от телешко месо за бургери",
+    "site": "1001recepti.com",
+    "score": 0.55,
+    "fetched": "2026-12-03"
+  },
+  "zele_kayma_furna": {
+    "file": "/recipes/zele_kayma_furna-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=120200-oriz-s-kaima-i-kiselo-zele",
+    "source_title": "Ориз с кайма и кисело зеле",
+    "site": "1001recepti.com",
+    "score": 1.11,
+    "fetched": "2026-12-03"
+  },
+  "byala_riba_domati_maslini": {
+    "file": "/recipes/byala_riba_domati_maslini-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=111598-riba-hek-s-domati-i-kashkaval-na-furna",
+    "source_title": "Риба хек или треска с домати и кашкавал на фурна",
+    "site": "1001recepti.com",
+    "score": 1.09,
+    "fetched": "2026-12-03"
+  },
+  "syomga_medeno_gorchichen_sos_sladki_kartofi": {
+    "file": "/recipes/syomga_medeno_gorchichen_sos_sladki_kartofi-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=106118-sioomga-na-tigan-ovkusena-sus-zehtin-sol-i-piper-i-medeno-gorchichen-sos-s-bialo-vino-i-rozmarin",
+    "source_title": "Филе от риба сьомга с кожа на тиган, овкусена със зехтин, сол и пипер и медено горчичен сос с бяло вино и розмарин",
+    "site": "1001recepti.com",
+    "score": 0.64,
+    "fetched": "2026-12-03"
+  },
+  "pastarva_bademi_zelenchutsi": {
+    "file": "/recipes/pastarva_bademi_zelenchutsi-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=111615-file-pusturva-vuv-folio-pecheno-na-furna-s-garnitura-ot-zadusheni-zelenchuci",
+    "source_title": "Филе пъстърва във фолио печено на фурна с гарнитура от задушени зеленчуци",
+    "site": "1001recepti.com",
+    "score": 0.82,
+    "fetched": "2026-12-03"
+  },
+  "ribni_kyufteta_pyure": {
+    "file": "/recipes/ribni_kyufteta_pyure-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=117883-ribni-kufteta",
+    "source_title": "Рибни кюфтета",
+    "site": "1001recepti.com",
+    "score": 0.55,
+    "fetched": "2026-12-03"
+  },
+  "skaridi_saganaki_oriz": {
+    "file": "/recipes/skaridi_saganaki_oriz-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=112724-grucki-skaridi-saganaki-s-domati-uzo-i-sirene-feta",
+    "source_title": "Гръцки скариди саганаки с домати, узо и сирене фета",
+    "site": "1001recepti.com",
+    "score": 1.09,
+    "fetched": "2026-12-03"
+  },
+  "pasta_riba_ton_domati": {
+    "file": "/recipes/pasta_riba_ton_domati-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=117330-papardele-pasta-s-riba-ton-i-domaten-sos",
+    "source_title": "Папарделе паста с риба тон и доматен сос",
+    "site": "1001recepti.com",
+    "score": 1.11,
+    "fetched": "2026-12-03"
+  },
+  "riba_plakiya": {
+    "file": "/recipes/riba_plakiya-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=100258-skumriia-plakiia-s-celina-na-furna",
+    "source_title": "Печена риба скумрия плакия с целина, лук и домати на фурна",
+    "site": "1001recepti.com",
+    "score": 1.03,
+    "fetched": "2026-12-03"
+  },
+  "oriz_skaridi_zelenchutsi": {
+    "file": "/recipes/oriz_skaridi_zelenchutsi-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=121437-skaridi-s-chesun-i-zelenchukov-oriz",
+    "source_title": "Скариди с чесън и зеленчуков ориз",
+    "site": "1001recepti.com",
+    "score": 1.13,
+    "fetched": "2026-12-03"
+  },
+  "ribni_takos_zelka": {
+    "file": "/recipes/ribni_takos_zelka-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=121965-hrupkavi-takos-sus-skaridi-avokado-i-priasno-sirene",
+    "source_title": "Хрупкави такос със скариди, авокадо и прясно сирене",
+    "site": "1001recepti.com",
+    "score": 0.46,
+    "fetched": "2026-12-03"
+  },
+  "syomga_teriyaki_oriz_brokoli": {
+    "file": "/recipes/syomga_teriyaki_oriz_brokoli-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=3924-sioomga-sus-sos-teriiaki-vurhu-kafiav-oriz-carevica-i-zelen-bob",
+    "source_title": "Печена риба сьомга със сос Терияки върху кафяв ориз, царевица и зелен боб на фурна",
+    "site": "1001recepti.com",
+    "score": 0.74,
+    "fetched": "2026-12-03"
+  },
+  "salata_pushena_syomga_kartofi_kopar": {
+    "file": "/recipes/salata_pushena_syomga_kartofi_kopar-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=118946-salata-s-pushena-sioomga",
+    "source_title": "Салата с пушена сьомга",
+    "site": "1001recepti.com",
+    "score": 1.15,
+    "fetched": "2026-12-03"
+  },
+  "salata_pileshko_tsarevitsa_kiselo_mlyako": {
+    "file": "/recipes/salata_pileshko_tsarevitsa_kiselo_mlyako-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=116845-pileshka-salata-s-krastavici-domati-carevica-i-maioneza",
+    "source_title": "Пилешка салата с краставици, домати, царевица и майонеза",
+    "site": "1001recepti.com",
+    "score": 1.09,
+    "fetched": "2026-12-03"
+  },
+  "topla_salata_teleshko_bulgur_chushki": {
+    "file": "/recipes/topla_salata_teleshko_bulgur_chushki-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=116389-salata-sus-sirene-halumi-i-teleshko-meso",
+    "source_title": "Салата със сирене халуми и телешко месо",
+    "site": "1001recepti.com",
+    "score": 1.09,
+    "fetched": "2026-12-03"
+  },
+  "sredizemnomorska_salata_riba_ton_maslini_bob": {
+    "file": "/recipes/sredizemnomorska_salata_riba_ton_maslini_bob-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=114869-sredizemnomorska-salata-s-riba-ton-spanak-i-nahut-ot-konserva",
+    "source_title": "Средиземноморска салата с риба тон, спанак и нахут от консерва",
+    "site": "1001recepti.com",
+    "score": 0.8,
+    "fetched": "2026-12-03"
+  },
+  "salata_skaridi_avokado": {
+    "file": "/recipes/salata_skaridi_avokado-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=115984-salata-sus-skaridi-mango-i-avokado",
+    "source_title": "Салата със скариди, манго и авокадо",
+    "site": "1001recepti.com",
+    "score": 1.13,
+    "fetched": "2026-12-03"
+  },
+  "salata_leshta_sirene_domati": {
+    "file": "/recipes/salata_leshta_sirene_domati-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=114223-salata-s-kus-kus-leshta-domati-i-sirene",
+    "source_title": "Салата с кус кус, леща, домати и сирене",
+    "site": "1001recepti.com",
+    "score": 1.13,
+    "fetched": "2026-12-03"
+  },
+  "salata_pechena_tikva_kinoa_sirene": {
+    "file": "/recipes/salata_pechena_tikva_kinoa_sirene-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=114377-salata-s-kinoa-sirene-feta-i-zapechena-tikva",
+    "source_title": "Салата с киноа, сирене фета и запечена тиква",
+    "site": "1001recepti.com",
+    "score": 0.93,
+    "fetched": "2026-12-03"
+  },
+  "ovcharska_salata_pileshko": {
+    "file": "/recipes/ovcharska_salata_pileshko-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=118003-klasicheska-ovcharska-salata",
+    "source_title": "Класическа овчарска салата",
+    "site": "1001recepti.com",
+    "score": 0.82,
+    "fetched": "2026-12-03"
+  },
+  "horiatiki_nahut": {
+    "file": "/recipes/horiatiki_nahut-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=117807-grucka-selska-salata-s-feta-sirene",
+    "source_title": "Гръцка селска салата с фета сирене",
+    "site": "1001recepti.com",
+    "score": 0.88,
+    "fetched": "2026-12-03"
+  },
+  "pileshka_supa_avgolemono": {
+    "file": "/recipes/pileshka_supa_avgolemono-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=112470-grucka-pileshka-supa-s-oriz-i-limon",
+    "source_title": "Гръцка пилешка супа с ориз и лимон",
+    "site": "1001recepti.com",
+    "score": 1.13,
+    "fetched": "2026-12-03"
+  },
+  "supa_topcheta": {
+    "file": "/recipes/supa_topcheta-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=3832-domatena-supa-topcheta-s-lutenica",
+    "source_title": "Доматена супа топчета с лютеница",
+    "site": "1001recepti.com",
+    "score": 1.11,
+    "fetched": "2026-12-03"
+  },
+  "ribena_chorba": {
+    "file": "/recipes/ribena_chorba-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=1797-ribena-chorba",
+    "source_title": "Рибена чорба (супа) с шаран",
+    "site": "1001recepti.com",
+    "score": 1.11,
+    "fetched": "2026-12-03"
+  },
+  "kurban_chorba_teleshko": {
+    "file": "/recipes/kurban_chorba_teleshko-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=111674-bistra-kurban-chorba-ot-agneshko-meso",
+    "source_title": "Бистра курбан чорба от агнешко месо (супа)",
+    "site": "1001recepti.com",
+    "score": 1.07,
+    "fetched": "2026-12-03"
+  },
+  "krem_supa_tikva_leshta": {
+    "file": "/recipes/krem_supa_tikva_leshta-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=105187-krem-supa-ot-chervena-leshta-tikva-luk-morkov-djindjifil-i-kurkuma",
+    "source_title": "Крем супа от червена леща, тиква, лук, морков, джинджифил и куркума",
+    "site": "1001recepti.com",
+    "score": 1.07,
+    "fetched": "2026-12-03"
+  },
+  "krem_supa_brokoli_pileshko": {
+    "file": "/recipes/krem_supa_brokoli_pileshko-400.webp",
+    "source_url": "https://www.1001recepti.com/recipe/?recipe_id=102-krem-supa-s-brokoli",
+    "source_title": "Крем супа (чорба) с броколи, картофи, моркови и сирене пармезан",
+    "site": "1001recepti.com",
+    "score": 0.82,
     "fetched": "2026-12-03"
   }
 }

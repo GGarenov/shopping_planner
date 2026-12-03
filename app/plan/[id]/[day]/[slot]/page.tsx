@@ -74,7 +74,7 @@ export default async function MealPage({ params }: { params: Promise<{ id: strin
           {/* eslint-disable-next-line @next/next/no-img-element -- pre-sized 800 px WebP from public/recipes */}
           <img src={photo.large} alt={name} width={800} height={800} className="aspect-square w-full rounded-3xl object-cover shadow-sm" />
           <figcaption className="text-right text-xs text-subtle">
-            {t("photoNote")}{" "}
+            {t("photoNote")} {photo.credit ? `${photo.credit}, ` : null}
             <a href={photo.sourceUrl} target="_blank" rel="noopener noreferrer" className="underline">
               {photo.site}
             </a>

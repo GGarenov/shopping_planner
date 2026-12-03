@@ -143,6 +143,249 @@
         "Полейте със соев сос и лимонов сок."
       ],
       "tags": ["high_protein", "no_cook_protein"]
+    },
+    {
+      "id": "byala_riba_domati_maslini",
+      "name": "Бяла риба на фурна с домати и маслини",
+      "meal_types": ["lunch", "dinner"], "protein": "fish", "cuisine": "international",
+      "prep_min": 10, "cook_min": 25,
+      "ingredients": [
+        { "id": "white_fish", "min_g": 150, "max_g": 250 },
+        { "id": "tomato", "g": 120 },
+        { "id": "olives", "min_g": 20, "max_g": 40 },
+        { "id": "onion", "g": 30 },
+        { "id": "olive_oil", "g": 8 },
+        { "id": "oregano", "g": 1 },
+        { "id": "lemon", "g": 10 },
+        { "id": "salt", "g": 1.5 },
+        { "id": "potato", "min_g": 0, "max_g": 200, "note": "варени картофи за гарнитура" }
+      ],
+      "steps": [
+        "Загрейте фурната на 200 °C.",
+        "Наредете рибата в тава, посолете и полейте с лимоновия сок.",
+        "Покрийте с нарязаните домати, лук и маслини, поръсете с ригана и полейте със зехтина.",
+        "Печете 20–25 минути, докато рибата се разделя лесно. Сервирайте с варени картофи."
+      ],
+      "tags": ["high_protein", "low_carb_friendly", "omega3"]
+    },
+    {
+      "id": "syomga_medeno_gorchichen_sos_sladki_kartofi",
+      "name": "Сьомга с медено-горчичен сос и сладки картофи",
+      "meal_types": ["lunch", "dinner"], "protein": "fish", "cuisine": "international",
+      "prep_min": 10, "cook_min": 30,
+      "ingredients": [
+        { "id": "salmon", "min_g": 120, "max_g": 200 },
+        { "id": "sweet_potato", "min_g": 150, "max_g": 250 },
+        { "id": "mustard", "g": 10 },
+        { "id": "honey", "g": 8 },
+        { "id": "lemon", "g": 5 },
+        { "id": "olive_oil", "g": 6 },
+        { "id": "salt", "g": 1.5 },
+        { "id": "spinach_fresh", "min_g": 0, "max_g": 80, "note": "салата за сервиране" }
+      ],
+      "steps": [
+        "Загрейте фурната на 210 °C. Нарежете сладките картофи на кубчета, разбъркайте ги със зехтина и малко сол и ги печете 15 минути.",
+        "Разбъркайте горчицата, меда и лимоновия сок.",
+        "Сложете сьомгата при картофите, намажете я със соса и печете още 12–15 минути.",
+        "Сервирайте със салата от пресен спанак."
+      ],
+      "tags": ["high_protein", "omega3"]
+    },
+    {
+      "id": "pastarva_bademi_zelenchutsi",
+      "name": "Пъстърва с бадеми и задушени зеленчуци",
+      "meal_types": ["lunch", "dinner"], "protein": "fish", "cuisine": "international",
+      "prep_min": 10, "cook_min": 20,
+      "ingredients": [
+        { "id": "trout", "min_g": 200, "max_g": 320 },
+        { "id": "almonds", "min_g": 10, "max_g": 20 },
+        { "id": "butter", "g": 8 },
+        { "id": "lemon", "g": 10 },
+        { "id": "green_beans_frozen", "min_g": 100, "max_g": 150 },
+        { "id": "carrot", "g": 50 },
+        { "id": "salt", "g": 1.5 }
+      ],
+      "steps": [
+        "Почистете пъстървата, посолете я отвътре и отвън.",
+        "Изпечете я в половината масло по 5–6 минути от страна, докато кожата стане хрупкава.",
+        "В отделен съд задушете зеления боб и нарязания морков с малко вода 8–10 минути.",
+        "Запечете нарязаните бадеми в останалото масло 1–2 минути, добавете лимоновия сок и полейте рибата."
+      ],
+      "tags": ["high_protein", "omega3"]
+    },
+    {
+      "id": "ribni_kyufteta_pyure",
+      "name": "Рибни кюфтета на фурна с картофено пюре",
+      "meal_types": ["lunch", "dinner"], "protein": "fish", "cuisine": "bulgarian",
+      "prep_min": 20, "cook_min": 30,
+      "ingredients": [
+        { "id": "white_fish", "min_g": 150, "max_g": 230 },
+        { "id": "egg", "g": 20 },
+        { "id": "oats_rolled", "g": 15 },
+        { "id": "onion", "g": 20 },
+        { "id": "dill", "g": 4 },
+        { "id": "lemon", "g": 5 },
+        { "id": "salt", "g": 1.5 },
+        { "id": "sunflower_oil", "g": 4 },
+        { "id": "potato", "min_g": 150, "max_g": 250 },
+        { "id": "milk_low_fat", "g": 50 },
+        { "id": "butter", "g": 5 }
+      ],
+      "steps": [
+        "Смелете рибата (или я нарежете много ситно) и я смесете с яйцето, овесените ядки, ситно нарязания лук, копъра, лимоновия сок и солта.",
+        "Оформете кюфтета, наредете ги в тава с хартия, намажете ги с олиото и печете на 200 °C 20 минути.",
+        "Сварете картофите и ги намачкайте с млякото и маслото.",
+        "Сервирайте кюфтетата с пюрето."
+      ],
+      "tags": ["high_protein", "family"]
+    },
+    {
+      "id": "skaridi_saganaki_oriz",
+      "name": "Скариди саганаки с домати и сирене",
+      "meal_types": ["lunch", "dinner"], "protein": "seafood", "cuisine": "international",
+      "prep_min": 10, "cook_min": 20,
+      "ingredients": [
+        { "id": "shrimp", "min_g": 130, "max_g": 220 },
+        { "id": "tomatoes_canned", "g": 150 },
+        { "id": "feta_cheese", "min_g": 30, "max_g": 50 },
+        { "id": "onion", "g": 30 },
+        { "id": "garlic", "g": 3 },
+        { "id": "olive_oil", "g": 8 },
+        { "id": "oregano", "g": 1 },
+        { "id": "rice_white", "min_g": 40, "max_g": 80 },
+        { "id": "parsley", "g": 3 }
+      ],
+      "steps": [
+        "Сварете ориза.",
+        "Задушете лука и чесъна в зехтина 3 минути, добавете доматите и ригана и гответе 8 минути, докато сосът се сгъсти.",
+        "Добавете почистените скариди и ги гответе 3–4 минути, докато порозовеят.",
+        "Поръсете с натрошеното сирене, оставете 2 минути под капак да омекне и сервирайте с ориза, поръсено с магданоз."
+      ],
+      "tags": ["high_protein", "quick"]
+    },
+    {
+      "id": "pasta_riba_ton_domati",
+      "name": "Паста с риба тон и домати",
+      "meal_types": ["lunch", "dinner"], "protein": "fish", "cuisine": "international",
+      "prep_min": 5, "cook_min": 15,
+      "ingredients": [
+        { "id": "pasta", "min_g": 70, "max_g": 110 },
+        { "id": "tuna_canned_water", "min_g": 80, "max_g": 150 },
+        { "id": "tomatoes_canned", "g": 150 },
+        { "id": "onion", "g": 30 },
+        { "id": "garlic", "g": 3 },
+        { "id": "olive_oil", "g": 8 },
+        { "id": "olives", "min_g": 0, "max_g": 30 },
+        { "id": "oregano", "g": 1 },
+        { "id": "salt", "g": 1.5 }
+      ],
+      "steps": [
+        "Сварете пастата според указанията на опаковката.",
+        "Задушете лука и чесъна в зехтина 3 минути, добавете доматите и ригана и гответе 8 минути.",
+        "Добавете отцедената риба тон и по желание маслините и затоплете 2 минути.",
+        "Разбъркайте с пастата."
+      ],
+      "tags": ["high_protein", "quick", "budget"]
+    },
+    {
+      "id": "riba_plakiya",
+      "name": "Риба плакия",
+      "meal_types": ["lunch", "dinner"], "protein": "fish", "cuisine": "bulgarian",
+      "prep_min": 15, "cook_min": 35,
+      "ingredients": [
+        { "id": "white_fish", "min_g": 150, "max_g": 250 },
+        { "id": "onion", "g": 80 },
+        { "id": "tomato", "g": 100 },
+        { "id": "carrot", "g": 30 },
+        { "id": "tomato_paste", "g": 10 },
+        { "id": "sunflower_oil", "g": 10 },
+        { "id": "paprika", "g": 1 },
+        { "id": "lemon", "g": 10 },
+        { "id": "salt", "g": 1.5 },
+        { "id": "parsley", "g": 5 },
+        { "id": "bread_wholewheat", "min_g": 0, "max_g": 70, "step_g": 35, "note": "за сервиране" }
+      ],
+      "steps": [
+        "Задушете нарязания на полумесеци лук и настъргания морков в олиото 8 минути.",
+        "Добавете червения пипер, доматеното пюре и нарязаните домати и гответе още 5 минути.",
+        "Разпределете половината зеленчуци в тава, наредете рибата, посолете и покрийте с останалите зеленчуци и резени лимон.",
+        "Печете на 200 °C 25 минути. Поръсете с магданоз."
+      ],
+      "tags": ["high_protein", "family", "omega3"]
+    },
+    {
+      "id": "oriz_skaridi_zelenchutsi",
+      "name": "Ориз със скариди и зеленчуци",
+      "meal_types": ["lunch", "dinner"], "protein": "seafood", "cuisine": "international",
+      "prep_min": 10, "cook_min": 25,
+      "ingredients": [
+        { "id": "shrimp", "min_g": 120, "max_g": 200 },
+        { "id": "rice_white", "min_g": 60, "max_g": 90 },
+        { "id": "peas_frozen", "g": 50 },
+        { "id": "pepper_sweet", "g": 60 },
+        { "id": "onion", "g": 30 },
+        { "id": "tomatoes_canned", "g": 60 },
+        { "id": "garlic", "g": 3 },
+        { "id": "olive_oil", "g": 8 },
+        { "id": "paprika", "g": 1.5 },
+        { "id": "salt", "g": 1.5 },
+        { "id": "lemon", "g": 10 }
+      ],
+      "steps": [
+        "Задушете лука, чушката и чесъна в зехтина 4 минути, добавете ориза и червения пипер и бъркайте 1 минута.",
+        "Добавете доматите, солта и двойно количество гореща вода и гответе на слаб огън 15 минути.",
+        "Добавете граха и скаридите отгоре, покрийте и гответе още 5–6 минути.",
+        "Полейте с лимонов сок."
+      ],
+      "tags": ["high_protein", "one_pan"]
+    },
+    {
+      "id": "ribni_takos_zelka",
+      "name": "Рибни такос с хрупкаво зеле",
+      "meal_types": ["lunch", "dinner"], "protein": "fish", "cuisine": "international",
+      "prep_min": 15, "cook_min": 12,
+      "ingredients": [
+        { "id": "white_fish", "min_g": 130, "max_g": 200 },
+        { "id": "tortilla", "min_g": 60, "max_g": 120, "step_g": 60 },
+        { "id": "cabbage", "g": 80 },
+        { "id": "greek_yogurt", "g": 40 },
+        { "id": "lemon", "g": 10 },
+        { "id": "paprika", "g": 1 },
+        { "id": "cumin", "g": 0.5 },
+        { "id": "olive_oil", "g": 6 },
+        { "id": "salt", "g": 1.5 },
+        { "id": "avocado", "min_g": 0, "max_g": 60 }
+      ],
+      "steps": [
+        "Поръсете рибата с червения пипер, кимиона и солта и я изпечете в зехтина по 3–4 минути от страна. Разделете я на парчета.",
+        "Нарежете зелето на тънки ивици и го разбъркайте с половината лимонов сок и щипка сол.",
+        "Разбъркайте йогурта с останалия лимонов сок.",
+        "Затоплете тортилите и ги напълнете със зелето, рибата, соса и по желание авокадо."
+      ],
+      "tags": ["high_protein", "quick"]
+    },
+    {
+      "id": "syomga_teriyaki_oriz_brokoli",
+      "name": "Сьомга терияки с ориз и броколи",
+      "meal_types": ["lunch", "dinner"], "protein": "fish", "cuisine": "international",
+      "prep_min": 10, "cook_min": 20,
+      "ingredients": [
+        { "id": "salmon", "min_g": 120, "max_g": 200 },
+        { "id": "rice_white", "min_g": 50, "max_g": 90 },
+        { "id": "broccoli_frozen", "min_g": 100, "max_g": 200 },
+        { "id": "soy_sauce", "g": 15 },
+        { "id": "honey", "g": 8 },
+        { "id": "ginger", "g": 3 },
+        { "id": "garlic", "g": 2 },
+        { "id": "sunflower_oil", "g": 4 }
+      ],
+      "steps": [
+        "Сварете ориза и сварете броколите на пара.",
+        "Разбъркайте соевия сос, меда, настъргания джинджифил, чесъна и 2 супени лъжици вода.",
+        "Запечете сьомгата в олиото по 3–4 минути от страна.",
+        "Залейте с соса и гответе още 1–2 минути, като поливате рибата, докато сосът загъстее. Сервирайте с ориза и броколите."
+      ],
+      "tags": ["high_protein", "quick", "omega3"]
     }
   ]
 }

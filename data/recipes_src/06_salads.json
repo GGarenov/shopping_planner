@@ -220,6 +220,314 @@
         "Смесете всичко и подправете с лимонов сок, зехтин, кимион и сол."
       ],
       "tags": ["no_cook", "quick", "meal_prep"]
+    },
+    {
+      "id": "salata_kinoa_nahut_sirene",
+      "name": "Салата с киноа, нахут и сирене",
+      "meal_types": ["lunch", "dinner"], "protein": "legumes", "cuisine": "international",
+      "prep_min": 10, "cook_min": 15, "batch_servings": 2, "keeps_days": 2,
+      "ingredients": [
+        { "id": "quinoa", "min_g": 50, "max_g": 80 },
+        { "id": "chickpeas_canned", "min_g": 80, "max_g": 150 },
+        { "id": "feta_cheese", "min_g": 40, "max_g": 80 },
+        { "id": "cucumber", "g": 80 },
+        { "id": "tomato", "g": 80 },
+        { "id": "olive_oil", "g": 10 },
+        { "id": "lemon", "g": 10 },
+        { "id": "parsley", "g": 5 },
+        { "id": "salt", "g": 1 }
+      ],
+      "steps": [
+        "Измийте киноата в цедка и я сварете в двойно количество подсолена вода 12–15 минути. Оставете я да изстине.",
+        "Нарежете краставицата и доматите на кубчета, а магданоза на ситно.",
+        "Разбъркайте киноата, отцедения нахут и зеленчуците със зехтина и лимоновия сок.",
+        "Поръсете с натрошеното сирене."
+      ],
+      "tags": ["meal_prep", "high_protein", "fiber"]
+    },
+    {
+      "id": "tabule_bulgur_nahut",
+      "name": "Табуле с булгур и нахут",
+      "meal_types": ["lunch", "dinner"], "protein": "legumes", "cuisine": "international",
+      "prep_min": 15, "cook_min": 10, "batch_servings": 2, "keeps_days": 2,
+      "ingredients": [
+        { "id": "bulgur", "min_g": 50, "max_g": 80 },
+        { "id": "chickpeas_canned", "min_g": 100, "max_g": 200 },
+        { "id": "parsley", "g": 20 },
+        { "id": "tomato", "g": 80 },
+        { "id": "cucumber", "g": 60 },
+        { "id": "lemon", "g": 15 },
+        { "id": "olive_oil", "g": 10 },
+        { "id": "mint_dried", "g": 0.5 },
+        { "id": "salt", "g": 1 },
+        { "id": "feta_cheese", "min_g": 0, "max_g": 60, "note": "по желание" }
+      ],
+      "steps": [
+        "Залейте булгура с толкова вряла подсолена вода, колкото да го покрие с 1 см, покрийте и оставете 15 минути да набъбне.",
+        "Нарежете на ситно магданоза, доматите и краставицата.",
+        "Разрохкайте булгура с вилица и го разбъркайте със зеленчуците, отцедения нахут, джоджена, лимоновия сок и зехтина.",
+        "Оставете 10 минути да се овкуси. По желание поръсете с натрошено сирене."
+      ],
+      "tags": ["meal_prep", "fiber"]
+    },
+    {
+      "id": "salata_bob_tsarevitsa_yaitse",
+      "name": "Салата с боб, царевица и яйце",
+      "meal_types": ["lunch", "dinner"], "protein": "legumes", "cuisine": "bulgarian",
+      "prep_min": 10, "cook_min": 10,
+      "ingredients": [
+        { "id": "beans_canned", "min_g": 100, "max_g": 200 },
+        { "id": "corn_canned", "min_g": 50, "max_g": 80 },
+        { "id": "egg", "min_g": 60, "max_g": 120, "step_g": 60 },
+        { "id": "pepper_sweet", "g": 50 },
+        { "id": "onion", "g": 20 },
+        { "id": "parsley", "g": 5 },
+        { "id": "olive_oil", "g": 10 },
+        { "id": "vinegar", "g": 5 },
+        { "id": "salt", "g": 1 }
+      ],
+      "steps": [
+        "Сварете яйцата 9–10 минути, охладете ги, обелете ги и ги нарежете.",
+        "Отцедете и изплакнете боба и царевицата.",
+        "Нарежете чушката и лука на ситно, а магданоза на ситно.",
+        "Разбъркайте всичко със зехтина, оцета и солта и наредете яйцата отгоре."
+      ],
+      "tags": ["quick", "high_protein", "fiber"]
+    },
+    {
+      "id": "salata_pushena_syomga_kartofi_kopar",
+      "name": "Салата с пушена сьомга, картофи и копър",
+      "meal_types": ["lunch", "dinner"], "protein": "fish", "cuisine": "international",
+      "prep_min": 10, "cook_min": 20,
+      "ingredients": [
+        { "id": "smoked_salmon", "min_g": 70, "max_g": 120 },
+        { "id": "potato", "min_g": 150, "max_g": 220 },
+        { "id": "cucumber", "g": 80 },
+        { "id": "egg", "min_g": 0, "max_g": 60, "step_g": 60 },
+        { "id": "greek_yogurt", "g": 40 },
+        { "id": "mustard", "g": 5 },
+        { "id": "lemon", "g": 10 },
+        { "id": "dill", "g": 5 }
+      ],
+      "steps": [
+        "Сварете картофите с кората 18–20 минути, обелете ги и ги нарежете на кубчета. По желание сварете и яйце.",
+        "Разбъркайте йогурта с горчицата, лимоновия сок и нарязания копър.",
+        "Смесете картофите с нарязаната краставица и соса.",
+        "Наредете отгоре сьомгата и яйцето."
+      ],
+      "tags": ["high_protein", "omega3"]
+    },
+    {
+      "id": "salata_pileshko_tsarevitsa_kiselo_mlyako",
+      "name": "Салата с пилешко, царевица и кисело мляко",
+      "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "bulgarian",
+      "prep_min": 10, "cook_min": 20,
+      "ingredients": [
+        { "id": "chicken_breast", "min_g": 120, "max_g": 200 },
+        { "id": "corn_canned", "g": 60 },
+        { "id": "cucumber", "g": 80 },
+        { "id": "yogurt_low_fat", "min_g": 80, "max_g": 120 },
+        { "id": "lettuce", "g": 60 },
+        { "id": "garlic", "g": 2 },
+        { "id": "dill", "g": 4 },
+        { "id": "salt", "g": 1 }
+      ],
+      "steps": [
+        "Сварете или изпечете пилешкото 15–18 минути, оставете го да изстине и го нарежете на кубчета.",
+        "Нарежете краставицата и марулята.",
+        "Разбъркайте киселото мляко с чесъна, копъра и солта.",
+        "Смесете всичко с отцедената царевица и соса."
+      ],
+      "tags": ["high_protein", "meal_prep"]
+    },
+    {
+      "id": "topla_salata_teleshko_bulgur_chushki",
+      "name": "Топла салата с телешко, булгур и печени чушки",
+      "meal_types": ["lunch", "dinner"], "protein": "beef", "cuisine": "international",
+      "prep_min": 15, "cook_min": 20,
+      "ingredients": [
+        { "id": "beef_steak", "min_g": 120, "max_g": 180 },
+        { "id": "bulgur", "min_g": 40, "max_g": 70 },
+        { "id": "pepper_sweet", "g": 100 },
+        { "id": "lettuce", "g": 50 },
+        { "id": "olive_oil", "g": 10 },
+        { "id": "vinegar", "g": 5 },
+        { "id": "garlic", "g": 2 },
+        { "id": "salt", "g": 1.5 },
+        { "id": "feta_cheese", "min_g": 0, "max_g": 40 }
+      ],
+      "steps": [
+        "Сварете булгура в двойно количество подсолена вода 12 минути.",
+        "Изпечете чушките във фурна на 220 °C 15 минути, обелете ги и ги нарежете на ивици.",
+        "Запечете месото на силен огън по 3–4 минути от страна, оставете го 5 минути и го нарежете на тънки ивици.",
+        "Разбъркайте булгура, чушките и марулята със зехтина, оцета и чесъна, наредете отгоре месото и по желание натрошено сирене."
+      ],
+      "tags": ["high_protein"]
+    },
+    {
+      "id": "salata_yaitsa_kartofi_sirene",
+      "name": "Салата с яйца, картофи и сирене",
+      "meal_types": ["lunch", "dinner"], "protein": "eggs", "cuisine": "bulgarian",
+      "prep_min": 10, "cook_min": 20,
+      "ingredients": [
+        { "id": "egg", "min_g": 120, "max_g": 180, "step_g": 60 },
+        { "id": "potato", "min_g": 150, "max_g": 220 },
+        { "id": "feta_cheese", "min_g": 30, "max_g": 60 },
+        { "id": "onion", "g": 20 },
+        { "id": "parsley", "g": 5 },
+        { "id": "olive_oil", "g": 8 },
+        { "id": "vinegar", "g": 5 },
+        { "id": "salt", "g": 1 }
+      ],
+      "steps": [
+        "Сварете картофите с кората 18–20 минути и яйцата 9–10 минути. Обелете ги.",
+        "Нарежете картофите и яйцата на кубчета, а лука и магданоза на ситно.",
+        "Разбъркайте със зехтина, оцета и солта.",
+        "Поръсете с натрошеното сирене."
+      ],
+      "tags": ["family", "meal_prep"]
+    },
+    {
+      "id": "sredizemnomorska_salata_riba_ton_maslini_bob",
+      "name": "Средиземноморска салата с риба тон, маслини и боб",
+      "meal_types": ["lunch", "dinner"], "protein": "fish", "cuisine": "international",
+      "prep_min": 10, "cook_min": 0,
+      "ingredients": [
+        { "id": "tuna_canned_water", "min_g": 80, "max_g": 150 },
+        { "id": "beans_canned", "min_g": 80, "max_g": 150 },
+        { "id": "olives", "min_g": 20, "max_g": 40 },
+        { "id": "tomato", "g": 100 },
+        { "id": "cucumber", "g": 80 },
+        { "id": "onion", "g": 20 },
+        { "id": "olive_oil", "g": 10 },
+        { "id": "lemon", "g": 10 },
+        { "id": "oregano", "g": 0.5 }
+      ],
+      "steps": [
+        "Отцедете риба тона и боба.",
+        "Нарежете доматите, краставицата и лука.",
+        "Разбъркайте всичко с маслините, зехтина, лимоновия сок и ригана."
+      ],
+      "tags": ["high_protein", "no_cook", "quick"]
+    },
+    {
+      "id": "salata_skaridi_avokado",
+      "name": "Салата със скариди и авокадо",
+      "meal_types": ["lunch", "dinner"], "protein": "seafood", "cuisine": "international",
+      "prep_min": 10, "cook_min": 5,
+      "ingredients": [
+        { "id": "shrimp", "min_g": 120, "max_g": 200 },
+        { "id": "avocado", "min_g": 60, "max_g": 100 },
+        { "id": "lettuce", "g": 80 },
+        { "id": "tomato", "g": 80 },
+        { "id": "lemon", "g": 10 },
+        { "id": "olive_oil", "g": 8 },
+        { "id": "garlic", "g": 2 },
+        { "id": "salt", "g": 1 }
+      ],
+      "steps": [
+        "Запечете скаридите с чесъна в половината зехтин 3–4 минути, докато порозовеят.",
+        "Нарежете марулята, доматите и авокадото.",
+        "Разбъркайте с останалия зехтин, лимоновия сок и солта и наредете скаридите отгоре."
+      ],
+      "tags": ["high_protein", "quick", "low_carb_friendly"]
+    },
+    {
+      "id": "salata_leshta_sirene_domati",
+      "name": "Салата с леща, сирене и домати",
+      "meal_types": ["lunch", "dinner"], "protein": "legumes", "cuisine": "international",
+      "prep_min": 10, "cook_min": 25, "batch_servings": 2, "keeps_days": 2,
+      "ingredients": [
+        { "id": "lentils_brown", "min_g": 60, "max_g": 90 },
+        { "id": "feta_cheese", "min_g": 40, "max_g": 70 },
+        { "id": "tomato", "g": 100 },
+        { "id": "cucumber", "g": 60 },
+        { "id": "onion", "g": 20 },
+        { "id": "parsley", "g": 5 },
+        { "id": "olive_oil", "g": 10 },
+        { "id": "vinegar", "g": 5 },
+        { "id": "salt", "g": 1 }
+      ],
+      "steps": [
+        "Сварете лещата в подсолена вода 20–25 минути, докато омекне, но остане цяла. Отцедете и оставете да изстине.",
+        "Нарежете доматите, краставицата, лука и магданоза.",
+        "Разбъркайте с лещата, зехтина, оцета и солта.",
+        "Поръсете с натрошеното сирене."
+      ],
+      "tags": ["fiber", "meal_prep"]
+    },
+    {
+      "id": "salata_pechena_tikva_kinoa_sirene",
+      "name": "Салата с печена тиква, киноа и сирене",
+      "meal_types": ["lunch", "dinner"], "protein": "dairy", "cuisine": "international",
+      "prep_min": 10, "cook_min": 30,
+      "ingredients": [
+        { "id": "pumpkin", "g": 150 },
+        { "id": "quinoa", "min_g": 50, "max_g": 80 },
+        { "id": "feta_cheese", "min_g": 40, "max_g": 80 },
+        { "id": "spinach_fresh", "g": 50 },
+        { "id": "pumpkin_seeds", "min_g": 10, "max_g": 20 },
+        { "id": "olive_oil", "g": 10 },
+        { "id": "lemon", "g": 10 },
+        { "id": "honey", "min_g": 0, "max_g": 5 },
+        { "id": "salt", "g": 1 }
+      ],
+      "steps": [
+        "Нарежете тиквата на кубчета, разбъркайте я с половината зехтин и печете на 210 °C 25 минути.",
+        "Сварете измитата киноа в двойно количество подсолена вода 12–15 минути.",
+        "Разбъркайте киноата, тиквата и спанака с останалия зехтин, лимоновия сок и по желание мед.",
+        "Поръсете с натрошеното сирене и тиквените семки."
+      ],
+      "tags": ["fiber", "autumn"]
+    },
+    {
+      "id": "ovcharska_salata_pileshko",
+      "name": "Овчарска салата с пилешко",
+      "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "bulgarian",
+      "prep_min": 15, "cook_min": 20,
+      "ingredients": [
+        { "id": "chicken_breast", "min_g": 100, "max_g": 170 },
+        { "id": "tomato", "g": 100 },
+        { "id": "cucumber", "g": 80 },
+        { "id": "pepper_sweet", "g": 50 },
+        { "id": "mushrooms", "g": 50 },
+        { "id": "egg", "g": 30 },
+        { "id": "kashkaval", "min_g": 20, "max_g": 40 },
+        { "id": "olive_oil", "g": 8 },
+        { "id": "vinegar", "g": 5 },
+        { "id": "salt", "g": 1 },
+        { "id": "parsley", "g": 3 }
+      ],
+      "steps": [
+        "Сварете или изпечете пилешкото и го нарежете на кубчета. Сварете яйцата.",
+        "Задушете нарязаните гъби в малко от зехтина 4–5 минути.",
+        "Нарежете доматите, краставицата и чушката и ги разбъркайте с пилешкото, гъбите, останалия зехтин, оцета и солта.",
+        "Поръсете с настъргания кашкавал, нарязаното яйце и магданоза."
+      ],
+      "tags": ["high_protein", "family"]
+    },
+    {
+      "id": "horiatiki_nahut",
+      "name": "Селска гръцка салата с нахут",
+      "meal_types": ["lunch", "dinner"], "protein": "dairy", "cuisine": "international",
+      "prep_min": 10, "cook_min": 0,
+      "ingredients": [
+        { "id": "feta_cheese", "min_g": 60, "max_g": 100 },
+        { "id": "chickpeas_canned", "min_g": 80, "max_g": 150 },
+        { "id": "tomato", "g": 120 },
+        { "id": "cucumber", "g": 100 },
+        { "id": "pepper_sweet", "g": 50 },
+        { "id": "onion", "g": 20 },
+        { "id": "olives", "min_g": 20, "max_g": 40 },
+        { "id": "olive_oil", "g": 10 },
+        { "id": "oregano", "g": 0.5 }
+      ],
+      "steps": [
+        "Нарежете доматите и краставицата на едри парчета, а чушката и лука на кръгчета.",
+        "Добавете отцедения нахут и маслините.",
+        "Сложете отгоре парче сирене, поръсете с ригана и полейте със зехтина."
+      ],
+      "tags": ["no_cook", "quick", "high_protein"]
     }
   ]
 }

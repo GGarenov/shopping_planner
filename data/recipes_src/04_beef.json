@@ -185,6 +185,249 @@
         "Сервирайте с кисело мляко."
       ],
       "tags": ["family", "meal_prep"]
+    },
+    {
+      "id": "teleshko_vareno_zelenchutsi",
+      "name": "Телешко варено със зеленчуци",
+      "meal_types": ["lunch", "dinner"], "protein": "beef", "cuisine": "bulgarian",
+      "prep_min": 15, "cook_min": 120, "batch_servings": 4, "keeps_days": 3,
+      "ingredients": [
+        { "id": "beef_steak", "min_g": 150, "max_g": 230 },
+        { "id": "potato", "min_g": 120, "max_g": 200 },
+        { "id": "carrot", "g": 60 },
+        { "id": "onion", "g": 40 },
+        { "id": "pepper_sweet", "g": 40 },
+        { "id": "black_pepper", "g": 0.5 },
+        { "id": "salt", "g": 2 },
+        { "id": "parsley", "g": 5 }
+      ],
+      "steps": [
+        "Сложете месото в студена вода, оставете да заври и обирайте пяната.",
+        "Добавете цялата глава лук, черния пипер и солта и варете на слаб огън 80–90 минути.",
+        "Добавете нарязаните картофи, моркова и чушката и варете още 25 минути, докато омекнат.",
+        "Сервирайте месото със зеленчуците и малко от бульона, поръсено с магданоз."
+      ],
+      "tags": ["family", "meal_prep", "high_protein"]
+    },
+    {
+      "id": "teleshki_gulash_kartofi",
+      "name": "Телешки гулаш с картофи",
+      "meal_types": ["lunch", "dinner"], "protein": "beef", "cuisine": "international",
+      "prep_min": 15, "cook_min": 100, "batch_servings": 4, "keeps_days": 3,
+      "ingredients": [
+        { "id": "beef_steak", "min_g": 140, "max_g": 220 },
+        { "id": "potato", "min_g": 120, "max_g": 200 },
+        { "id": "onion", "g": 60 },
+        { "id": "pepper_sweet", "g": 60 },
+        { "id": "tomato_paste", "g": 15 },
+        { "id": "sunflower_oil", "g": 8 },
+        { "id": "paprika", "g": 3 },
+        { "id": "cumin", "g": 0.5 },
+        { "id": "salt", "g": 2 }
+      ],
+      "steps": [
+        "Нарежете месото на кубчета и го запържете в олиото на силен огън 6–8 минути.",
+        "Добавете ситно нарязания лук и задушете, докато омекне.",
+        "Добавете червения пипер, кимиона и доматеното пюре, налейте гореща вода колкото да покрие и задушете под капак 60–70 минути.",
+        "Добавете картофите и чушката на кубчета и гответе още 25 минути."
+      ],
+      "tags": ["family", "meal_prep", "high_protein"]
+    },
+    {
+      "id": "teleshko_gabi_pyure",
+      "name": "Телешко с гъби и картофено пюре",
+      "meal_types": ["lunch", "dinner"], "protein": "beef", "cuisine": "international",
+      "prep_min": 15, "cook_min": 90, "batch_servings": 3, "keeps_days": 3,
+      "ingredients": [
+        { "id": "beef_steak", "min_g": 140, "max_g": 220 },
+        { "id": "mushrooms", "g": 120 },
+        { "id": "onion", "g": 40 },
+        { "id": "potato", "min_g": 150, "max_g": 250 },
+        { "id": "milk_low_fat", "g": 60 },
+        { "id": "butter", "g": 8 },
+        { "id": "sunflower_oil", "g": 6 },
+        { "id": "garlic", "g": 3 },
+        { "id": "salt", "g": 2 },
+        { "id": "black_pepper", "g": 0.5 }
+      ],
+      "steps": [
+        "Запържете нарязаното месо в олиото, налейте вода колкото да покрие и задушете под капак 60 минути.",
+        "Добавете нарязаните гъби, лука и чесъна и гответе още 20 минути без капак, докато сосът се сгъсти.",
+        "Сварете обелените картофи и ги намачкайте с млякото, маслото и малко сол.",
+        "Сервирайте месото и гъбите върху пюрето, поръсени с черен пипер."
+      ],
+      "tags": ["family", "high_protein"]
+    },
+    {
+      "id": "kebapcheta_furna_pecheni_chushki",
+      "name": "Кебапчета на фурна с печени чушки",
+      "meal_types": ["lunch", "dinner"], "protein": "mixed_meat", "cuisine": "bulgarian",
+      "prep_min": 15, "cook_min": 25,
+      "ingredients": [
+        { "id": "minced_mixed", "min_g": 130, "max_g": 220 },
+        { "id": "cumin", "g": 1 },
+        { "id": "black_pepper", "g": 0.5 },
+        { "id": "salt", "g": 1.5 },
+        { "id": "pepper_sweet", "g": 150 },
+        { "id": "olive_oil", "g": 5 },
+        { "id": "vinegar", "g": 5 },
+        { "id": "garlic", "g": 2 },
+        { "id": "potato", "min_g": 0, "max_g": 200, "note": "печени картофи за гарнитура" }
+      ],
+      "steps": [
+        "Омесете каймата с кимиона, черния пипер и солта и я оставете поне 1 час в хладилника.",
+        "Оформете продълговати кебапчета и ги наредете в тава с хартия за печене заедно с целите чушки (и по желание картофи на резени).",
+        "Печете на 220 °C 20–25 минути, като обърнете кебапчетата по средата.",
+        "Обелете чушките, нарежете ги и ги овкусете със зехтина, оцета и чесъна."
+      ],
+      "tags": ["family", "high_protein"]
+    },
+    {
+      "id": "teleshko_stir_fry_brokoli_oriz",
+      "name": "Телешко стир фрай с броколи и ориз",
+      "meal_types": ["lunch", "dinner"], "protein": "beef", "cuisine": "international",
+      "prep_min": 15, "cook_min": 15,
+      "ingredients": [
+        { "id": "beef_steak", "min_g": 130, "max_g": 200 },
+        { "id": "broccoli_fresh", "min_g": 100, "max_g": 200 },
+        { "id": "pepper_sweet", "g": 60 },
+        { "id": "rice_white", "min_g": 50, "max_g": 90 },
+        { "id": "soy_sauce", "g": 15 },
+        { "id": "ginger", "g": 4 },
+        { "id": "garlic", "g": 3 },
+        { "id": "sunflower_oil", "g": 8 }
+      ],
+      "steps": [
+        "Сварете ориза.",
+        "Нарежете месото на много тънки ивици напряко на влакната.",
+        "Запържете го на много силен огън в олиото 2–3 минути и го извадете.",
+        "В същия тиган гответе броколите и чушката с чесъна и джинджифила 4–5 минути, върнете месото, добавете соевия сос и разбъркайте.",
+        "Сервирайте с ориза."
+      ],
+      "tags": ["high_protein", "quick"]
+    },
+    {
+      "id": "tikvichki_palneni_kayma",
+      "name": "Тиквички, пълнени с кайма",
+      "meal_types": ["lunch", "dinner"], "protein": "mixed_meat", "cuisine": "bulgarian",
+      "prep_min": 20, "cook_min": 40, "batch_servings": 3, "keeps_days": 2,
+      "ingredients": [
+        { "id": "zucchini", "min_g": 250, "max_g": 350 },
+        { "id": "minced_mixed", "min_g": 100, "max_g": 170 },
+        { "id": "rice_white", "g": 20 },
+        { "id": "onion", "g": 30 },
+        { "id": "tomatoes_canned", "g": 80 },
+        { "id": "egg", "g": 20 },
+        { "id": "yogurt_whole", "g": 50 },
+        { "id": "sunflower_oil", "g": 5 },
+        { "id": "paprika", "g": 1 },
+        { "id": "salt", "g": 1.5 },
+        { "id": "dill", "g": 3 }
+      ],
+      "steps": [
+        "Срежете тиквичките наполовина по дължина и издълбайте средата с лъжица.",
+        "Задушете каймата с лука в олиото, добавете ориза, нарязаната среда на тиквичките, червения пипер и солта и гответе 5 минути.",
+        "Напълнете тиквичките, наредете ги в тава, залейте с доматите и малко вода и печете на 200 °C 30 минути.",
+        "Разбийте яйцата с киселото мляко и копъра, залейте и печете още 10 минути."
+      ],
+      "tags": ["family", "low_carb_friendly"]
+    },
+    {
+      "id": "makaroni_kayma_furna",
+      "name": "Макарони с кайма на фурна",
+      "meal_types": ["lunch", "dinner"], "protein": "mixed_meat", "cuisine": "bulgarian",
+      "prep_min": 15, "cook_min": 35, "batch_servings": 4, "keeps_days": 3,
+      "ingredients": [
+        { "id": "pasta", "min_g": 70, "max_g": 110 },
+        { "id": "minced_mixed", "min_g": 100, "max_g": 160 },
+        { "id": "onion", "g": 40 },
+        { "id": "tomatoes_canned", "g": 100 },
+        { "id": "kashkaval", "min_g": 20, "max_g": 40 },
+        { "id": "sunflower_oil", "g": 5 },
+        { "id": "oregano", "g": 1 },
+        { "id": "salt", "g": 1.5 }
+      ],
+      "steps": [
+        "Сварете макароните 2 минути по-малко от указаното и ги отцедете.",
+        "Запържете каймата с лука в олиото 8 минути, добавете доматите, ригана и солта и гответе още 5 минути.",
+        "Разбъркайте макароните със соса в тава и поръсете с кашкавала.",
+        "Печете на 200 °C 15–20 минути, докато кашкавалът се разтопи и запече."
+      ],
+      "tags": ["family", "meal_prep"]
+    },
+    {
+      "id": "kyufteta_doma_sos_oriz",
+      "name": "Кюфтета в доматен сос с ориз",
+      "meal_types": ["lunch", "dinner"], "protein": "mixed_meat", "cuisine": "bulgarian",
+      "prep_min": 20, "cook_min": 35, "batch_servings": 4, "keeps_days": 3,
+      "ingredients": [
+        { "id": "minced_mixed", "min_g": 130, "max_g": 200 },
+        { "id": "onion", "g": 30 },
+        { "id": "egg", "g": 15 },
+        { "id": "flour_wheat", "g": 5 },
+        { "id": "tomatoes_canned", "g": 150 },
+        { "id": "rice_white", "min_g": 50, "max_g": 80 },
+        { "id": "sunflower_oil", "g": 6 },
+        { "id": "savory_dried", "g": 0.5 },
+        { "id": "cumin", "g": 0.5 },
+        { "id": "salt", "g": 1.5 },
+        { "id": "parsley", "g": 3 }
+      ],
+      "steps": [
+        "Омесете каймата с половината ситно нарязан лук, яйцето, кимиона, чубрицата и солта и оформете малки кюфтета.",
+        "Запечете ги в олиото от всички страни 5–6 минути и ги извадете.",
+        "Задушете останалия лук, добавете брашното и доматите и половин чаша вода и оставете да заври.",
+        "Върнете кюфтетата и гответе под капак 15 минути. Сервирайте с варен ориз, поръсени с магданоз."
+      ],
+      "tags": ["family", "meal_prep"]
+    },
+    {
+      "id": "burger_marulya_sladki_kartofi",
+      "name": "Телешки бургер в маруля със сладки картофи",
+      "meal_types": ["lunch", "dinner"], "protein": "beef", "cuisine": "fitness",
+      "prep_min": 15, "cook_min": 30,
+      "ingredients": [
+        { "id": "minced_beef", "min_g": 130, "max_g": 200 },
+        { "id": "sweet_potato", "min_g": 150, "max_g": 250 },
+        { "id": "lettuce", "g": 60 },
+        { "id": "tomato", "g": 60 },
+        { "id": "kashkaval", "min_g": 0, "max_g": 25 },
+        { "id": "mustard", "g": 10 },
+        { "id": "olive_oil", "g": 6 },
+        { "id": "paprika", "g": 1 },
+        { "id": "salt", "g": 1.5 }
+      ],
+      "steps": [
+        "Нарежете сладките картофи на пръчици, разбъркайте ги със зехтина, червения пипер и малко сол и ги печете на 220 °C 25–30 минути.",
+        "Оформете от каймата кюфте с дебелина 2 см, посолете го и го изпечете на тиган по 4–5 минути от страна. В последната минута сложете отгоре кашкавала.",
+        "Сложете кюфтето в големи листа маруля с резени домат и горчица.",
+        "Сервирайте със сладките картофи."
+      ],
+      "tags": ["high_protein", "family"]
+    },
+    {
+      "id": "zele_kayma_furna",
+      "name": "Зеле с кайма на фурна",
+      "meal_types": ["lunch", "dinner"], "protein": "mixed_meat", "cuisine": "bulgarian",
+      "prep_min": 15, "cook_min": 50, "batch_servings": 4, "keeps_days": 3,
+      "ingredients": [
+        { "id": "cabbage", "min_g": 200, "max_g": 300 },
+        { "id": "minced_mixed", "min_g": 100, "max_g": 170 },
+        { "id": "rice_white", "min_g": 0, "max_g": 40 },
+        { "id": "onion", "g": 40 },
+        { "id": "tomato_paste", "g": 10 },
+        { "id": "sunflower_oil", "g": 6 },
+        { "id": "paprika", "g": 1.5 },
+        { "id": "black_pepper", "g": 0.5 },
+        { "id": "salt", "g": 1.5 }
+      ],
+      "steps": [
+        "Запържете каймата с лука в олиото 8 минути, добавете червения пипер и доматеното пюре.",
+        "Нарежете зелето на ивици и го задушете 10 минути с малко вода.",
+        "Разбъркайте зелето, каймата и по желание измития ориз в тава, посолете, поръсете с черен пипер и налейте вода колкото да покрие наполовина.",
+        "Печете на 200 °C 30–35 минути, докато отгоре се зачерви."
+      ],
+      "tags": ["family", "meal_prep", "low_carb_friendly"]
     }
   ]
 }

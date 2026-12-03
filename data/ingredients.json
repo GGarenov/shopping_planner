@@ -7669,6 +7669,263 @@
           "meat_fish"
         ]
       }
+    },
+    {
+      "id": "pumpkin",
+      "name_en": "Pumpkin / winter squash, raw",
+      "name_bg": "Тиква",
+      "aisle": "vegetables",
+      "usda": {
+        "fdc_id": 168448,
+        "dataset": "sr_legacy",
+        "description": "Pumpkin, raw"
+      },
+      "per_100g": {
+        "kcal": 26,
+        "protein_g": 1,
+        "fat_g": 0.1,
+        "carbs_g": 6.5,
+        "fiber_g": 0.5,
+        "sugar_g": 2.76,
+        "sat_fat_g": 0.05,
+        "sodium_mg": 1
+      },
+      "edible_fraction": 0.75,
+      "edible_fraction_rules": [
+        {
+          "pattern": "белена|обелена|кубчета|шайби|нарязан",
+          "value": 1
+        }
+      ],
+      "diets": [
+        "vegan",
+        "vegetarian",
+        "pescatarian",
+        "low_carb"
+      ],
+      "tags": [],
+      "allergens": [],
+      "notes": "Whole pumpkins: peel and seeds are about 25 % of the weight; peeled/cut packs are fully edible.",
+      "match": {
+        "include": [
+          "^(био )?тиква\\b"
+        ],
+        "exclude": [
+          "спагети",
+          "halloween",
+          "супа",
+          "крем",
+          "сладко",
+          "баница",
+          "десерт",
+          "микс",
+          "семк",
+          "семена",
+          "масло"
+        ],
+        "categories": [
+          "fresh",
+          "frozen"
+        ]
+      }
+    },
+    {
+      "id": "dates",
+      "name_en": "Dates, dried",
+      "name_bg": "Фурми",
+      "aisle": "nuts_seeds",
+      "usda": {
+        "fdc_id": 171726,
+        "dataset": "sr_legacy",
+        "description": "Dates, deglet noor"
+      },
+      "per_100g": {
+        "kcal": 282,
+        "protein_g": 2.45,
+        "fat_g": 0.39,
+        "carbs_g": 75.03,
+        "fiber_g": 8,
+        "sugar_g": 63.35,
+        "sat_fat_g": 0.03,
+        "sodium_mg": 2
+      },
+      "edible_fraction": 0.9,
+      "edible_fraction_rules": [
+        {
+          "pattern": "без костилк",
+          "value": 1
+        }
+      ],
+      "diets": [
+        "vegan",
+        "vegetarian",
+        "pescatarian"
+      ],
+      "tags": [],
+      "allergens": [],
+      "notes": "Packs with pits: the pit is about 10 % of the weight.",
+      "match": {
+        "include": [
+          "^(био )?(кралски )?фурми\\b"
+        ],
+        "exclude": [
+          "шоко",
+          "chocodate",
+          "с вкус",
+          "с орехи",
+          "сироп",
+          "бисквит",
+          "курабия",
+          "true dates"
+        ],
+        "categories": [
+          "nuts"
+        ]
+      }
+    },
+    {
+      "id": "mint_dried",
+      "name_en": "Spearmint, dried",
+      "name_bg": "Джоджен (сушен)",
+      "aisle": "spices",
+      "usda": {
+        "fdc_id": 172239,
+        "dataset": "sr_legacy",
+        "description": "Spearmint, dried"
+      },
+      "per_100g": {
+        "kcal": 285,
+        "protein_g": 19.93,
+        "fat_g": 6.03,
+        "carbs_g": 52.04,
+        "fiber_g": 29.8,
+        "sugar_g": null,
+        "sat_fat_g": 1.58,
+        "sodium_mg": 344
+      },
+      "edible_fraction": 1,
+      "diets": [
+        "vegan",
+        "vegetarian",
+        "pescatarian",
+        "low_carb"
+      ],
+      "tags": [],
+      "allergens": [],
+      "match": {
+        "include": [
+          "^(био )?джоджен"
+        ],
+        "exclude": [
+          "чай",
+          "сироп",
+          "бонбон",
+          "дъвк",
+          "с джоджен"
+        ],
+        "categories": [
+          "staples"
+        ]
+      }
+    },
+    {
+      "id": "savory_dried",
+      "name_en": "Savory, dried",
+      "name_bg": "Чубрица (сушена)",
+      "aisle": "spices",
+      "usda": {
+        "fdc_id": 170936,
+        "dataset": "sr_legacy",
+        "description": "Spices, savory, ground"
+      },
+      "per_100g": {
+        "kcal": 272,
+        "protein_g": 6.73,
+        "fat_g": 5.91,
+        "carbs_g": 68.73,
+        "fiber_g": 45.7,
+        "sugar_g": null,
+        "sat_fat_g": 3.26,
+        "sodium_mg": 24
+      },
+      "edible_fraction": 1,
+      "diets": [
+        "vegan",
+        "vegetarian",
+        "pescatarian",
+        "low_carb"
+      ],
+      "tags": [],
+      "allergens": [],
+      "match": {
+        "include": [
+          "^(био )?чубрица"
+        ],
+        "exclude": [
+          "крекер",
+          "сирене",
+          "фета",
+          "гюбек",
+          "с чубрица"
+        ],
+        "categories": [
+          "staples"
+        ]
+      }
+    },
+    {
+      "id": "olives",
+      "name_en": "Olives, black or green",
+      "name_bg": "Маслини",
+      "aisle": "canned",
+      "usda": {
+        "fdc_id": 169094,
+        "dataset": "sr_legacy",
+        "description": "Olives, ripe, canned (small-extra large)"
+      },
+      "per_100g": {
+        "kcal": 116,
+        "protein_g": 0.84,
+        "fat_g": 10.9,
+        "carbs_g": 6.04,
+        "fiber_g": 1.6,
+        "sugar_g": 0,
+        "sat_fat_g": 2.28,
+        "sodium_mg": 735
+      },
+      "edible_fraction": 0.8,
+      "edible_fraction_rules": [
+        {
+          "pattern": "без костилк|слайс",
+          "value": 1
+        }
+      ],
+      "diets": [
+        "vegan",
+        "vegetarian",
+        "pescatarian",
+        "low_carb"
+      ],
+      "tags": [],
+      "allergens": [],
+      "notes": "Grams are drained olives. Olives with pits: the pit is about 20 % of the weight.",
+      "match": {
+        "include": [
+          "^(био )?маслини"
+        ],
+        "exclude": [
+          "паста от",
+          "бадем",
+          "аншоа",
+          "пълнен",
+          "с чушк",
+          "крем",
+          "тапенад"
+        ],
+        "categories": [
+          "staples"
+        ]
+      }
     }
   ]
 }

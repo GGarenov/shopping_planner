@@ -11,6 +11,8 @@
 //   npm run images:fetch -- --force      all recipes again
 //   npm run images:fetch -- --dry-run    pick and print, download nothing
 // Hand fixes: data/recipe_images_overrides.json  { "<recipe_id>": "<1001recepti recipe URL>" | "<other search words>" | null (= no photo) }
+//   or a Wikimedia Commons file page (https://commons.wikimedia.org/wiki/File:...) for dishes 1001recepti has no good
+//   photo of: free licence, author and licence are stored as `credit` and shown under the photo.
 // Polite: one request at a time, ~1.5 s apart.
 import fs from "node:fs";
 import path from "node:path";
@@ -34,9 +36,39 @@ export interface RecipeImage {
   file: string; // "/recipes/<id>-400.webp" (800 also exists)
   source_url: string;
   source_title: string;
-  site: "1001recepti.com";
+  site: "1001recepti.com" | "Wikimedia Commons";
+  /** Author and licence, shown under the photo (required by CC BY / BY-SA). Commons only. */
+  credit?: string;
   score: number;
   fetched: string;
+}
+
+// Wikimedia Commons: an override may be a Commons file page (https://commons.wikimedia.org/wiki/File:...).
+// The licence and author come from the Commons API and are stored as `credit`.
+const COMMONS = /^https:\/\/commons\.wikimedia\.org\/wiki\/(File:.+)$/;
+async function commonsPhoto(pageUrl: string): Promise<{ image: string; title: string; credit: string } | null> {
+  const title = decodeURIComponent(pageUrl.match(COMMONS)![1]!);
+  const api = new URL("https://commons.wikimedia.org/w/api.php");
+  for (const [k, v] of Object.entries({
+    action: "query",
+    format: "json",
+    titles: title,
+    prop: "imageinfo",
+    iiprop: "url|extmetadata",
+    iiurlwidth: "1600",
+  }))
+    api.searchParams.set(k, v);
+  const page = Object.values(((await (await get(api.href)).json()) as { query?: { pages?: Record<string, any> } }).query?.pages ?? {})[0];
+  const ii = page?.imageinfo?.[0];
+  if (!ii) return null;
+  const meta = ii.extmetadata ?? {};
+  const artist = decode(String(meta.Artist?.value ?? "").replace(/<[^>]+>/g, "")) || "unknown author";
+  const licence = String(meta.LicenseShortName?.value ?? "").trim();
+  return {
+    image: ii.thumburl ?? ii.url,
+    title: title.replace(/^File:/, "").replace(/\.[a-z]+$/i, ""),
+    credit: [artist, licence].filter(Boolean).join(", "),
+  };
 }
 
 const readJson = <T>(p: string, fallback: T): T => {
@@ -135,14 +167,25 @@ async function main() {
   for (const r of todo) {
     try {
       if (r.id in overrides && overrides[r.id] === null) {
-        delete db[r.id];
+        if (!DRY && r.id in db) {
+          delete db[r.id];
+          fs.writeFileSync(DB, JSON.stringify(db, null, 2) + "\n");
+        }
         console.log(`– ${r.id}: no photo (override)`);
         continue;
       }
       let chosen: { url: string; title: string; score: number } | null = null;
       let photo: { image: string; title: string } | null = null;
       const override = overrides[r.id];
-      if (override && /^https?:/.test(override)) {
+      let credit: string | undefined;
+      if (override && COMMONS.test(override)) {
+        const c = await commonsPhoto(override);
+        if (c) {
+          photo = { image: c.image, title: c.title };
+          credit = c.credit;
+        }
+        chosen = { url: override, title: c?.title ?? "", score: 1 };
+      } else if (override && /^https?:/.test(override)) {
         photo = await pagePhoto(override);
         chosen = { url: override, title: photo?.title ?? "", score: 1 };
       } else {
@@ -174,7 +217,8 @@ async function main() {
         file: `/recipes/${r.id}-400.webp`,
         source_url: chosen.url,
         source_title: chosen.title,
-        site: "1001recepti.com",
+        site: credit ? "Wikimedia Commons" : "1001recepti.com",
+        ...(credit ? { credit } : {}),
         score: chosen.score,
         fetched: today,
       };

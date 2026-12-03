@@ -91,6 +91,157 @@
         "Поръсете с магданоз."
       ],
       "tags": ["family", "meal_prep"]
+    },
+    {
+      "id": "pileshka_supa_avgolemono",
+      "name": "Пилешка супа с ориз и лимон",
+      "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "international",
+      "prep_min": 10, "cook_min": 40, "batch_servings": 4, "keeps_days": 3,
+      "ingredients": [
+        { "id": "chicken_breast", "min_g": 100, "max_g": 170 },
+        { "id": "rice_white", "min_g": 25, "max_g": 40 },
+        { "id": "carrot", "g": 40 },
+        { "id": "onion", "g": 30 },
+        { "id": "egg", "g": 25 },
+        { "id": "lemon", "g": 15 },
+        { "id": "salt", "g": 2 },
+        { "id": "parsley", "g": 3 }
+      ],
+      "steps": [
+        "Сварете пилешкото в 1,5 литра подсолена вода с лука и моркова 25 минути. Извадете месото и го разкъсайте на парчета.",
+        "Добавете ориза в бульона и варете 15 минути.",
+        "Разбийте яйцата с лимоновия сок и бавно добавете черпак горещ бульон, като бъркате.",
+        "Свалете супата от котлона, вмесете яйчената смес и върнете месото. Поръсете с магданоз."
+      ],
+      "tags": ["high_protein", "meal_prep", "family"]
+    },
+    {
+      "id": "supa_topcheta",
+      "name": "Супа топчета",
+      "meal_types": ["lunch", "dinner"], "protein": "mixed_meat", "cuisine": "bulgarian",
+      "prep_min": 20, "cook_min": 35, "batch_servings": 4, "keeps_days": 3,
+      "ingredients": [
+        { "id": "minced_mixed", "min_g": 100, "max_g": 160 },
+        { "id": "rice_white", "g": 25 },
+        { "id": "onion", "g": 30 },
+        { "id": "carrot", "g": 40 },
+        { "id": "pepper_sweet", "g": 30 },
+        { "id": "potato", "g": 60 },
+        { "id": "tomato", "g": 40 },
+        { "id": "egg", "g": 15 },
+        { "id": "yogurt_whole", "g": 50 },
+        { "id": "savory_dried", "g": 0.5 },
+        { "id": "salt", "g": 2 },
+        { "id": "parsley", "g": 3 }
+      ],
+      "steps": [
+        "Омесете каймата с ориза, половината лук, чубрицата и малко сол и оформете малки топчета. Оваляйте ги леко в брашно или вода.",
+        "Сварете в 1,5 литра вода останалия лук, моркова, чушката и картофите 10 минути.",
+        "Пуснете топчетата едно по едно, добавете доматите и солта и варете на слаб огън 20 минути.",
+        "Разбийте яйцата с киселото мляко, застройте с малко от горещата супа и я вмесете. Поръсете с магданоз."
+      ],
+      "tags": ["family", "meal_prep"]
+    },
+    {
+      "id": "ribena_chorba",
+      "name": "Рибена чорба",
+      "meal_types": ["lunch", "dinner"], "protein": "fish", "cuisine": "bulgarian",
+      "prep_min": 15, "cook_min": 35, "batch_servings": 4, "keeps_days": 2,
+      "ingredients": [
+        { "id": "white_fish", "min_g": 120, "max_g": 200 },
+        { "id": "potato", "g": 80 },
+        { "id": "carrot", "g": 40 },
+        { "id": "onion", "g": 30 },
+        { "id": "pepper_sweet", "g": 30 },
+        { "id": "tomato", "g": 60 },
+        { "id": "lemon", "g": 10 },
+        { "id": "egg", "min_g": 0, "max_g": 30 },
+        { "id": "salt", "g": 2 },
+        { "id": "parsley", "g": 5 },
+        { "id": "bread_wholewheat", "min_g": 0, "max_g": 70, "step_g": 35, "note": "за сервиране" }
+      ],
+      "steps": [
+        "Сварете в 1,5 литра подсолена вода нарязаните картофи, морков, лук и чушка 15 минути.",
+        "Добавете доматите и рибата на парчета и варете още 10–12 минути.",
+        "По желание застройте с яйце, разбито с лимоновия сок; иначе само полейте с лимона.",
+        "Поръсете обилно с магданоз и сервирайте с хляб."
+      ],
+      "tags": ["high_protein", "family", "omega3"]
+    },
+    {
+      "id": "kurban_chorba_teleshko",
+      "name": "Курбан чорба с телешко",
+      "meal_types": ["lunch", "dinner"], "protein": "beef", "cuisine": "bulgarian",
+      "prep_min": 15, "cook_min": 100, "batch_servings": 4, "keeps_days": 3,
+      "ingredients": [
+        { "id": "beef_steak", "min_g": 120, "max_g": 200 },
+        { "id": "onion", "g": 40 },
+        { "id": "carrot", "g": 40 },
+        { "id": "pepper_sweet", "g": 30 },
+        { "id": "tomato", "g": 60 },
+        { "id": "rice_white", "g": 20 },
+        { "id": "paprika", "g": 1 },
+        { "id": "mint_dried", "g": 0.5 },
+        { "id": "black_pepper", "g": 0.5 },
+        { "id": "salt", "g": 2 },
+        { "id": "parsley", "g": 3 }
+      ],
+      "steps": [
+        "Сварете месото на кубчета в 2 литра вода, като обирате пяната, около 60 минути.",
+        "Добавете нарязаните лук, морков и чушка и варете 15 минути.",
+        "Добавете ориза, доматите, червения пипер и солта и варете още 15 минути.",
+        "Подправете с джоджен и черен пипер и поръсете с магданоз."
+      ],
+      "tags": ["high_protein", "meal_prep", "family"]
+    },
+    {
+      "id": "krem_supa_tikva_leshta",
+      "name": "Крем супа от тиква и червена леща",
+      "meal_types": ["lunch", "dinner"], "protein": "legumes", "cuisine": "international",
+      "prep_min": 10, "cook_min": 30, "batch_servings": 3, "keeps_days": 3,
+      "ingredients": [
+        { "id": "pumpkin", "g": 150 },
+        { "id": "lentils_red", "min_g": 60, "max_g": 90 },
+        { "id": "onion", "g": 40 },
+        { "id": "carrot", "g": 40 },
+        { "id": "ginger", "g": 3 },
+        { "id": "olive_oil", "g": 8 },
+        { "id": "cumin", "g": 0.5 },
+        { "id": "salt", "g": 1.5 },
+        { "id": "greek_yogurt", "min_g": 0, "max_g": 60, "note": "за сервиране" },
+        { "id": "pumpkin_seeds", "min_g": 0, "max_g": 15 }
+      ],
+      "steps": [
+        "Задушете нарязаните лук, морков и джинджифил в зехтина 5 минути.",
+        "Добавете тиквата на кубчета, измитата леща, кимиона и 800 мл вода за 2 порции и варете 20–25 минути, докато всичко омекне.",
+        "Пасирайте до гладък крем и посолете.",
+        "Сервирайте с лъжица гръцки йогурт и тиквени семки."
+      ],
+      "tags": ["fiber", "meal_prep", "autumn"]
+    },
+    {
+      "id": "krem_supa_brokoli_pileshko",
+      "name": "Крем супа от броколи с пилешко",
+      "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "international",
+      "prep_min": 10, "cook_min": 30, "batch_servings": 3, "keeps_days": 3,
+      "ingredients": [
+        { "id": "broccoli_fresh", "min_g": 150, "max_g": 250 },
+        { "id": "chicken_breast", "min_g": 100, "max_g": 160 },
+        { "id": "potato", "g": 60 },
+        { "id": "onion", "g": 30 },
+        { "id": "garlic", "g": 2 },
+        { "id": "olive_oil", "g": 6 },
+        { "id": "milk_low_fat", "g": 60 },
+        { "id": "salt", "g": 2 },
+        { "id": "parmesan", "min_g": 0, "max_g": 15 }
+      ],
+      "steps": [
+        "Сварете пилешкото в 1 литър подсолена вода 20 минути, извадете го и го нарежете на хапки.",
+        "В бульона сварете броколите, картофа, лука и чесъна 12–15 минути.",
+        "Добавете зехтина и млякото и пасирайте до крем.",
+        "Върнете пилешкото и затоплете. Сервирайте поръсена с настърган пармезан."
+      ],
+      "tags": ["high_protein", "meal_prep"]
     }
   ]
 }
