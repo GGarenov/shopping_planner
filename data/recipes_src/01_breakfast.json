@@ -161,7 +161,7 @@
         "Поръсете с натрошеното сирене и гответе на слаб огън под капак 4–5 минути.",
         "Прегънете омлета на две и сервирайте."
       ],
-      "tags": ["high_protein", "quick", "one_pan", "low_carb_friendly"]
+      "tags": ["high_protein", "quick", "one_pan", "low_carb_friendly", "mediterranean"]
     },
     {
       "id": "tost_yaitse_avokado",
@@ -255,7 +255,7 @@
         "Направете вдлъбнатини в соса и счупете яйцата в тях. Гответе под капак 5–6 минути, докато белтъците се стегнат.",
         "Поръсете с натрошено сирене и магданоз и сервирайте направо в тигана."
       ],
-      "tags": ["high_protein", "one_pan"]
+      "tags": ["high_protein", "one_pan", "mediterranean"]
     },
     {
       "id": "barkani_yaitsa_domati_sirene",
@@ -435,7 +435,7 @@
         "Добавете разбитите яйца и натрошеното сирене и бъркайте на слаб огън 2–3 минути.",
         "Поръсете с нарязан копър и сервирайте."
       ],
-      "tags": ["high_protein", "quick", "one_pan", "low_carb_friendly"]
+      "tags": ["high_protein", "quick", "one_pan", "low_carb_friendly", "mediterranean"]
     },
     {
       "id": "filiya_lyutenitsa_sirene_yaitse",

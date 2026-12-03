@@ -9,15 +9,14 @@ import {
   ACTIVITY_OPTIONS,
   ALLERGEN_OPTIONS,
   BREAKFAST_OPTIONS,
-  DIET_OPTIONS,
   EXCLUDE_OPTIONS,
   GOAL_OPTIONS,
+  MODE_OPTIONS,
   PANTRY_OPTIONS,
   SEX_OPTIONS,
   SHOPPING_OPTIONS,
-  dietKey,
   type BreakfastStyle,
-  type Diet,
+  type NutritionMode,
   type ShoppingStyle,
 } from "@/lib/profile/options";
 import { PlanLoading } from "@/components/PlanLoading";
@@ -33,7 +32,7 @@ export interface SettingsValues {
   activity: Activity;
   goal: Goal;
   budget_eur: string;
-  diet: Diet | null;
+  nutrition_mode: NutritionMode;
   exclude_tags: string[];
   allergens: string[];
   pantry: string[];
@@ -70,8 +69,15 @@ export function PlanSettingsForm({ initial, teaser = [] }: { initial: SettingsVa
   const computed = useMemo(() => {
     const n = { age: Number(v.age), height_cm: Number(v.height_cm), weight_kg: Number(v.weight_kg) };
     if (!(n.age >= 14 && n.height_cm >= 120 && n.weight_kg >= 30)) return null;
-    return computeTargets({ sex: v.sex, activity: v.activity, goal: v.goal, kcal_tolerance: v.kcal_tolerance, ...n });
-  }, [v.sex, v.age, v.height_cm, v.weight_kg, v.activity, v.goal, v.kcal_tolerance]);
+    return computeTargets({
+      sex: v.sex,
+      activity: v.activity,
+      goal: v.goal,
+      nutrition_mode: v.nutrition_mode,
+      kcal_tolerance: v.kcal_tolerance,
+      ...n,
+    });
+  }, [v.sex, v.age, v.height_cm, v.weight_kg, v.activity, v.goal, v.nutrition_mode, v.kcal_tolerance]);
 
   const busy = saving || gen.busy;
   const submit = () =>
@@ -84,7 +90,7 @@ export function PlanSettingsForm({ initial, teaser = [] }: { initial: SettingsVa
         activity: v.activity,
         goal: v.goal,
         budget_eur: v.budget_eur,
-        diet: v.diet,
+        nutrition_mode: v.nutrition_mode,
         exclude_tags: v.exclude_tags,
         allergens: v.allergens,
         pantry: v.pantry,
@@ -195,21 +201,16 @@ export function PlanSettingsForm({ initial, teaser = [] }: { initial: SettingsVa
         <h2 id="s-food" className="text-lg font-semibold">
           {t("food")}
         </h2>
-        <div className="flex flex-wrap gap-2" role="radiogroup" aria-label={t("diet")}>
-          {DIET_OPTIONS.map((o) => (
-            <button
-              key={o.label}
-              type="button"
-              role="radio"
-              aria-checked={v.diet === o.value}
-              className="chip disabled:opacity-50"
-              disabled={!!o.soon && v.diet !== o.value}
-              title={o.soon ? to("diet.soon") : undefined}
-              onClick={() => set("diet", o.value)}
-            >
-              {opt(`diet.${dietKey(o.value)}`, o.label)}
-              {o.soon ? t("soon") : ""}
-            </button>
+        <h3 className="font-medium">{t("mode")}</h3>
+        <div role="radiogroup" aria-label={t("mode")} className="flex flex-col gap-2">
+          {MODE_OPTIONS.map((o) => (
+            <Choice
+              key={o.value}
+              checked={v.nutrition_mode === o.value}
+              onClick={() => set("nutrition_mode", o.value)}
+              label={opt(`mode.${o.value}.label`, o.label)}
+              sub={opt(`mode.${o.value}.hint`, o.hint)}
+            />
           ))}
         </div>
         <h3 className="font-medium">{t("dontEat")}</h3>

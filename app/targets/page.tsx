@@ -5,6 +5,7 @@ import { getLocale, getTranslations } from "next-intl/server";
 import { computeTargets, explainTargets, resolveTargets, type BodyData } from "@/lib/planner/targets";
 import { isGuest } from "@/lib/auth/guest";
 import { requireCompleteProfile } from "@/lib/profile/load";
+import { nutritionMode } from "@/lib/profile/options";
 import { BottomNav } from "@/components/BottomNav";
 import { TargetsEditor } from "./TargetsEditor";
 
@@ -29,11 +30,12 @@ export default async function TargetsPage() {
     activity: profile.activity,
     goal: profile.goal,
     kcal_tolerance: profile.options.kcal_tolerance,
+    nutrition_mode: nutritionMode(profile),
   };
   const computed = computeTargets(body);
   const targets = resolveTargets(body, profile.targets_override);
   const steps = explainTargets(body, locale);
-  const goal = to(`goal.${profile.goal}.label`);
+  const goal = `${to(`goal.${profile.goal}.label`)} · ${to(`mode.${body.nutrition_mode}.label`)}`;
 
   return (
     <>

@@ -166,7 +166,7 @@
         "По желание застройте с яйце, разбито с лимоновия сок; иначе само полейте с лимона.",
         "Поръсете обилно с магданоз и сервирайте с хляб."
       ],
-      "tags": ["high_protein", "family", "omega3"]
+      "tags": ["high_protein", "family", "omega3", "mediterranean"]
     },
     {
       "id": "kurban_chorba_teleshko",
@@ -217,7 +217,7 @@
         "Пасирайте до гладък крем и посолете.",
         "Сервирайте с лъжица гръцки йогурт и тиквени семки."
       ],
-      "tags": ["fiber", "meal_prep", "autumn"]
+      "tags": ["fiber", "meal_prep", "autumn", "mediterranean"]
     },
     {
       "id": "krem_supa_brokoli_pileshko",

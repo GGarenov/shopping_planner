@@ -6,13 +6,16 @@ import {
   breakfastRule,
   budgetMessageBg,
   generatePlan,
+  MODE_RULES,
   NO_RECIPES_MESSAGE_BG,
   pickOffers,
+  RED_MEAT,
   seededRandom,
   type PlanInput,
   type PlanOutput,
   type PlanProfile,
 } from "./plan";
+import { computeTargets } from "./targets";
 
 const root = path.resolve(__dirname, "../..");
 const read = (rel: string) => JSON.parse(readFileSync(path.join(root, rel), "utf8"));
@@ -223,5 +226,50 @@ describe("variety rules (agents/plan_update.md, Phase 1)", () => {
     const out = await plan({ diet: "vegetarian", breakfast_style: "mixed", variety_seed: 4 });
     const meat = new Set(["chicken", "turkey", "pork", "beef", "mixed_meat", "fish", "seafood"]);
     for (const id of ids(out)) expect(meat.has(recipes.get(id)?.protein ?? "")).toBe(false);
+  }, 180_000);
+});
+
+describe("nutrition modes (agents/plan_update.md, Phase 2)", () => {
+  const recipes = new Map(data.recipes.map((r) => [r.id, r]));
+  const mains = (o: PlanOutput) => o.plan.flatMap((d) => d.meals.filter((m) => m.slot === "lunch" || m.slot === "dinner"));
+  const protein = (id: string) => recipes.get(id)?.protein ?? "";
+  const plan = async (extra: Partial<PlanProfile>) => {
+    const res = await generatePlan({ ...data, profile: { ...testProfile, breakfast_style: "mixed", variety_seed: 3, ...extra } });
+    if (!res.ok) throw new Error(`no plan: ${res.reason} — ${res.log.join(" | ")}`);
+    return res.output;
+  };
+
+  it("MODE_RULES: Mediterranean 3 fish / 1 red meat, Vegetarian filters vegetarian, High protein prefers its tag", () => {
+    expect(MODE_RULES.mediterranean).toMatchObject({ min_fish: 3, max_red_meat: 1, prefer: { tag: "mediterranean" } });
+    expect(MODE_RULES.vegetarian.diet).toBe("vegetarian");
+    expect(MODE_RULES.high_protein.prefer?.tag).toBe("high_protein");
+    expect(MODE_RULES.balanced).toEqual({});
+    expect([...RED_MEAT].sort()).toEqual(["beef", "mixed_meat", "pork"]);
+  });
+
+  it("Mediterranean: at least 3 fish and at most 1 red meat lunch/dinner, mostly Mediterranean dishes", async () => {
+    const out = await plan({ nutrition_mode: "mediterranean" });
+    const m = mains(out);
+    expect(m.filter((x) => ["fish", "seafood"].includes(protein(x.recipe_id))).length).toBeGreaterThanOrEqual(3);
+    expect(m.filter((x) => RED_MEAT.has(protein(x.recipe_id))).length).toBeLessThanOrEqual(1);
+    expect(m.filter((x) => recipes.get(x.recipe_id)?.tags?.includes("mediterranean")).length).toBeGreaterThanOrEqual(5);
+    expect(out.solver.nutrition_mode).toBe("mediterranean");
+    expect(out.solver.variety_relaxed).toBeUndefined();
+  }, 180_000);
+
+  it("Vegetarian mode (no diet set): no meat or fish", async () => {
+    const out = await plan({ nutrition_mode: "vegetarian", diet: null });
+    const meat = new Set(["chicken", "turkey", "pork", "beef", "mixed_meat", "fish", "seafood"]);
+    for (const d of out.plan) for (const x of d.meals) expect(meat.has(protein(x.recipe_id)), x.recipe_id).toBe(false);
+  }, 180_000);
+
+  it("High protein: 2.2 g/kg target met every day, mostly high-protein dishes", async () => {
+    const out = await plan({ nutrition_mode: "high_protein" });
+    expect(out.targets.protein_min).toBe(computeTargets({ ...testProfile, nutrition_mode: "high_protein" }).protein_min);
+    expect(out.targets.protein_min).toBe(170);
+    for (const d of out.plan) expect(d.protein_g).toBeGreaterThanOrEqual(170);
+    const meals = out.plan.flatMap((d) => d.meals.filter((x) => x.slot !== "snack"));
+    const tagged = meals.filter((x) => recipes.get(x.recipe_id)?.tags?.includes("high_protein")).length;
+    expect(tagged / meals.length).toBeGreaterThanOrEqual(0.6);
   }, 180_000);
 });

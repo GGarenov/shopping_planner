@@ -63,9 +63,9 @@ test("a new user goes from sign-up to a shopping list, then deletes the account"
     await next();
     await page.getByRole("radio", { name: new RegExp(`^${bg.options.goal.maintain.label}`) }).click();
     await next();
-    await page.getByRole("radio", { name: "100 €" }).click();
+    await page.getByRole("radio", { name: new RegExp(`^${bg.options.mode.balanced.label}`) }).click();
     await next();
-    await page.getByRole("radio", { name: bg.options.diet.none }).click();
+    await page.getByRole("radio", { name: "100 €" }).click();
     await next();
     await expect(page.getByRole("radio", { name: new RegExp(`^${bg.options.breakfast.mixed.label}`) })).toHaveAttribute(
       "aria-checked",

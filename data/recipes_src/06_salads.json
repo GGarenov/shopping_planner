@@ -23,7 +23,7 @@
         "Смесете всичко в купа, добавете рибата тон на едри парчета.",
         "Подправете със зехтин, лимонов сок и сол."
       ],
-      "tags": ["high_protein", "no_cook", "quick", "meal_prep"]
+      "tags": ["high_protein", "no_cook", "quick", "meal_prep", "mediterranean"]
     },
     {
       "id": "salata_riba_ton_yaitse_kartofi",
@@ -48,7 +48,7 @@
         "Разбъркайте зехтина, горчицата, оцета и солта за дресинг.",
         "Наредете марулята, картофите, боба, доматите, яйцата и рибата тон в чиния и полейте с дресинга."
       ],
-      "tags": ["high_protein", "meal_prep"]
+      "tags": ["high_protein", "meal_prep", "mediterranean"]
     },
     {
       "id": "tsezar_salata_pile",
@@ -99,7 +99,7 @@
         "Подредете зеленчуците в купа, сложете отгоре сиренето на парче и нарязаното пилешко.",
         "Полейте със зехтин и оцет и поръсете с риган."
       ],
-      "tags": ["high_protein", "low_carb_friendly"]
+      "tags": ["high_protein", "low_carb_friendly", "mediterranean"]
     },
     {
       "id": "salata_kinoa_pile",
@@ -123,7 +123,7 @@
         "Нарежете зеленчуците на малки кубчета и магданоза ситно.",
         "Смесете всичко и подправете с лимонов сок, зехтин и сол."
       ],
-      "tags": ["high_protein", "meal_prep"]
+      "tags": ["high_protein", "meal_prep", "mediterranean"]
     },
     {
       "id": "salata_syomga_avokado",
@@ -147,7 +147,7 @@
         "Наредете салатата, сложете отгоре сьомгата на парчета и поръсете с тиквените семки.",
         "Полейте с лимонов сок и зехтин."
       ],
-      "tags": ["high_protein", "omega3", "low_carb_friendly"]
+      "tags": ["high_protein", "omega3", "low_carb_friendly", "mediterranean"]
     },
     {
       "id": "salata_teleshko_rukola",
@@ -194,7 +194,7 @@
         "Разбъркайте зехтина, горчицата, останалия лимонов сок и меда за дресинг.",
         "Смесете марулята, ябълката и месото, полейте с дресинга и поръсете с натрошени орехи."
       ],
-      "tags": ["high_protein"]
+      "tags": ["high_protein", "mediterranean"]
     },
     {
       "id": "salata_nahut_krastavitsa_domati",
@@ -219,7 +219,7 @@
         "Нарежете краставицата, доматите, чушката и лука на малки кубчета, а магданоза – ситно.",
         "Смесете всичко и подправете с лимонов сок, зехтин, кимион и сол."
       ],
-      "tags": ["no_cook", "quick", "meal_prep"]
+      "tags": ["no_cook", "quick", "meal_prep", "mediterranean"]
     },
     {
       "id": "salata_kinoa_nahut_sirene",
@@ -243,7 +243,7 @@
         "Разбъркайте киноата, отцедения нахут и зеленчуците със зехтина и лимоновия сок.",
         "Поръсете с натрошеното сирене."
       ],
-      "tags": ["meal_prep", "high_protein", "fiber"]
+      "tags": ["meal_prep", "high_protein", "fiber", "mediterranean"]
     },
     {
       "id": "tabule_bulgur_nahut",
@@ -268,7 +268,7 @@
         "Разрохкайте булгура с вилица и го разбъркайте със зеленчуците, отцедения нахут, джоджена, лимоновия сок и зехтина.",
         "Оставете 10 минути да се овкуси. По желание поръсете с натрошено сирене."
       ],
-      "tags": ["meal_prep", "fiber"]
+      "tags": ["meal_prep", "fiber", "mediterranean"]
     },
     {
       "id": "salata_bob_tsarevitsa_yaitse",
@@ -292,7 +292,7 @@
         "Нарежете чушката и лука на ситно, а магданоза на ситно.",
         "Разбъркайте всичко със зехтина, оцета и солта и наредете яйцата отгоре."
       ],
-      "tags": ["quick", "high_protein", "fiber"]
+      "tags": ["quick", "high_protein", "fiber", "mediterranean"]
     },
     {
       "id": "salata_pushena_syomga_kartofi_kopar",
@@ -315,7 +315,7 @@
         "Смесете картофите с нарязаната краставица и соса.",
         "Наредете отгоре сьомгата и яйцето."
       ],
-      "tags": ["high_protein", "omega3"]
+      "tags": ["high_protein", "omega3", "mediterranean"]
     },
     {
       "id": "salata_pileshko_tsarevitsa_kiselo_mlyako",
@@ -385,7 +385,7 @@
         "Разбъркайте със зехтина, оцета и солта.",
         "Поръсете с натрошеното сирене."
       ],
-      "tags": ["family", "meal_prep"]
+      "tags": ["family", "meal_prep", "mediterranean"]
     },
     {
       "id": "sredizemnomorska_salata_riba_ton_maslini_bob",
@@ -408,7 +408,7 @@
         "Нарежете доматите, краставицата и лука.",
         "Разбъркайте всичко с маслините, зехтина, лимоновия сок и ригана."
       ],
-      "tags": ["high_protein", "no_cook", "quick"]
+      "tags": ["high_protein", "no_cook", "quick", "mediterranean"]
     },
     {
       "id": "salata_skaridi_avokado",
@@ -430,7 +430,7 @@
         "Нарежете марулята, доматите и авокадото.",
         "Разбъркайте с останалия зехтин, лимоновия сок и солта и наредете скаридите отгоре."
       ],
-      "tags": ["high_protein", "quick", "low_carb_friendly"]
+      "tags": ["high_protein", "quick", "low_carb_friendly", "mediterranean"]
     },
     {
       "id": "salata_leshta_sirene_domati",
@@ -454,7 +454,7 @@
         "Разбъркайте с лещата, зехтина, оцета и солта.",
         "Поръсете с натрошеното сирене."
       ],
-      "tags": ["fiber", "meal_prep"]
+      "tags": ["fiber", "meal_prep", "mediterranean"]
     },
     {
       "id": "salata_pechena_tikva_kinoa_sirene",
@@ -478,7 +478,7 @@
         "Разбъркайте киноата, тиквата и спанака с останалия зехтин, лимоновия сок и по желание мед.",
         "Поръсете с натрошеното сирене и тиквените семки."
       ],
-      "tags": ["fiber", "autumn"]
+      "tags": ["fiber", "autumn", "mediterranean"]
     },
     {
       "id": "ovcharska_salata_pileshko",
@@ -504,7 +504,7 @@
         "Нарежете доматите, краставицата и чушката и ги разбъркайте с пилешкото, гъбите, останалия зехтин, оцета и солта.",
         "Поръсете с настъргания кашкавал, нарязаното яйце и магданоза."
       ],
-      "tags": ["high_protein", "family"]
+      "tags": ["high_protein", "family", "mediterranean"]
     },
     {
       "id": "horiatiki_nahut",
@@ -527,7 +527,7 @@
         "Добавете отцедения нахут и маслините.",
         "Сложете отгоре парче сирене, поръсете с ригана и полейте със зехтина."
       ],
-      "tags": ["no_cook", "quick", "high_protein"]
+      "tags": ["no_cook", "quick", "high_protein", "mediterranean"]
     }
   ]
 }

@@ -9,7 +9,7 @@ const base = {
   activity: "light",
   goal: "lose",
   budget_eur: "80",
-  diet: null,
+  nutrition_mode: "balanced",
   exclude_tags: ["pork"],
   allergens: [],
   pantry: ["salt"],

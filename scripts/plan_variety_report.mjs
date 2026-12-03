@@ -2,6 +2,7 @@
 // files and prints a markdown table, so plans before and after a planner change can be compared.
 //   node scripts/plan_variety_report.mjs            (npm run plan:variety)
 //   node scripts/plan_variety_report.mjs --old      the same profiles with the pre-Phase-1 settings
+//   node scripts/plan_variety_report.mjs --modes    both profiles in the four nutrition modes (Phase 2)
 // Uses data/ebag_products.json: refresh it first for current prices
 //   (npm run ebag:sync -- --dry-run --no-details --export: crawls eBag, writes nothing to the database).
 import fs from "node:fs";
@@ -27,6 +28,9 @@ async function run(label, profile) {
   const out = res.output;
   const meals = out.plan.flatMap((d) => d.meals);
   const breakfasts = meals.filter((m) => m.slot === "breakfast");
+  const mains = meals.filter((m) => m.slot === "lunch" || m.slot === "dinner");
+  const protein = (m) => byId.get(m.recipe_id)?.protein ?? "";
+  const tagged = (list, tag) => list.filter((m) => byId.get(m.recipe_id)?.tags?.includes(tag)).length;
   return {
     label,
     ok: true,
@@ -36,6 +40,14 @@ async function run(label, profile) {
     meals: meals.length,
     breakfasts: new Set(breakfasts.map((m) => m.recipe_id)).size,
     eggs: breakfasts.filter((m) => byId.get(m.recipe_id)?.protein === "eggs").length,
+    fish: mains.filter((m) => ["fish", "seafood"].includes(protein(m))).length,
+    redMeat: mains.filter((m) => ["pork", "beef", "mixed_meat"].includes(protein(m))).length,
+    meatFree: mains.filter((m) => !["chicken", "turkey", "pork", "beef", "mixed_meat", "fish", "seafood"].includes(protein(m))).length,
+    highProtein: tagged(
+      meals.filter((m) => m.slot !== "snack"),
+      "high_protein",
+    ),
+    mediterranean: tagged(mains, "mediterranean"),
     checkout: out.checkout_eur,
     relaxed: !!out.solver.variety_relaxed,
     fallback: !!out.solver.budget_fallback,
@@ -59,12 +71,35 @@ const OLD = process.argv.includes("--old")
   : null;
 const P = (profile, extra = {}) => ({ ...profile, breakfast_style: "mixed", ...extra, ...(OLD ?? {}) });
 
+if (process.argv.includes("--modes")) {
+  const modes = ["balanced", "high_protein", "mediterranean", "vegetarian"];
+  const rows = [];
+  for (const [name, profile, seed] of [
+    ["Male 94 kg", MALE, 1],
+    ["Female 50 kg", FEMALE, 2],
+  ])
+    for (const mode of modes) rows.push(await run(`${name}, ${mode}`, P(profile, { variety_seed: seed, nutrition_mode: mode })));
+  console.log(`Data: ${recipes.length} recipes, ${products.length} products — nutrition modes, same seed per person
+`);
+  console.log(
+    "| Scenario | Targets | Fish / red meat / meat-free mains (of 14) | Mediterranean mains | High-protein meals (of 21) | Distinct recipes | Checkout EUR | Time s |",
+  );
+  console.log("|---|---|---|---|---|---|---|---|");
+  for (const r of rows)
+    console.log(
+      r.ok
+        ? `| ${r.label}${r.relaxed ? " (variety rules relaxed)" : ""}${r.fallback ? " (cheapest plan: budget)" : ""} | ${r.targets} | ${r.fish} / ${r.redMeat} / ${r.meatFree} | ${r.mediterranean} | ${r.highProtein} | ${r.distinct} | ${r.checkout.toFixed(2)} | ${r.seconds.toFixed(1)} |`
+        : `| ${r.label} | no plan: ${r.reason} | | | | | | |`,
+    );
+  process.exit(0);
+}
+
 const male = await run("Male 94 kg, lose", P(MALE, { variety_seed: 1 }));
 const female = await run("Female 50 kg, lose", P(FEMALE, { variety_seed: 2 }));
 const maleNew = await run("Male 94 kg, new plan", P(MALE, { variety_seed: 3, avoid_recipes: male.ok ? [...male.ids] : [] }));
 const rows = [male, female, maleNew];
-rows.push(await run("Male 94 kg, vegetarian", P(MALE, { variety_seed: 4, diet: "vegetarian" })));
-rows.push(await run("Female 50 kg, vegetarian", P(FEMALE, { variety_seed: 5, diet: "vegetarian" })));
+rows.push(await run("Male 94 kg, vegetarian", P(MALE, { variety_seed: 4, nutrition_mode: "vegetarian" })));
+rows.push(await run("Female 50 kg, vegetarian", P(FEMALE, { variety_seed: 5, nutrition_mode: "vegetarian" })));
 if (!OLD) {
   rows.push(await run("Male 94 kg, economical", P(MALE, { variety_seed: 1, shopping_style: "economical" })));
   rows.push(await run("Male 94 kg, breakfast eggs", P(MALE, { variety_seed: 1, breakfast_style: "eggs" })));

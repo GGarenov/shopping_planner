@@ -11,12 +11,11 @@
     "maintain": { "label": "Maintain", "hint": "As much as you burn" },
     "gain": { "label": "Build muscle", "hint": "+300 kcal a day" }
   },
-  "diet": {
-    "none": "No restrictions",
-    "vegetarian": "Vegetarian",
-    "vegan": "Vegan",
-    "pescatarian": "Pescatarian (fish, no meat)",
-    "soon": "Coming soon — we don't have enough vegan recipes yet"
+  "mode": {
+    "balanced": { "label": "Balanced", "hint": "A bit of everything: meat, fish, eggs, legumes" },
+    "high_protein": { "label": "High protein", "hint": "For training: more protein (2.2 g per kg) and protein-rich meals" },
+    "mediterranean": { "label": "Mediterranean", "hint": "Fish at least 3 times a week, red meat at most once, more salads and legumes" },
+    "vegetarian": { "label": "Vegetarian", "hint": "No meat or fish. Eggs and dairy are included." }
   },
   "breakfast": {
     "eggs": { "label": "Mostly eggs", "hint": "At least 4 egg breakfasts a week" },

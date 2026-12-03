@@ -8,6 +8,7 @@ import { resolveTargets } from "@/lib/planner/targets";
 import { listPlans } from "@/lib/plans/load";
 import { eur, shortDay } from "@/lib/i18n/format";
 import { requireCompleteProfile } from "@/lib/profile/load";
+import { nutritionMode } from "@/lib/profile/options";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
 import { SaveAccount } from "@/components/SaveAccount";
 import { accountStatus, isGuest } from "@/lib/auth/guest";
@@ -49,10 +50,11 @@ export default async function ProfilePage({ searchParams }: { searchParams: Prom
       activity: profile.activity,
       goal: profile.goal,
       kcal_tolerance: profile.options.kcal_tolerance,
+      nutrition_mode: nutritionMode(profile),
     },
     profile.targets_override,
   );
-  const goal = to(`goal.${profile.goal}.label`);
+  const goal = `${to(`goal.${profile.goal}.label`)} · ${to(`mode.${nutritionMode(profile)}.label`)}`;
   const guest = isGuest(user);
 
   return (

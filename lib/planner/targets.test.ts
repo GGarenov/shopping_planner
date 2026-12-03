@@ -92,6 +92,35 @@ describe("explainTargets", () => {
     const steps = explainTargets({ ...testProfile, weight_kg: 96.5 });
     expect(steps[0]!.expression).toContain("10 × 96,5 кг");
     expect(steps[1]!.expression).toContain("× 1,375");
-    expect(steps[4]!.expression).toMatch(/^2,0 г × 77,4 кг .*= 77,4 кг\)$/);
+    expect(steps[4]!.expression).toMatch(/^2,0 г × 77,4 кг .*= 77,4 кг\); режим „Балансиран“$/);
+  });
+
+  it("names the nutrition mode in the protein step (bg and en)", () => {
+    const man = { sex: "male", age: 34, height_cm: 176, weight_kg: 96, activity: "light", goal: "lose" } as const;
+    const bg = explainTargets({ ...man, nutrition_mode: "high_protein" });
+    expect(bg[4]!.expression).toMatch(/^2,2 г × 77,4 кг .*; режим „Високо протеинов“$/);
+    expect(bg[4]!.value).toBe("170 г");
+    const en = explainTargets({ ...man, nutrition_mode: "mediterranean" }, "en");
+    expect(en[4]!.expression).toMatch(/^2\.0 g × 77\.4 kg .*; Mediterranean mode$/);
+  });
+});
+
+describe("nutrition modes", () => {
+  const man = { sex: "male", age: 34, height_cm: 176, weight_kg: 96, activity: "light" } as const;
+
+  it("High protein: 2.2 g × weight at BMI 25 whatever the goal; kcal unchanged", () => {
+    for (const goal of ["lose", "maintain", "gain"] as const) {
+      const hp = computeTargets({ ...man, goal, nutrition_mode: "high_protein" });
+      const base = computeTargets({ ...man, goal });
+      expect(hp.protein_min).toBe(Math.round(2.2 * 25 * 1.76 ** 2)); // 170 g
+      expect([hp.kcal_min, hp.kcal_max]).toEqual([base.kcal_min, base.kcal_max]);
+    }
+  });
+
+  it("Balanced, Mediterranean and Vegetarian keep today's protein (2.0 g losing, 1.6 g otherwise)", () => {
+    for (const nutrition_mode of [undefined, "balanced", "mediterranean", "vegetarian"] as const) {
+      expect(computeTargets({ ...man, goal: "lose", nutrition_mode }).protein_min).toBe(155);
+      expect(computeTargets({ ...man, goal: "maintain", nutrition_mode }).protein_min).toBe(Math.round(1.6 * 25 * 1.76 ** 2));
+    }
   });
 });

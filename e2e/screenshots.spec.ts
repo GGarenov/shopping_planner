@@ -45,9 +45,9 @@ test("README screenshots", async ({ page }) => {
   await page.getByRole("radio", { name: new RegExp(`^${en.options.goal.lose.label}`) }).click();
   await shot(page, "onboarding");
   await next();
-  await page.getByRole("radio", { name: "100 €" }).click();
+  await page.getByRole("radio", { name: new RegExp(`^${en.options.mode.balanced.label}`) }).click();
   await next();
-  await page.getByRole("radio", { name: en.options.diet.none }).click();
+  await page.getByRole("radio", { name: "100 €" }).click();
   await next();
   await next(); // breakfasts and shopping: keep the defaults
   await next();

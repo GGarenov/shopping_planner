@@ -40,9 +40,9 @@ test("a guest goes from the start page to a plan without an account, then delete
     await next();
     await page.getByRole("radio", { name: new RegExp(`^${bg.options.goal.maintain.label}`) }).click();
     await next();
-    await page.getByRole("radio", { name: "100 €" }).click();
+    await page.getByRole("radio", { name: new RegExp(`^${bg.options.mode.balanced.label}`) }).click();
     await next();
-    await page.getByRole("radio", { name: bg.options.diet.none }).click();
+    await page.getByRole("radio", { name: "100 €" }).click();
     await next();
     await next(); // breakfasts and shopping: keep the defaults
     await next(); // exclusions: none

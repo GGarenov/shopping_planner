@@ -133,6 +133,27 @@ describe("POST /api/plan", () => {
     });
   });
 
+  it("the nutrition mode reaches the planner and the targets (High protein: 2.2 g/kg)", async () => {
+    setup({ profileRow: { ...profile, nutrition_mode: "high_protein" } });
+    generatePlan.mockResolvedValueOnce(ok());
+    await POST();
+    const { profile: p } = generatePlan.mock.calls[0]![0];
+    expect(p.nutrition_mode).toBe("high_protein");
+    // 161 cm, 52 kg (BMI < 25): 2.2 × 52 = 114 g
+    expect(p.targets_override?.protein_min).toBe(114);
+  });
+
+  it("profiles made before the nutrition mode: vegetarian diet → Vegetarian mode, otherwise Balanced", async () => {
+    setup({ profileRow: { ...profile, diet: "vegetarian" } });
+    generatePlan.mockResolvedValueOnce(ok());
+    await POST();
+    expect(generatePlan.mock.calls[0]![0].profile).toMatchObject({ nutrition_mode: "vegetarian", diet: "vegetarian" });
+    setup();
+    generatePlan.mockResolvedValueOnce(ok());
+    await POST();
+    expect(generatePlan.mock.calls[1]![0].profile.nutrition_mode).toBe("balanced");
+  });
+
   it("«Нов план»: steers away from last week's recipes (fast first try)", async () => {
     setup({ last: lastPlan });
     generatePlan.mockResolvedValueOnce(ok());

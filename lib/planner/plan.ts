@@ -15,7 +15,7 @@
 // scripts/plan.mjs is a CLI wrapper around this file.
 // Imports use .ts extensions so Node can run this file directly (type stripping) from scripts/.
 import { getHighs } from "./highs.ts";
-import { computeTargets, type Activity, type Goal, type Sex, type Targets } from "./targets.ts";
+import { computeTargets, type Activity, type Goal, type NutritionMode, type Sex, type Targets } from "./targets.ts";
 
 // ---------- types ----------
 type Macro = "kcal" | "protein_g" | "fat_g" | "carbs_g";
@@ -48,6 +48,7 @@ export interface Recipe {
   meal_types: string[];
   protein?: string;
   treat?: boolean;
+  tags?: string[];
   ingredients: RecipeIngredient[];
   [k: string]: unknown;
 }
@@ -89,6 +90,8 @@ export interface PlanProfile {
   /** Breakfasts: eggs = at least 4 egg breakfasts a week; mixed = at least 3 egg and 2 other; sweet / none = no rule.
    *  Scaled to `days`. Skipped when the diet or exclusions leave no egg breakfasts. */
   breakfast_style?: BreakfastStyle | null;
+  /** Recipe rules of the nutrition mode (MODE_RULES); the targets come from computeTargets / targets_override. */
+  nutrition_mode?: NutritionMode | null;
   /** economical = cheapest plan; balanced (default) = pays a little for variety (see VARIETY below). */
   shopping_style?: ShoppingStyle;
   /** Seed for the small random cost per recipe that makes repeated plans and different people differ. The same seed
@@ -96,6 +99,8 @@ export interface PlanProfile {
   variety_seed?: number | null;
   /** Per-slot candidate counts (default: breakfast 10, others `candidates_per_slot`). */
   candidates_by_slot?: Partial<Record<Slot, number>>;
+  /** Overrides MODE_RULES[mode].prefer.eur (tuning). */
+  mode_prefer_eur?: number;
   /** Overrides the shopping style's VARIETY values (tuning). */
   variety?: Partial<{ noise: number; repeat: number; avoid: number }>;
   max_desserts_per_week?: number;
@@ -109,7 +114,10 @@ export interface PlanProfile {
   diagnose?: boolean;
   /** Hard stop for the whole run in seconds (default 40). */
   deadline_s?: number;
+  /** Fish or seafood lunches/dinners per week (default 1; Mediterranean 3). */
   min_fish_per_week?: number;
+  /** Red meat (pork, beef, minced meat) lunches/dinners per week (default: no limit; Mediterranean 1). */
+  max_red_meat_per_week?: number;
   no_same_protein_per_day?: boolean;
   candidates_per_slot?: number;
   products_per_ingredient?: number;
@@ -129,6 +137,22 @@ export type Slot = "breakfast" | "lunch" | "dinner" | "snack";
 export type BreakfastStyle = "eggs" | "mixed" | "sweet";
 export type ShoppingStyle = "economical" | "balanced";
 type RuleLevel = 2 | 1 | 0;
+
+/** What each nutrition mode changes in the plan (agents/nutrition_modes.md). Numbers are per 7 days.
+ *  - prefer: stage-1 cost in EUR per use of a recipe without the tag in these slots (steers, is not money). Tuned
+ *    2026-12-03 on the two reference profiles: Mediterranean 0.8 gives 7–11 of 14 tagged lunches/dinners (0.4: 3–4;
+ *    1.5: all, but up to 25 % dearer); High protein 0.4 already gives ~22 of 28 tagged meals (more costs, gains little);
+ *  - min_fish / max_red_meat: lunches and dinners with protein fish/seafood, or pork/beef/minced meat;
+ *  - diet: the ingredient diet filter, used when the profile has no diet of its own. */
+export const MODE_RULES: Record<
+  NutritionMode,
+  { prefer?: { tag: string; slots: Slot[]; eur: number }; min_fish?: number; max_red_meat?: number; diet?: string }
+> = {
+  balanced: {},
+  high_protein: { prefer: { tag: "high_protein", slots: ["breakfast", "lunch", "dinner"], eur: 0.4 } },
+  mediterranean: { prefer: { tag: "mediterranean", slots: ["lunch", "dinner"], eur: 0.8 }, min_fish: 3, max_red_meat: 1 },
+  vegetarian: { diet: "vegetarian" },
+};
 
 /** Stage-1 cost terms per shopping style, in EUR (they steer the choice; they are not money and not in the budget).
  *  - noise: up to this much per use of a recipe, random per recipe from `variety_seed`: plans differ between runs and
@@ -211,6 +235,7 @@ export interface PlanOutput {
     /** The seed and style this plan was made with (same seed + same data = same plan). */
     variety_seed?: number | null;
     shopping_style?: ShoppingStyle;
+    nutrition_mode?: NutritionMode;
     /** true when the variety rules made a plan impossible and were relaxed for this plan. */
     variety_relaxed?: boolean;
     /** true when the plan with the variety settings did not fit the budget and this is the cheapest plan instead. */
@@ -244,6 +269,7 @@ const DAY_BG = ["Понеделник", "Вторник", "Сряда", "Чет�
 const SLOT_TYPES: Record<Slot, string[]> = { breakfast: ["breakfast"], lunch: ["lunch"], dinner: ["dinner"], snack: ["snack", "dessert"] };
 const MAIN_PROTEINS = new Set(["chicken", "turkey", "pork", "beef", "mixed_meat", "fish", "seafood"]);
 const FISH = new Set(["fish", "seafood"]);
+export const RED_MEAT = new Set(["pork", "beef", "mixed_meat"]);
 const ROUNDING_MARGIN_KCAL = 5;
 const ROUNDING_MARGIN_PROTEIN_G = 1;
 
@@ -416,11 +442,12 @@ async function generatePlanOnce(input: PlanInput, now: () => number = Date.now):
   };
 
   // ---------- 3. filter recipes (diet, exclusions, availability) ----------
+  const mode: NutritionMode = profile.nutrition_mode ?? "balanced";
+  const modeRule = MODE_RULES[mode] ?? {};
+  const diet = profile.diet ?? modeRule.diet ?? null;
   const banned = new Set([...(profile.exclude_tags ?? []), ...(profile.allergens ?? [])]);
   const ingOk = (ing: Ingredient | undefined) =>
-    !!ing &&
-    ![...(ing.tags || []), ...(ing.allergens || [])].some((t) => banned.has(t)) &&
-    (!profile.diet || !!ing.diets?.includes(profile.diet));
+    !!ing && ![...(ing.tags || []), ...(ing.allergens || [])].some((t) => banned.has(t)) && (!diet || !!ing.diets?.includes(diet));
   const usable: UsableRecipe[] = [];
   const dropped: string[] = [];
   for (const r of recipesAll) {
@@ -461,6 +488,15 @@ async function generatePlanOnce(input: PlanInput, now: () => number = Date.now):
   const perSlotMax: Partial<Record<Slot, number>> = profile.max_repeats_per_slot ?? { breakfast: 2 };
   const bRule = breakfastRule(profile.breakfast_style, days);
   const isEgg = (r: Recipe) => r.protein === "eggs";
+  const perWeek = (n: number) => Math.ceil((n * days) / 7);
+  const prefer = modeRule.prefer;
+  const preferEur = profile.mode_prefer_eur ?? prefer?.eur ?? 0;
+  const fits = (r: Recipe, s: Slot) => !prefer || !prefer.slots.includes(s) || !!r.tags?.includes(prefer.tag);
+  // The mode's numbers are a floor / cap on top of the profile's own (data/profiles/test.json sets 1 fish).
+  const minFish = Math.max(profile.min_fish_per_week ?? 1, perWeek(modeRule.min_fish ?? 0));
+  const maxRedMeat = [profile.max_red_meat_per_week, modeRule.max_red_meat != null ? perWeek(modeRule.max_red_meat) : undefined]
+    .filter((x): x is number => x != null)
+    .reduce<number | null>((a, x) => (a == null ? x : Math.min(a, x)), null);
   const candidates = {} as Record<Slot, UsableRecipe[]>;
   for (const s of slots) {
     const pool = usable.filter((r) => r.meal_types.some((m) => SLOT_TYPES[s].includes(m))).sort((a, b) => a._score! - b._score!);
@@ -481,7 +517,7 @@ async function generatePlanOnce(input: PlanInput, now: () => number = Date.now):
     if (s === "lunch" || s === "dinner") {
       pool
         .filter((r) => FISH.has(r.protein ?? ""))
-        .slice(0, 3)
+        .slice(0, Math.max(3, minFish + 2))
         .forEach((r) => pick.add(r));
       // The 2 cheapest of every protein group, meat-free ones included: without legumes, eggs, dairy and tofu here a
       // vegetarian with a high protein target had only 6 candidates and no plan (2026-12-03).
@@ -491,6 +527,12 @@ async function generatePlanOnce(input: PlanInput, now: () => number = Date.now):
           .slice(0, 2)
           .forEach((r) => pick.add(r));
     }
+    // The cheapest recipes the nutrition mode prefers, so the preference has something to choose from.
+    if (prefer?.slots.includes(s))
+      pool
+        .filter((r) => !r.treat && fits(r, s))
+        .slice(0, k)
+        .forEach((r) => pick.add(r));
     if (s === "snack")
       pool
         .filter((r) => r.treat)
@@ -697,7 +739,7 @@ async function generatePlanOnce(input: PlanInput, now: () => number = Date.now):
     const avoid = new Set(profile.avoid_recipes ?? []);
     const avoidEur = profile.avoid_penalty_eur ?? variety.avoid;
     for (const v of s1.X) {
-      const extra = (avoid.has(v.r.id) ? avoidEur : 0) + (noise.get(v.r.id) ?? 0);
+      const extra = (avoid.has(v.r.id) ? avoidEur : 0) + (noise.get(v.r.id) ?? 0) + (fits(v.r, v.s) ? 0 : preferEur);
       if (extra > 0) m1.obj.push(term(extra, v.name));
     }
     if (variety.repeat > 0)
@@ -707,12 +749,21 @@ async function generatePlanOnce(input: PlanInput, now: () => number = Date.now):
         m1.add([term(1, e), ...list.map((v) => term(-1, v.name))], ">=", -1);
         m1.obj.push(term(variety.repeat, e));
       }
-    const minFish = profile.min_fish_per_week ?? 1;
-    if (minFish > 0)
+    // Fish minimum and red-meat maximum (nutrition mode). Level 0 keeps only the default of one fish meal.
+    const mains = s1.X.filter((v) => v.s === "lunch" || v.s === "dinner");
+    const fish = mains.filter((v) => FISH.has(v.r.protein ?? ""));
+    const fishMin = level === 0 ? Math.min(minFish, 1) : minFish;
+    if (fishMin > 0)
       m1.add(
-        s1.X.filter((v) => FISH.has(v.r.protein ?? "") && (v.s === "lunch" || v.s === "dinner")).map((v) => term(1, v.name)),
+        fish.map((v) => term(1, v.name)),
         ">=",
-        minFish,
+        Math.min(fishMin, new Set(fish.map((v) => v.r.id)).size * (profile.max_repeats ?? 4)),
+      );
+    if (maxRedMeat != null && level > 0)
+      m1.add(
+        mains.filter((v) => RED_MEAT.has(v.r.protein ?? "")).map((v) => term(1, v.name)),
+        "<=",
+        maxRedMeat,
       );
     return { m1, s1, weekly };
   }
@@ -1039,6 +1090,7 @@ async function generatePlanOnce(input: PlanInput, now: () => number = Date.now):
       total_seconds: totalS,
       variety_seed: profile.variety_seed ?? null,
       shopping_style: style,
+      nutrition_mode: mode,
       ...(level < 2 ? { variety_relaxed: true } : {}),
     },
     pantry: [...pantry],

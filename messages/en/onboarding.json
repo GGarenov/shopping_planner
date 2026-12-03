@@ -8,7 +8,7 @@
     "activity": { "title": "How active are you?" },
     "goal": { "title": "What's your goal?" },
     "budget": { "title": "Weekly budget", "hint": "How much you want to spend on food at eBag per week." },
-    "diet": { "title": "Diet" },
+    "mode": { "title": "How do you want to eat?", "hint": "You can change this any time you make a new plan." },
     "style": { "title": "What should your week look like?", "hint": "You can change these any time you make a new plan." },
     "exclude": { "title": "Exclusions and allergies", "hint": "Recipes with these products won't be in the plan." },
     "pantry": { "title": "What do you have at home?", "hint": "These products are used in recipes but not bought." },

@@ -8,15 +8,14 @@ import {
   ACTIVITY_OPTIONS,
   ALLERGEN_OPTIONS,
   BREAKFAST_OPTIONS,
-  DIET_OPTIONS,
   EXCLUDE_OPTIONS,
   GOAL_OPTIONS,
+  MODE_OPTIONS,
   PANTRY_OPTIONS,
   SEX_OPTIONS,
   SHOPPING_OPTIONS,
-  dietKey,
   type BreakfastStyle,
-  type Diet,
+  type NutritionMode,
   type ShoppingStyle,
 } from "@/lib/profile/options";
 import { errorKey, profileInputSchema, type ErrorKey } from "@/lib/profile/schema";
@@ -35,7 +34,7 @@ export interface WizardValues {
   activity: Activity | null;
   goal: Goal | null;
   budget_eur: string;
-  diet: Diet | null;
+  nutrition_mode: NutritionMode;
   exclude_tags: string[];
   allergens: string[];
   pantry: string[];
@@ -58,8 +57,8 @@ const STEPS: Step[] = [
   { key: "body", fields: ["age", "height_cm", "weight_kg"] },
   { key: "activity", fields: ["activity"] },
   { key: "goal", fields: ["goal"] },
+  { key: "mode", hint: true, fields: ["nutrition_mode"] },
   { key: "budget", hint: true, fields: ["budget_eur"] },
-  { key: "diet", fields: ["diet"] },
   { key: "style", hint: true, fields: ["breakfast_style", "shopping_style"] },
   { key: "exclude", hint: true, fields: ["exclude_tags", "allergens"] },
   { key: "pantry", hint: true, fields: ["pantry"] },
@@ -165,7 +164,7 @@ export function OnboardingWizard({
       </header>
 
       <section className="flex flex-col gap-3">
-        <StepBody stepIndex={stepIndex} values={values} set={set} guest={guest} />
+        <StepBody step={step.key} values={values} set={set} guest={guest} />
       </section>
 
       <footer className="mt-auto flex flex-col gap-2 pt-4">
@@ -194,12 +193,13 @@ export function OnboardingWizard({
 }
 
 function StepBody({
-  stepIndex,
+  step,
   values,
   set,
   guest,
 }: {
-  stepIndex: number;
+  /** Key of the step (STEPS[].key). */
+  step: string;
   values: WizardValues;
   set: <K extends Field>(k: K, v: WizardValues[K]) => void;
   guest: boolean;
@@ -208,8 +208,8 @@ function StepBody({
   const to = useTranslations("options");
   const chips = (opts: { value: string }[], group: "exclude" | "allergen" | "pantry") =>
     opts.map((o) => ({ value: o.value, label: to(`${group}.${o.value}`) }));
-  switch (stepIndex) {
-    case 0:
+  switch (step) {
+    case "sex":
       return (
         <div role="radiogroup" className="grid grid-cols-2 gap-3">
           {SEX_OPTIONS.map((o) => (
@@ -217,7 +217,7 @@ function StepBody({
           ))}
         </div>
       );
-    case 1:
+    case "body":
       return (
         <>
           <NumberField label={t("age")} unit={t("years")} value={values.age} onChange={(v) => set("age", v)} />
@@ -225,7 +225,7 @@ function StepBody({
           <NumberField label={t("weight")} unit={t("kg")} value={values.weight_kg} onChange={(v) => set("weight_kg", v)} decimal />
         </>
       );
-    case 2:
+    case "activity":
       return (
         <div role="radiogroup" className="flex flex-col gap-3">
           {ACTIVITY_OPTIONS.map((o) => (
@@ -239,7 +239,7 @@ function StepBody({
           ))}
         </div>
       );
-    case 3:
+    case "goal":
       return (
         <div role="radiogroup" className="flex flex-col gap-3">
           {GOAL_OPTIONS.map((o) => (
@@ -253,28 +253,27 @@ function StepBody({
           ))}
         </div>
       );
-    case 4:
+    case "mode":
+      return (
+        <div role="radiogroup" className="flex flex-col gap-3">
+          {MODE_OPTIONS.map((o) => (
+            <Choice
+              key={o.value}
+              checked={values.nutrition_mode === o.value}
+              onClick={() => set("nutrition_mode", o.value)}
+              label={to(`mode.${o.value}.label`)}
+              sub={to(`mode.${o.value}.hint`)}
+            />
+          ))}
+        </div>
+      );
+    case "budget":
       return (
         <>
           <BudgetField value={values.budget_eur} onChange={(v) => set("budget_eur", v)} />
         </>
       );
-    case 5:
-      return (
-        <div role="radiogroup" className="flex flex-col gap-3">
-          {DIET_OPTIONS.map((o) => (
-            <Choice
-              key={dietKey(o.value)}
-              checked={values.diet === o.value}
-              onClick={() => set("diet", o.value)}
-              label={to(`diet.${dietKey(o.value)}`)}
-              sub={o.soon ? to("diet.soon") : undefined}
-              disabled={!!o.soon && values.diet !== o.value}
-            />
-          ))}
-        </div>
-      );
-    case 6:
+    case "style":
       return (
         <>
           <h2 className="font-semibold">{t("breakfast")}</h2>
@@ -303,7 +302,7 @@ function StepBody({
           </div>
         </>
       );
-    case 7:
+    case "exclude":
       return (
         <>
           <h2 className="font-semibold">{t("dontEat")}</h2>
@@ -321,7 +320,7 @@ function StepBody({
           <p className="text-sm text-subtle">{t("allergyNote")}</p>
         </>
       );
-    case 8:
+    case "pantry":
       return (
         <Chips
           options={chips(PANTRY_OPTIONS, "pantry")}
@@ -329,7 +328,7 @@ function StepBody({
           onToggle={(v) => set("pantry", toggle(values.pantry, v))}
         />
       );
-    case 9:
+    case "consent":
       return (
         <>
           {/* Just the checkbox (docs/notes/issues.md, 3); what we keep and why stays one tap away (GDPR). */}

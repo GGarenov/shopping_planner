@@ -2,6 +2,7 @@
 
 import { getTranslations } from "next-intl/server";
 import { getUserAndProfile } from "@/lib/profile/load";
+import { dietForMode } from "@/lib/profile/options";
 import { errorKey, planSettingsSchema } from "@/lib/profile/schema";
 import { requestLog } from "@/lib/requestLog";
 
@@ -17,7 +18,7 @@ export async function savePlanSettings(input: unknown): Promise<{ error?: string
     targets.mode === "manual" ? { kcal_min: targets.kcal_min, kcal_max: targets.kcal_max, protein_min: targets.protein_min } : null;
   const { error } = await supabase
     .from("profiles")
-    .update({ ...fields, options, targets_override })
+    .update({ ...fields, diet: dietForMode(fields.nutrition_mode, profile?.diet), options, targets_override })
     .eq("user_id", user.id);
   if (error) {
     (await requestLog({ action: "savePlanSettings" })).error("plan_settings.save_failed", {

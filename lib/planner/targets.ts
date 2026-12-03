@@ -4,6 +4,8 @@
 export type Sex = "male" | "female";
 export type Activity = "sedentary" | "light" | "moderate" | "high";
 export type Goal = "lose" | "maintain" | "gain";
+/** profiles.nutrition_mode. Only high_protein changes the targets; the others change the recipe rules (plan.ts). */
+export type NutritionMode = "balanced" | "high_protein" | "mediterranean" | "vegetarian";
 
 export const ACTIVITY_FACTOR: Record<Activity, number> = {
   sedentary: 1.2,
@@ -22,6 +24,7 @@ export interface BodyData {
   activity: Activity;
   goal: Goal;
   kcal_tolerance?: number;
+  nutrition_mode?: NutritionMode | null;
 }
 
 /** Same shape as the planner's targets (stored in plans.targets). */
@@ -44,6 +47,12 @@ export interface TargetsOverride {
   protein_min: number;
 }
 
+/** Protein per kg of reference weight: 2.2 g in the High protein mode, otherwise 2.0 g when losing weight, else 1.6 g. */
+export function proteinPerKg(p: Pick<BodyData, "goal" | "nutrition_mode">): number {
+  if (p.nutrition_mode === "high_protein") return 2.2;
+  return p.goal === "lose" ? 2.0 : 1.6;
+}
+
 export function computeTargets(p: BodyData): Targets {
   const factor = ACTIVITY_FACTOR[p.activity];
   const bmr = 10 * p.weight_kg + 6.25 * p.height_cm - 5 * p.age + (p.sex === "male" ? 5 : -161);
@@ -53,8 +62,8 @@ export function computeTargets(p: BodyData): Targets {
   if (p.goal === "gain") kcal = tdee + 300;
   kcal = Math.max(kcal, p.sex === "male" ? 1500 : 1200);
   const refWeight = Math.min(p.weight_kg, 25 * (p.height_cm / 100) ** 2); // weight at BMI 25
-  const proteinPerKg = p.goal === "lose" ? 2.0 : 1.6;
-  const protein = proteinPerKg * refWeight;
+  const perKg = proteinPerKg(p);
+  const protein = perKg * refWeight;
   const tol = p.kcal_tolerance ?? DEFAULT_KCAL_TOLERANCE;
   return {
     bmr: Math.round(bmr),
@@ -64,7 +73,7 @@ export function computeTargets(p: BodyData): Targets {
     kcal_max: Math.round(kcal + tol),
     protein_min: Math.round(protein),
     ref_weight: Math.round(refWeight * 10) / 10,
-    formula: `Mifflin-St Jeor BMR x ${factor} (${p.activity})${p.goal === "lose" ? " - 20% (max 750)" : ""}; protein ${proteinPerKg} g x ${Math.round(refWeight)} kg (weight at BMI 25 or less)`,
+    formula: `Mifflin-St Jeor BMR x ${factor} (${p.activity})${p.goal === "lose" ? " - 20% (max 750)" : ""}; protein ${perKg} g x ${Math.round(refWeight)} kg (weight at BMI 25 or less)${p.nutrition_mode === "high_protein" ? ", high protein mode" : ""}`,
     source: "computed",
   };
 }
@@ -113,6 +122,8 @@ const EXPLAIN_TEXT = {
     noChange: "(без промяна)",
     min: "минимум",
     refNote: (bmi25: string, kg: string) => `(по-малкото от теглото и теглото при ИТМ 25 = ${bmi25} ${kg})`,
+    mode: (name: string) => `режим „${name}“`,
+    modes: { balanced: "Балансиран", high_protein: "Високо протеинов", mediterranean: "Средиземноморски", vegetarian: "Вегетариански" },
   },
   en: {
     bmr: "Basal metabolism (Mifflin-St Jeor)",
@@ -128,6 +139,8 @@ const EXPLAIN_TEXT = {
     noChange: "(no change)",
     min: "minimum",
     refNote: (bmi25: string, kg: string) => `(the lower of your weight and the weight at BMI 25 = ${bmi25} ${kg})`,
+    mode: (name: string) => `${name} mode`,
+    modes: { balanced: "Balanced", high_protein: "High protein", mediterranean: "Mediterranean", vegetarian: "Vegetarian" },
   },
 };
 
@@ -140,7 +153,8 @@ export function explainTargets(p: BodyData, locale: string = "bg"): FormulaStep[
   const sexTerm = p.sex === "male" ? "+ 5" : "− 161";
   const tdee = t.tdee;
   const floor = p.sex === "male" ? 1500 : 1200;
-  const proteinPerKg = p.goal === "lose" ? 2.0 : 1.6;
+  const perKg = proteinPerKg(p);
+  const mode = L.mode(L.modes[p.nutrition_mode ?? "balanced"]);
   const bmi25 = Math.round(25 * (p.height_cm / 100) ** 2 * 10) / 10;
 
   let goalExpr: string;
@@ -177,7 +191,7 @@ export function explainTargets(p: BodyData, locale: string = "bg"): FormulaStep[
     },
     {
       label: L.protein,
-      expression: `${n(proteinPerKg, 1)} ${L.g} × ${n(t.ref_weight)} ${L.kg} ${L.refNote(n(bmi25), L.kg)}`,
+      expression: `${n(perKg, 1)} ${L.g} × ${n(t.ref_weight)} ${L.kg} ${L.refNote(n(bmi25), L.kg)}; ${mode}`,
       value: `${t.protein_min} ${L.g}`,
     },
   ];

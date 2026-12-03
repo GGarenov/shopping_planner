@@ -9,7 +9,7 @@ import { resolveTargets } from "@/lib/planner/targets";
 import { generatePlan, NO_RECIPES_MESSAGE_BG, type PlanDay, type PlanResult } from "@/lib/planner/plan";
 import { loadPlannerData } from "@/lib/planner/load";
 import { planWeekStart } from "@/lib/planner/week";
-import { planStyles } from "@/lib/profile/options";
+import { nutritionMode, planStyles } from "@/lib/profile/options";
 import { isComplete, type ProfileRow } from "@/lib/profile/schema";
 import { createClient } from "@/lib/supabase/server";
 
@@ -74,6 +74,7 @@ export const POST = apiHandler("POST /api/plan", async ({ log }) => {
     activity: profile.activity,
     goal: profile.goal,
     kcal_tolerance: profile.options.kcal_tolerance,
+    nutrition_mode: nutritionMode(profile),
   };
   const targets = resolveTargets(body, profile.targets_override);
 

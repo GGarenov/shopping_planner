@@ -18,7 +18,7 @@ const initial: SettingsValues = {
   activity: "light",
   goal: "lose",
   budget_eur: "80",
-  diet: null,
+  nutrition_mode: "balanced",
   exclude_tags: ["pork"],
   allergens: [],
   pantry: ["salt"],
@@ -83,6 +83,17 @@ describe("PlanSettingsForm («Нов план»)", () => {
     );
     expect(fetchMock).toHaveBeenCalledTimes(1); // making a plan is never retried automatically
     expect(fetchMock).toHaveBeenCalledWith("/api/plan", expect.objectContaining({ method: "POST" }));
+  });
+
+  it("the nutrition mode changes the protein target live and is saved", async () => {
+    const { user } = renderWithIntl(<PlanSettingsForm initial={initial} />);
+    await user.click(screen.getByRole("radio", { name: /Високо протеиново/ }));
+    const hp = computeTargets({ ...body, weight_kg: 52, goal: "lose", nutrition_mode: "high_protein" });
+    expect(hp.protein_min).toBeGreaterThan(computeTargets({ ...body, weight_kg: 52, goal: "lose" }).protein_min);
+    expect(targetsText()).toContain(`≥ ${hp.protein_min}`);
+    await user.click(screen.getByRole("radio", { name: /Средиземноморско/ }));
+    await user.click(submit());
+    await waitFor(() => expect(savePlanSettings).toHaveBeenCalledWith(expect.objectContaining({ nutrition_mode: "mediterranean" })));
   });
 
   it("manual targets start from the computed values and are sent as manual", async () => {

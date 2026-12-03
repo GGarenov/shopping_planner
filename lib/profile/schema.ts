@@ -4,9 +4,12 @@ import {
   BREAKFAST_OPTIONS,
   DEFAULT_BREAKFAST,
   DEFAULT_SHOPPING,
+  DEFAULT_MODE,
   EXCLUDE_OPTIONS,
+  MODE_OPTIONS,
   PANTRY_OPTIONS,
   SHOPPING_OPTIONS,
+  type NutritionMode,
 } from "./options";
 
 /**
@@ -50,7 +53,8 @@ export const profileInputSchema = z.object({
   activity: z.enum(["sedentary", "light", "moderate", "high"], { error: "activityRequired" }),
   goal: z.enum(["lose", "maintain", "gain"], { error: "goalRequired" }),
   budget_eur: z.coerce.number().min(20, "budgetMin").max(2000, "budgetMax"),
-  diet: z.enum(["vegetarian", "vegan", "pescatarian"]).nullable(),
+  /** Column profiles.nutrition_mode; profiles.diet follows it (dietForMode). */
+  nutrition_mode: z.enum(MODE_OPTIONS.map((o) => o.value) as [NutritionMode, ...NutritionMode[]]).default(DEFAULT_MODE),
   exclude_tags: z.array(oneOf(EXCLUDE_OPTIONS)).default([]),
   allergens: z.array(oneOf(ALLERGEN_OPTIONS)).default([]),
   pantry: z.array(oneOf(PANTRY_OPTIONS)).default([]),
@@ -80,7 +84,10 @@ export interface ProfileRow {
   activity: "sedentary" | "light" | "moderate" | "high" | null;
   goal: "lose" | "maintain" | "gain" | null;
   budget_eur: number | null;
-  diet: "vegetarian" | "vegan" | "pescatarian" | "low_carb" | null;
+  /** Follows nutrition_mode (dietForMode); "pescatarian" was migrated away. */
+  diet: "vegetarian" | "vegan" | "low_carb" | null;
+  /** null/undefined only before the 20261203 migration: read it with nutritionMode(). */
+  nutrition_mode?: NutritionMode | null;
   exclude_tags: string[];
   allergens: string[];
   pantry: string[];

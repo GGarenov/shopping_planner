@@ -1,13 +1,15 @@
 // Choices shown during onboarding. Keys match data/ingredients.json (tags, allergens, ingredient ids)
 // and the planner (scripts/plan.mjs). `label` is only the Bulgarian fallback: render labels via next-intl namespace
 // "options" — options.sex.<v>, options.activity.<v>.label/.example, options.goal.<v>.label/.hint,
-// options.diet.<v | "none"> (+ options.diet.soon), options.exclude.<v>, options.allergen.<v>, options.pantry.<v>.
+// options.mode.<v>.label/.hint, options.exclude.<v>, options.allergen.<v>, options.pantry.<v>.
 import type { BreakfastStyle, ShoppingStyle } from "@/lib/planner/plan";
-import type { Activity, Goal, Sex } from "@/lib/planner/targets";
+import type { Activity, Goal, NutritionMode, Sex } from "@/lib/planner/targets";
 
-export type { BreakfastStyle, ShoppingStyle };
+export type { BreakfastStyle, NutritionMode, ShoppingStyle };
 
-export type Diet = "vegetarian" | "vegan" | "pescatarian";
+/** profiles.diet: the ingredient filter. Not chosen in the UI any more: it follows the nutrition mode (dietForMode).
+ *  "pescatarian" was removed (migration 20261203000000_nutrition_mode.sql); "low_carb" is an old unused value. */
+export type Diet = "vegetarian" | "vegan" | "low_carb";
 
 export const SEX_OPTIONS: { value: Sex; label: string }[] = [
   { value: "male", label: "Мъж" },
@@ -27,14 +29,27 @@ export const GOAL_OPTIONS: { value: Goal; label: string; hint: string }[] = [
   { value: "gain", label: "Качване на мускулна маса", hint: "+300 kcal на ден" },
 ];
 
-/** `null` = no restriction. */
-/** `soon`: shown but not selectable yet — too few recipes for a full week (vegan: no breakfasts yet). */
-export const DIET_OPTIONS: { value: Diet | null; label: string; soon?: boolean }[] = [
-  { value: null, label: "Без ограничения" },
-  { value: "vegetarian", label: "Вегетарианско" },
-  { value: "vegan", label: "Веганско", soon: true },
-  { value: "pescatarian", label: "Пескетарианско (риба, без месо)" },
+/** Nutrition mode (labels: options.mode.<v>.label/.hint). Column profiles.nutrition_mode. Vegetarian replaces the old
+ *  Diet field; vegan is not offered (too few vegan recipes for a week). */
+export const MODE_OPTIONS: { value: NutritionMode; label: string; hint: string }[] = [
+  { value: "balanced", label: "Балансирано", hint: "От всичко по малко" },
+  { value: "high_protein", label: "Високо протеиново", hint: "Повече протеин, за тренировки" },
+  { value: "mediterranean", label: "Средиземноморско", hint: "Риба 3 пъти седмично, червено месо най-много веднъж" },
+  { value: "vegetarian", label: "Вегетарианско", hint: "Без месо и риба" },
 ];
+
+export const DEFAULT_MODE: NutritionMode = "balanced";
+
+/** The profile's mode; profiles made before the column existed: vegetarian when the diet was vegetarian or vegan. */
+export function nutritionMode(p: { nutrition_mode?: string | null; diet?: string | null } | null | undefined): NutritionMode {
+  const m = p?.nutrition_mode;
+  if (MODE_OPTIONS.some((o) => o.value === m)) return m as NutritionMode;
+  return p?.diet === "vegetarian" || p?.diet === "vegan" ? "vegetarian" : DEFAULT_MODE;
+}
+
+/** profiles.diet for a mode: the Vegetarian mode filters vegetarian (a vegan profile stays vegan), the others nothing. */
+export const dietForMode = (mode: NutritionMode, current?: string | null): Diet | null =>
+  mode === "vegetarian" ? (current === "vegan" ? "vegan" : "vegetarian") : null;
 
 /** Breakfasts in the plan (labels: options.breakfast.<v>.label/.hint). Stored in profiles.options. */
 export const BREAKFAST_OPTIONS: { value: BreakfastStyle; label: string; hint: string }[] = [
@@ -113,9 +128,6 @@ export const PANTRY_OPTIONS: { value: string; label: string }[] = [
   { value: "garlic", label: "Чесън" },
   { value: "lemon", label: "Лимон" },
 ];
-
-/** Key under "options.diet" for a diet value (`null` → "none"). */
-export const dietKey = (value: Diet | null): string => value ?? "none";
 
 /** Same defaults as data/profiles/test.json. */
 export const DEFAULT_PANTRY = ["salt", "black_pepper", "paprika", "sunflower_oil", "vinegar", "sugar"];

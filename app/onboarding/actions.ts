@@ -3,6 +3,7 @@
 import { redirect } from "next/navigation";
 import { getTranslations } from "next-intl/server";
 import { getUserAndProfile } from "@/lib/profile/load";
+import { dietForMode } from "@/lib/profile/options";
 import { errorKey, isComplete, profileInputSchema } from "@/lib/profile/schema";
 import { requestLog } from "@/lib/requestLog";
 
@@ -24,7 +25,8 @@ export async function saveProfile(input: unknown): Promise<SaveProfileResult> {
     shopping_style,
   };
 
-  const { error } = await supabase.from("profiles").upsert({ user_id: user.id, ...fields, options }, { onConflict: "user_id" });
+  const diet = dietForMode(fields.nutrition_mode, profile?.diet);
+  const { error } = await supabase.from("profiles").upsert({ user_id: user.id, ...fields, diet, options }, { onConflict: "user_id" });
   if (error) {
     (await requestLog({ action: "saveProfile" })).error("profile.save_failed", { code: error.code, err: new Error(error.message) });
     return { error: t("saveProfileFailed") };

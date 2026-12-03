@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { getLocale, getTranslations } from "next-intl/server";
 import { getOptionalUserAndProfile } from "@/lib/profile/load";
-import { DEFAULT_PANTRY, planStyles } from "@/lib/profile/options";
+import { DEFAULT_PANTRY, nutritionMode, planStyles } from "@/lib/profile/options";
 import { isComplete } from "@/lib/profile/schema";
 import { teaserRecipes } from "@/lib/recipes/teaser";
 import { OnboardingWizard, type WizardValues } from "./OnboardingWizard";
@@ -23,7 +23,7 @@ export default async function OnboardingPage() {
     activity: profile?.activity ?? null,
     goal: profile?.goal ?? null,
     budget_eur: profile?.budget_eur?.toString() ?? "100",
-    diet: profile?.diet === "low_carb" ? null : (profile?.diet ?? null),
+    nutrition_mode: nutritionMode(profile),
     exclude_tags: profile?.exclude_tags ?? [],
     allergens: profile?.allergens ?? [],
     pantry: profile ? profile.pantry : DEFAULT_PANTRY,

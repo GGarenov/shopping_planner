@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { getLocale, getTranslations } from "next-intl/server";
 import { requireCompleteProfile } from "@/lib/profile/load";
-import { planStyles } from "@/lib/profile/options";
+import { nutritionMode, planStyles } from "@/lib/profile/options";
 import { teaserRecipes } from "@/lib/recipes/teaser";
 import { PlanSettingsForm, type SettingsValues } from "./PlanSettingsForm";
 
@@ -21,7 +21,7 @@ export default async function NewPlanPage() {
     activity: p.activity,
     goal: p.goal,
     budget_eur: String(p.budget_eur),
-    diet: p.diet === "low_carb" ? null : p.diet,
+    nutrition_mode: nutritionMode(p),
     exclude_tags: p.exclude_tags,
     allergens: p.allergens,
     pantry: p.pantry,

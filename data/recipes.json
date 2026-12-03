@@ -657,7 +657,8 @@
         "high_protein",
         "quick",
         "one_pan",
-        "low_carb_friendly"
+        "low_carb_friendly",
+        "mediterranean"
       ],
       "section": "breakfast",
       "batch_servings": 1,
@@ -1052,7 +1053,8 @@
       ],
       "tags": [
         "high_protein",
-        "one_pan"
+        "one_pan",
+        "mediterranean"
       ],
       "section": "breakfast",
       "batch_servings": 1,
@@ -1816,7 +1818,8 @@
         "high_protein",
         "quick",
         "one_pan",
-        "low_carb_friendly"
+        "low_carb_friendly",
+        "mediterranean"
       ],
       "section": "breakfast",
       "batch_servings": 1,
@@ -3182,7 +3185,8 @@
       ],
       "tags": [
         "family",
-        "one_pan"
+        "one_pan",
+        "mediterranean"
       ],
       "section": "chicken",
       "treat": false,
@@ -3384,7 +3388,8 @@
         "Сервирайте с булгура, дзадзикито и нарязан домат и лук."
       ],
       "tags": [
-        "high_protein"
+        "high_protein",
+        "mediterranean"
       ],
       "section": "chicken",
       "batch_servings": 1,
@@ -3687,7 +3692,8 @@
       ],
       "tags": [
         "high_protein",
-        "meal_prep"
+        "meal_prep",
+        "mediterranean"
       ],
       "section": "chicken",
       "batch_servings": 1,
@@ -4056,7 +4062,8 @@
       ],
       "tags": [
         "high_protein",
-        "meal_prep"
+        "meal_prep",
+        "mediterranean"
       ],
       "section": "chicken",
       "treat": false,
@@ -4411,7 +4418,8 @@
       "tags": [
         "high_protein",
         "quick",
-        "one_pan"
+        "one_pan",
+        "mediterranean"
       ],
       "section": "chicken",
       "batch_servings": 1,
@@ -4610,7 +4618,8 @@
       ],
       "tags": [
         "high_protein",
-        "meal_prep"
+        "meal_prep",
+        "mediterranean"
       ],
       "section": "chicken",
       "treat": false,
@@ -7756,7 +7765,8 @@
       "tags": [
         "high_protein",
         "one_pan",
-        "omega3"
+        "omega3",
+        "mediterranean"
       ],
       "section": "fish",
       "batch_servings": 1,
@@ -7861,7 +7871,8 @@
       "tags": [
         "high_protein",
         "one_pan",
-        "low_carb_friendly"
+        "low_carb_friendly",
+        "mediterranean"
       ],
       "section": "fish",
       "batch_servings": 1,
@@ -8049,7 +8060,8 @@
       ],
       "tags": [
         "high_protein",
-        "omega3"
+        "omega3",
+        "mediterranean"
       ],
       "section": "fish",
       "batch_servings": 1,
@@ -8142,7 +8154,8 @@
       ],
       "tags": [
         "high_protein",
-        "quick"
+        "quick",
+        "mediterranean"
       ],
       "section": "fish",
       "batch_servings": 1,
@@ -8335,7 +8348,8 @@
       "tags": [
         "high_protein",
         "low_carb_friendly",
-        "omega3"
+        "omega3",
+        "mediterranean"
       ],
       "section": "fish",
       "batch_servings": 1,
@@ -8511,7 +8525,8 @@
       ],
       "tags": [
         "high_protein",
-        "omega3"
+        "omega3",
+        "mediterranean"
       ],
       "section": "fish",
       "batch_servings": 1,
@@ -8715,7 +8730,8 @@
       ],
       "tags": [
         "high_protein",
-        "quick"
+        "quick",
+        "mediterranean"
       ],
       "section": "fish",
       "batch_servings": 1,
@@ -8811,7 +8827,8 @@
       "tags": [
         "high_protein",
         "quick",
-        "budget"
+        "budget",
+        "mediterranean"
       ],
       "section": "fish",
       "batch_servings": 1,
@@ -9019,7 +9036,8 @@
       ],
       "tags": [
         "high_protein",
-        "one_pan"
+        "one_pan",
+        "mediterranean"
       ],
       "section": "fish",
       "batch_servings": 1,
@@ -9314,7 +9332,8 @@
         "high_protein",
         "no_cook",
         "quick",
-        "meal_prep"
+        "meal_prep",
+        "mediterranean"
       ],
       "section": "main_salads",
       "batch_servings": 1,
@@ -9418,7 +9437,8 @@
       ],
       "tags": [
         "high_protein",
-        "meal_prep"
+        "meal_prep",
+        "mediterranean"
       ],
       "section": "main_salads",
       "batch_servings": 1,
@@ -9627,7 +9647,8 @@
       ],
       "tags": [
         "high_protein",
-        "low_carb_friendly"
+        "low_carb_friendly",
+        "mediterranean"
       ],
       "section": "main_salads",
       "batch_servings": 1,
@@ -9726,7 +9747,8 @@
       ],
       "tags": [
         "high_protein",
-        "meal_prep"
+        "meal_prep",
+        "mediterranean"
       ],
       "section": "main_salads",
       "batch_servings": 1,
@@ -9818,7 +9840,8 @@
       "tags": [
         "high_protein",
         "omega3",
-        "low_carb_friendly"
+        "low_carb_friendly",
+        "mediterranean"
       ],
       "section": "main_salads",
       "batch_servings": 1,
@@ -10010,7 +10033,8 @@
         "Смесете марулята, ябълката и месото, полейте с дресинга и поръсете с натрошени орехи."
       ],
       "tags": [
-        "high_protein"
+        "high_protein",
+        "mediterranean"
       ],
       "section": "main_salads",
       "batch_servings": 1,
@@ -10116,7 +10140,8 @@
       "tags": [
         "no_cook",
         "quick",
-        "meal_prep"
+        "meal_prep",
+        "mediterranean"
       ],
       "section": "main_salads",
       "batch_servings": 1,
@@ -10209,7 +10234,8 @@
       "tags": [
         "meal_prep",
         "high_protein",
-        "fiber"
+        "fiber",
+        "mediterranean"
       ],
       "section": "main_salads",
       "treat": false,
@@ -10308,7 +10334,8 @@
       ],
       "tags": [
         "meal_prep",
-        "fiber"
+        "fiber",
+        "mediterranean"
       ],
       "section": "main_salads",
       "treat": false,
@@ -10406,7 +10433,8 @@
       "tags": [
         "quick",
         "high_protein",
-        "fiber"
+        "fiber",
+        "mediterranean"
       ],
       "section": "main_salads",
       "batch_servings": 1,
@@ -10498,7 +10526,8 @@
       ],
       "tags": [
         "high_protein",
-        "omega3"
+        "omega3",
+        "mediterranean"
       ],
       "section": "main_salads",
       "batch_servings": 1,
@@ -10776,7 +10805,8 @@
       ],
       "tags": [
         "family",
-        "meal_prep"
+        "meal_prep",
+        "mediterranean"
       ],
       "section": "main_salads",
       "batch_servings": 1,
@@ -10873,7 +10903,8 @@
       "tags": [
         "high_protein",
         "no_cook",
-        "quick"
+        "quick",
+        "mediterranean"
       ],
       "section": "main_salads",
       "batch_servings": 1,
@@ -10961,7 +10992,8 @@
       "tags": [
         "high_protein",
         "quick",
-        "low_carb_friendly"
+        "low_carb_friendly",
+        "mediterranean"
       ],
       "section": "main_salads",
       "batch_servings": 1,
@@ -11056,7 +11088,8 @@
       ],
       "tags": [
         "fiber",
-        "meal_prep"
+        "meal_prep",
+        "mediterranean"
       ],
       "section": "main_salads",
       "treat": false,
@@ -11150,7 +11183,8 @@
       ],
       "tags": [
         "fiber",
-        "autumn"
+        "autumn",
+        "mediterranean"
       ],
       "section": "main_salads",
       "batch_servings": 1,
@@ -11251,7 +11285,8 @@
       ],
       "tags": [
         "high_protein",
-        "family"
+        "family",
+        "mediterranean"
       ],
       "section": "main_salads",
       "batch_servings": 1,
@@ -11348,7 +11383,8 @@
       "tags": [
         "no_cook",
         "quick",
-        "high_protein"
+        "high_protein",
+        "mediterranean"
       ],
       "section": "main_salads",
       "batch_servings": 1,
@@ -11451,7 +11487,8 @@
       ],
       "tags": [
         "meal_prep",
-        "budget"
+        "budget",
+        "mediterranean"
       ],
       "section": "vegetarian",
       "treat": false,
@@ -11838,7 +11875,8 @@
       "tags": [
         "high_protein",
         "low_carb_friendly",
-        "meal_prep"
+        "meal_prep",
+        "mediterranean"
       ],
       "section": "vegetarian",
       "treat": false,
@@ -12263,7 +12301,8 @@
       ],
       "tags": [
         "family",
-        "meal_prep"
+        "meal_prep",
+        "mediterranean"
       ],
       "section": "vegetarian",
       "treat": false,
@@ -12470,7 +12509,8 @@
       "tags": [
         "family",
         "meal_prep",
-        "budget"
+        "budget",
+        "mediterranean"
       ],
       "section": "vegetarian",
       "treat": false,
@@ -12756,7 +12796,8 @@
       "tags": [
         "family",
         "meal_prep",
-        "low_carb_friendly"
+        "low_carb_friendly",
+        "mediterranean"
       ],
       "section": "vegetarian",
       "treat": false,
@@ -13086,7 +13127,8 @@
       ],
       "tags": [
         "meal_prep",
-        "fiber"
+        "fiber",
+        "mediterranean"
       ],
       "section": "vegetarian",
       "treat": false,
@@ -14053,7 +14095,8 @@
       "tags": [
         "high_protein",
         "family",
-        "omega3"
+        "omega3",
+        "mediterranean"
       ],
       "section": "side_salads_soups",
       "treat": false,
@@ -14252,7 +14295,8 @@
       "tags": [
         "fiber",
         "meal_prep",
-        "autumn"
+        "autumn",
+        "mediterranean"
       ],
       "section": "side_salads_soups",
       "treat": false,

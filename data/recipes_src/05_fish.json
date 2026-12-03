@@ -22,7 +22,7 @@
         "Печете още 12–15 минути, докато рибата лесно се разделя с вилица.",
         "Поръсете с копър и сервирайте с резен лимон."
       ],
-      "tags": ["high_protein", "one_pan", "omega3"]
+      "tags": ["high_protein", "one_pan", "omega3", "mediterranean"]
     },
     {
       "id": "byala_riba_na_furna_zelenchutsi",
@@ -48,7 +48,7 @@
         "Сложете отгоре филетата риба, овкусени със сол, чесън и лимонов сок, и полейте с останалия зехтин.",
         "Печете 18–20 минути. Поръсете с магданоз преди сервиране."
       ],
-      "tags": ["high_protein", "one_pan", "low_carb_friendly"]
+      "tags": ["high_protein", "one_pan", "low_carb_friendly", "mediterranean"]
     },
     {
       "id": "skumriya_na_furna_kartofi",
@@ -96,7 +96,7 @@
         "Към края добавете в тигана чесъна и лимоновия сок и полейте рибата с получения сос.",
         "Поръсете картофите с копър и сервирайте с рибата и зелена салата."
       ],
-      "tags": ["high_protein", "omega3"]
+      "tags": ["high_protein", "omega3", "mediterranean"]
     },
     {
       "id": "pasta_skaridi_chesan",
@@ -119,7 +119,7 @@
         "Добавете скаридите (и по желание нарязаните домати) и гответе 3–4 минути, докато порозовеят.",
         "Добавете пастата, малко от водата, лимоновия сок и магданоза и разбъркайте."
       ],
-      "tags": ["high_protein", "quick"]
+      "tags": ["high_protein", "quick", "mediterranean"]
     },
     {
       "id": "poke_riba_ton_oriz",
@@ -166,7 +166,7 @@
         "Покрийте с нарязаните домати, лук и маслини, поръсете с ригана и полейте със зехтина.",
         "Печете 20–25 минути, докато рибата се разделя лесно. Сервирайте с варени картофи."
       ],
-      "tags": ["high_protein", "low_carb_friendly", "omega3"]
+      "tags": ["high_protein", "low_carb_friendly", "omega3", "mediterranean"]
     },
     {
       "id": "syomga_medeno_gorchichen_sos_sladki_kartofi",
@@ -211,7 +211,7 @@
         "В отделен съд задушете зеления боб и нарязания морков с малко вода 8–10 минути.",
         "Запечете нарязаните бадеми в останалото масло 1–2 минути, добавете лимоновия сок и полейте рибата."
       ],
-      "tags": ["high_protein", "omega3"]
+      "tags": ["high_protein", "omega3", "mediterranean"]
     },
     {
       "id": "ribni_kyufteta_pyure",
@@ -261,7 +261,7 @@
         "Добавете почистените скариди и ги гответе 3–4 минути, докато порозовеят.",
         "Поръсете с натрошеното сирене, оставете 2 минути под капак да омекне и сервирайте с ориза, поръсено с магданоз."
       ],
-      "tags": ["high_protein", "quick"]
+      "tags": ["high_protein", "quick", "mediterranean"]
     },
     {
       "id": "pasta_riba_ton_domati",
@@ -285,7 +285,7 @@
         "Добавете отцедената риба тон и по желание маслините и затоплете 2 минути.",
         "Разбъркайте с пастата."
       ],
-      "tags": ["high_protein", "quick", "budget"]
+      "tags": ["high_protein", "quick", "budget", "mediterranean"]
     },
     {
       "id": "riba_plakiya",
@@ -337,7 +337,7 @@
         "Добавете граха и скаридите отгоре, покрийте и гответе още 5–6 минути.",
         "Полейте с лимонов сок."
       ],
-      "tags": ["high_protein", "one_pan"]
+      "tags": ["high_protein", "one_pan", "mediterranean"]
     },
     {
       "id": "ribni_takos_zelka",
