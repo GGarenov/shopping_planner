@@ -676,5 +676,966 @@
       "Dip the strawberries halfway into the chocolate and place them on baking paper.",
       "Refrigerate for 15 minutes, until the chocolate sets."
     ]
+  },
+  "barkani_yaitsa_domati_sirene": {
+    "name": "Scrambled eggs with tomatoes and feta",
+    "steps": [
+      "Dice the tomatoes and crumble the sirene.",
+      "Melt the butter in a pan and cook the tomatoes for 2–3 minutes, until they release their juice and it evaporates.",
+      "Add the beaten eggs and the sirene and stir over low heat for 2–3 minutes, until the eggs set but stay moist.",
+      "Sprinkle with black pepper and chopped parsley and serve with a slice of bread."
+    ]
+  },
+  "barkani_yaitsa_gabi_kashkaval": {
+    "name": "Scrambled eggs with mushrooms and cheese",
+    "steps": [
+      "Slice the mushrooms, chop the onion finely and grate the kashkaval.",
+      "Fry the onion and mushrooms in the olive oil for 4–5 minutes, until the mushrooms soften and their water evaporates.",
+      "Pour in the eggs, beaten with the salt and pepper, and stir over low heat for 2 minutes.",
+      "Add the kashkaval, stir once more until it melts, and serve."
+    ]
+  },
+  "parzheni_filiyki_sirene": {
+    "name": "French toast with feta",
+    "steps": [
+      "Beat the eggs with the milk in a deep plate.",
+      "Dip the bread slices on both sides until they soak up the mixture.",
+      "Fry them in the hot oil over medium heat for 2 minutes on each side, until golden.",
+      "Put them briefly on kitchen paper and sprinkle with the crumbled sirene while still warm.",
+      "Serve with a cup of yogurt."
+    ]
+  },
+  "yaitsa_na_ochi_spanak_sirene": {
+    "name": "Fried eggs with spinach and feta",
+    "steps": [
+      "Melt the butter in a pan and cook the spinach with the chopped garlic for 1–2 minutes, until it wilts.",
+      "Spread the spinach over the bottom of the pan and make hollows for the eggs with a spoon.",
+      "Crack the eggs into the hollows and sprinkle with the sirene and pepper.",
+      "Cook covered over low heat for 4–5 minutes, until the whites set and the yolks stay soft."
+    ]
+  },
+  "omlet_chushki_kashkaval": {
+    "name": "Omelette with roasted peppers and cheese",
+    "steps": [
+      "Cut the peppers into strips, chop the onion finely and grate the kashkaval.",
+      "Cook the peppers and onion in the oil for 4–5 minutes, until soft.",
+      "Pour over the eggs, beaten with the salt, and cook covered over low heat for 3–4 minutes.",
+      "Sprinkle with the kashkaval, fold the omelette in half and serve once the cheese melts."
+    ]
+  },
+  "sirene_po_shopski": {
+    "name": "Baked feta Shopska style",
+    "steps": [
+      "Heat the oven to 200 °C.",
+      "Butter a clay pot (or a small ovenproof bowl) and layer the crumbled sirene, sliced tomatoes and peppers.",
+      "Cover and bake for 12–15 minutes, until the sirene starts to melt.",
+      "Crack the eggs on top and bake uncovered for another 5–6 minutes, until the whites set.",
+      "Sprinkle with parsley and serve warm with bread."
+    ]
+  },
+  "kartofi_s_yaitsa": {
+    "name": "Pan-fried potatoes with eggs",
+    "steps": [
+      "Peel the potatoes and cut them into small cubes; chop the onion finely.",
+      "Fry the potatoes in the oil over medium heat, covered, for 12–15 minutes, turning them, until soft and browned.",
+      "Add the onion, salt and paprika and cook for 2 more minutes.",
+      "Pour over the beaten eggs and stir for 2–3 minutes, until they set.",
+      "Sprinkle with crumbled sirene and parsley."
+    ]
+  },
+  "yaitsa_tikvichki_sirene": {
+    "name": "Eggs with courgettes and feta",
+    "steps": [
+      "Grate the courgettes coarsely and squeeze out some of the juice.",
+      "Cook them in the olive oil with the chopped garlic for 5–6 minutes, until soft.",
+      "Add the beaten eggs and the crumbled sirene and stir over low heat for 2–3 minutes.",
+      "Sprinkle with chopped dill and serve."
+    ]
+  },
+  "filiya_lyutenitsa_sirene_yaitse": {
+    "name": "Toast with lyutenitsa, feta and boiled egg",
+    "steps": [
+      "Boil the eggs for 9–10 minutes, cool them in cold water and peel them.",
+      "Spread the bread slices with the lyutenitsa and sprinkle with the crumbled sirene.",
+      "Serve with the eggs cut in half and slices of cucumber."
+    ]
+  },
+  "tortila_yaitsa_spanak_sirene": {
+    "name": "Tortilla wrap with eggs, spinach and feta",
+    "steps": [
+      "Cook the spinach in the olive oil for 1 minute.",
+      "Add the eggs, beaten with the pepper, and the sirene and stir for 2 minutes, until they set.",
+      "Warm the tortilla in a dry pan for 20–30 seconds on each side.",
+      "Put the filling in the middle, roll the tortilla up and cut it in half."
+    ]
+  },
+  "yaicheni_mafini_zelenchutsi": {
+    "name": "Egg muffins with vegetables and cheese",
+    "steps": [
+      "Heat the oven to 180 °C and grease a muffin tin with the oil.",
+      "Finely chop the pepper, spinach and onion and grate the kashkaval.",
+      "Beat the eggs with the salt, add the vegetables and the kashkaval and stir.",
+      "Fill the cups 3/4 full and bake for 18–20 minutes, until set.",
+      "Once cool, they keep in the fridge for up to 3 days; warm them for 30 seconds in the microwave."
+    ]
+  },
+  "palachinki_banan_yaitsa": {
+    "name": "Banana and egg pancakes",
+    "steps": [
+      "Mash the banana with a fork.",
+      "Add the eggs, the cinnamon and, if you like, the oats, and stir into a smooth batter.",
+      "Grease a non-stick pan with a little butter and cook small pancakes for 1–2 minutes on each side over medium heat.",
+      "Serve with Greek yogurt and a little honey."
+    ]
+  },
+  "popara_sirene": {
+    "name": "Popara: bread soaked in hot milk with feta",
+    "steps": [
+      "Break the bread (day-old is best) into bite-size pieces in a deep bowl.",
+      "Heat the milk almost to the boil and pour it over the bread.",
+      "Add the crumbled sirene and the butter and stir.",
+      "Leave for 1–2 minutes for the bread to soak up the milk and serve warm."
+    ]
+  },
+  "banitsa_sirene_izvara": {
+    "name": "Banitsa with feta and cottage cheese",
+    "steps": [
+      "Heat the oven to 200 °C and grease a baking tin with a little of the oil.",
+      "For the filling, mix the crumbled sirene, the cottage cheese, the eggs and the yogurt.",
+      "Lay the filo sheets in the tin one by one, sprinkling every second sheet with oil and spreading some filling on it.",
+      "Brush the top sheet with oil, cut the banitsa into pieces and bake for 30–35 minutes, until golden.",
+      "Leave it under a towel for 10 minutes to soften. Serve with ayran; leftovers keep in the fridge for up to 3 days."
+    ]
+  },
+  "tiganitsi_kiselo_mlyako_med": {
+    "name": "Yogurt fritters with honey",
+    "steps": [
+      "Mix the yogurt with the egg and a pinch of salt.",
+      "Add the flour mixed with the baking powder and stir into a thick batter without lumps.",
+      "Fry the fritters in a little hot oil, 1 tablespoon of batter each, for 1–2 minutes on each side, until golden.",
+      "Serve with honey and, if you like, cottage cheese."
+    ]
+  },
+  "domashno_myusli_kefir_yabalka": {
+    "name": "Homemade muesli with kefir and apple",
+    "steps": [
+      "Pour the kefir over the oats and leave for 10 minutes (or overnight in the fridge) to soften.",
+      "Grate the apple coarsely and add it with the cinnamon.",
+      "Sprinkle with the crushed walnuts and, if you like, a little honey."
+    ]
+  },
+  "tost_krema_sirene_syomga": {
+    "name": "Toast with cream cheese, cucumber and smoked salmon",
+    "steps": [
+      "Toast the bread slices in a toaster or a dry pan.",
+      "Spread them with the cream cheese and top with thin slices of cucumber.",
+      "Add the salmon, drizzle with lemon juice and sprinkle with dill and black pepper."
+    ]
+  },
+  "proteinova_ovesena_kasha_fastacheno_maslo": {
+    "name": "Protein oatmeal with peanut butter",
+    "steps": [
+      "Cook the oats in the milk over low heat for 3–4 minutes, stirring.",
+      "Take off the heat, let it cool for 1 minute and stir in the protein powder (it curdles in very hot porridge).",
+      "Serve with a spoonful of peanut butter and sliced banana."
+    ]
+  },
+  "tofu_skrambal_spanak_domati": {
+    "name": "Tofu scramble with spinach and tomatoes",
+    "steps": [
+      "Drain the tofu, pat it dry with kitchen paper and crumble it into small pieces with a fork.",
+      "Fry the finely chopped onion in the olive oil for 2 minutes, then add the tofu, paprika, cumin, salt and black pepper.",
+      "Cook for 4–5 minutes, stirring, until the tofu browns slightly.",
+      "Add the chopped tomatoes and the spinach and cook for 2 more minutes, until the spinach wilts."
+    ]
+  },
+  "domashen_humus_hlyab_zelenchutsi": {
+    "name": "Homemade hummus with wholegrain bread and vegetables",
+    "steps": [
+      "Drain the chickpeas, keeping 2–3 tablespoons of the liquid.",
+      "Blend the chickpeas with the tahini, lemon juice, garlic, cumin, salt and as much of the liquid as needed for a smooth cream.",
+      "Put the hummus in a bowl and drizzle with the olive oil.",
+      "Serve with the bread slices and with cucumber and carrot cut into sticks."
+    ]
+  },
+  "pileshka_yahniya_kartofi": {
+    "name": "Chicken and potato stew",
+    "steps": [
+      "Cut the chicken into pieces and fry it in the oil for 5–6 minutes, until it turns white.",
+      "Add the chopped onion and carrot and cook for 5 more minutes.",
+      "Add the paprika and the tomato paste, stir and pour in enough hot water to cover the meat.",
+      "Simmer for 15 minutes, add the diced potatoes and the salt and cook for another 20–25 minutes, until the potatoes are soft.",
+      "Sprinkle with parsley."
+    ]
+  },
+  "pile_kiselo_zele_furna": {
+    "name": "Baked chicken with sauerkraut",
+    "steps": [
+      "Heat the oven to 200 °C.",
+      "Cut the sauerkraut into strips, chop the onion finely and cook them in the oil for 8–10 minutes.",
+      "Add the paprika and, if you like, the washed rice and stir.",
+      "Move everything to a baking dish, lay the chicken on top, sprinkle with black pepper and pour in a cup of water.",
+      "Bake covered for 30 minutes and uncovered for another 25–30 minutes, until the chicken browns."
+    ]
+  },
+  "pileshko_gaben_sos_pyure": {
+    "name": "Chicken in mushroom sauce with mashed potatoes",
+    "steps": [
+      "Boil the peeled potatoes in salted water for 18–20 minutes, drain and mash them with the milk and half the butter.",
+      "Cut the chicken into strips and brown it in the rest of the butter for 5–6 minutes. Take it out.",
+      "In the same pan, cook the onion, mushrooms and garlic for 6–7 minutes.",
+      "Return the chicken, take the pan off the heat and stir in the Greek yogurt.",
+      "Serve with the mashed potatoes."
+    ]
+  },
+  "pileshki_kyufteta_tikvichki": {
+    "name": "Baked chicken and courgette meatballs",
+    "steps": [
+      "Heat the oven to 200 °C.",
+      "Grate the courgettes, squeeze them well and mix with the mince, egg, oats, finely chopped onion, garlic, dill and salt.",
+      "Shape into meatballs, place them on a baking tray lined with paper and brush with the olive oil.",
+      "Bake for 20–25 minutes, turning them halfway.",
+      "Serve with yogurt and a salad."
+    ]
+  },
+  "pileshki_drobcheta_luk_oriz": {
+    "name": "Chicken livers with onion and rice",
+    "steps": [
+      "Cook the rice in salted water as the packet says.",
+      "Trim the livers and cut them into smaller pieces.",
+      "Fry the onion, cut into half-rings, in the oil until golden, add the livers and cook for 6–8 minutes, stirring.",
+      "Season with paprika, black pepper and salt and serve with the rice, sprinkled with parsley."
+    ]
+  },
+  "pileshki_gardi_kashkaval_domati": {
+    "name": "Baked chicken breast with cheese and tomatoes",
+    "steps": [
+      "Heat the oven to 200 °C.",
+      "Slice the chicken breasts horizontally into thinner steaks, salt them and place them in a dish greased with the olive oil.",
+      "Top with tomato slices, sprinkle with the oregano and bake for 15 minutes.",
+      "Sprinkle with the grated kashkaval and bake for another 8–10 minutes. If you like, bake sliced potatoes alongside."
+    ]
+  },
+  "pileshko_brokoli_soev_sos_oriz": {
+    "name": "Chicken with broccoli in soy sauce with rice",
+    "steps": [
+      "Cook the rice.",
+      "Cut the chicken into bite-size pieces and fry it in the oil over high heat for 5–6 minutes.",
+      "Add the broccoli, the garlic and the grated ginger and cook for 4–5 minutes.",
+      "Mix the soy sauce with the honey and 2 tablespoons of water, pour it over and cook for 1–2 more minutes, until the sauce thickens.",
+      "Serve with the rice."
+    ]
+  },
+  "pileshko_sote_chushki_kus_kus": {
+    "name": "Chicken sauté with peppers and couscous",
+    "steps": [
+      "Pour an equal amount of boiling salted water over the couscous, cover and leave for 5 minutes.",
+      "Cut the chicken and the peppers into strips and the onion into half-rings.",
+      "Fry the chicken in the olive oil for 5 minutes, add the vegetables and the spices and cook for 5–6 more minutes.",
+      "Fluff the couscous with a fork and serve with the sauté, sprinkled with parsley."
+    ]
+  },
+  "pileshki_stripsove_furna_dip": {
+    "name": "Crispy baked chicken strips with yogurt dip",
+    "steps": [
+      "Heat the oven to 210 °C.",
+      "Grind the oats coarsely with the paprika and the salt.",
+      "Cut the chicken into strips, dip them in the beaten egg and roll them in the oat mixture.",
+      "Place them on a tray lined with paper, spray with the oil and bake for 15–18 minutes, turning them halfway.",
+      "For the dip, mix the yogurt with the garlic and dill. Serve with a salad."
+    ]
+  },
+  "pileshki_butcheta_kiselo_mlyako_bulgur": {
+    "name": "Yogurt-marinated chicken legs with bulgur",
+    "steps": [
+      "Mix the yogurt with the garlic, spices, lemon juice and salt and coat the chicken. Leave in the fridge for at least 30 minutes.",
+      "Bake the chicken at 200 °C for 35–40 minutes, until browned.",
+      "Meanwhile, cook the bulgur in the olive oil for 2 minutes, add the chopped tomato and twice its volume of hot water and cook for 12–15 minutes.",
+      "Serve the chicken on the bulgur."
+    ]
+  },
+  "svinska_kavarma_gyuvech": {
+    "name": "Pork kavarma in a clay pot",
+    "steps": [
+      "Cut the meat into bite-size pieces and fry it in the oil for 8–10 minutes.",
+      "Add the chopped onion, pepper and mushrooms and cook for 8 more minutes.",
+      "Add the tomatoes, paprika, savory and salt, divide into clay pots and add a little water.",
+      "Bake covered at 200 °C for 25 minutes. If you like, crack an egg on top and bake uncovered for 5–6 more minutes."
+    ]
+  },
+  "svinski_shishcheta_kartofi": {
+    "name": "Pork skewers with roast potatoes",
+    "steps": [
+      "Cut the meat, pepper and onion into large pieces and thread them onto skewers, alternating.",
+      "Slice the potatoes, toss them with half the oil, salt and paprika and spread them in a baking tray.",
+      "Lay the skewers on the potatoes, brush them with the rest of the oil and sprinkle with black pepper.",
+      "Bake at 220 °C for 30–35 minutes, turning the skewers halfway. Serve with a salad."
+    ]
+  },
+  "svinsko_s_praz": {
+    "name": "Pork with leeks",
+    "steps": [
+      "Cut the meat into cubes and fry it in the oil for 8–10 minutes.",
+      "Pour in enough hot water to cover it and simmer covered for 25 minutes.",
+      "Add the leeks, sliced into rounds, the paprika, tomato paste and salt.",
+      "Cook for 15–20 more minutes, until the leeks are soft and the sauce thickens. Sprinkle with black pepper."
+    ]
+  },
+  "svinsko_kartofi_furna": {
+    "name": "Baked pork with potatoes",
+    "steps": [
+      "Heat the oven to 200 °C.",
+      "Cut the meat and the peeled potatoes into large pieces and the onion into half-rings.",
+      "Mix everything in a baking dish with the oil, paprika, savory and salt and pour in a cup of water.",
+      "Bake covered for 40 minutes, then uncovered for another 25–30 minutes, until browned.",
+      "Serve with yogurt."
+    ]
+  },
+  "svinsko_oriz_chushki": {
+    "name": "Pork with rice and peppers",
+    "steps": [
+      "Fry the diced meat in the oil for 8 minutes.",
+      "Add the onion and the peppers and cook for 5 minutes, then add the paprika and the washed rice and stir for 1 minute.",
+      "Add the tomatoes, the salt and twice as much hot water as rice.",
+      "Bake at 200 °C for 25–30 minutes, until the rice has absorbed the water."
+    ]
+  },
+  "svinsko_file_gorchichen_sos_bulgur": {
+    "name": "Pork tenderloin with mustard sauce and bulgur",
+    "steps": [
+      "Cook the bulgur in twice its volume of salted water for 12–15 minutes. If you like, steam some broccoli.",
+      "Cut the tenderloin into 2 cm medallions, salt them and sear them in the olive oil for 3–4 minutes on each side.",
+      "Take the pan off the heat, add the mustard, honey and 2 tablespoons of water and stir; finally stir in the yogurt.",
+      "Serve the medallions with the sauce, the bulgur and the broccoli."
+    ]
+  },
+  "svinsko_sladko_kiselo_oriz": {
+    "name": "Sweet and sour pork with rice",
+    "steps": [
+      "Cook the rice.",
+      "Cut the meat into thin strips and fry it in the oil over high heat for 4–5 minutes.",
+      "Add the pepper, carrot and onion, cut into strips, and cook for 4 minutes.",
+      "Mix the soy sauce, honey, vinegar, tomato paste and 3 tablespoons of water, pour over and cook for 2 minutes into a thick sauce. Serve with the rice."
+    ]
+  },
+  "svinski_medalyoni_pecheni_zelenchutsi": {
+    "name": "Pork medallions with roast vegetables",
+    "steps": [
+      "Heat the oven to 210 °C.",
+      "Cut the vegetables into pieces, toss them with half the olive oil, the garlic, oregano and salt and roast for 25 minutes.",
+      "Cut the tenderloin into medallions, salt them and sprinkle with black pepper.",
+      "Sear them in the rest of the olive oil for 3–4 minutes on each side and serve with the vegetables."
+    ]
+  },
+  "svinsko_pyure_zadusheni_zelenchutsi": {
+    "name": "Braised pork with mashed potatoes",
+    "steps": [
+      "Fry the diced meat in the oil, add the onion and carrot and cook for 5 minutes.",
+      "Pour in enough water to cover, add the paprika and half the salt and cook covered for 45 minutes. Add the peas in the last 10 minutes.",
+      "Boil the peeled potatoes, drain them and mash them with the milk, butter and the rest of the salt.",
+      "Serve the meat and its sauce on the mashed potatoes."
+    ]
+  },
+  "svinsko_byal_bob_furna": {
+    "name": "Baked pork with white beans",
+    "steps": [
+      "Soak the beans overnight and boil them in fresh water for 50–60 minutes, until almost soft.",
+      "Fry the chopped meat in the oil for 8 minutes, add the onion and carrot and cook for 5 more minutes.",
+      "Add the paprika and the tomato paste and stir.",
+      "Move the meat and the beans with a little of their water to a clay dish, add the salt and mint and bake at 200 °C for 35–40 minutes."
+    ]
+  },
+  "teleshko_vareno_zelenchutsi": {
+    "name": "Boiled beef with vegetables",
+    "steps": [
+      "Put the meat in cold water, bring it to the boil and skim off the foam.",
+      "Add the whole onion, the peppercorns and the salt and simmer for 80–90 minutes.",
+      "Add the chopped potatoes, carrot and pepper and cook for 25 more minutes, until soft.",
+      "Serve the meat with the vegetables and a little of the broth, sprinkled with parsley."
+    ]
+  },
+  "teleshki_gulash_kartofi": {
+    "name": "Beef goulash with potatoes",
+    "steps": [
+      "Cut the meat into cubes and fry it in the oil over high heat for 6–8 minutes.",
+      "Add the finely chopped onion and cook until soft.",
+      "Add the paprika, cumin and tomato paste, pour in enough hot water to cover and simmer covered for 60–70 minutes.",
+      "Add the diced potatoes and pepper and cook for 25 more minutes."
+    ]
+  },
+  "teleshko_gabi_pyure": {
+    "name": "Beef with mushrooms and mashed potatoes",
+    "steps": [
+      "Fry the chopped meat in the oil, pour in enough water to cover and simmer covered for 60 minutes.",
+      "Add the sliced mushrooms, onion and garlic and cook uncovered for 20 more minutes, until the sauce thickens.",
+      "Boil the peeled potatoes and mash them with the milk, butter and a little salt.",
+      "Serve the meat and mushrooms on the mashed potatoes, sprinkled with black pepper."
+    ]
+  },
+  "kebapcheta_furna_pecheni_chushki": {
+    "name": "Baked kebapche with roasted peppers",
+    "steps": [
+      "Knead the mince with the cumin, black pepper and salt and leave it in the fridge for at least 1 hour.",
+      "Shape long kebapche and place them on a tray lined with baking paper together with the whole peppers (and, if you like, sliced potatoes).",
+      "Bake at 220 °C for 20–25 minutes, turning the kebapche halfway.",
+      "Peel the peppers, cut them up and season them with the olive oil, vinegar and garlic."
+    ]
+  },
+  "teleshko_stir_fry_brokoli_oriz": {
+    "name": "Beef stir-fry with broccoli and rice",
+    "steps": [
+      "Cook the rice.",
+      "Cut the meat into very thin strips across the grain.",
+      "Fry it over very high heat in the oil for 2–3 minutes and take it out.",
+      "In the same pan, cook the broccoli and the pepper with the garlic and ginger for 4–5 minutes, return the meat, add the soy sauce and stir.",
+      "Serve with the rice."
+    ]
+  },
+  "tikvichki_palneni_kayma": {
+    "name": "Courgettes stuffed with mince",
+    "steps": [
+      "Cut the courgettes in half lengthwise and scoop out the middle with a spoon.",
+      "Cook the mince with the onion in the oil, add the rice, the chopped courgette flesh, the paprika and salt and cook for 5 minutes.",
+      "Fill the courgettes, place them in a baking dish, pour over the tomatoes and a little water and bake at 200 °C for 30 minutes.",
+      "Beat the eggs with the yogurt and dill, pour over and bake for 10 more minutes."
+    ]
+  },
+  "makaroni_kayma_furna": {
+    "name": "Baked macaroni with mince",
+    "steps": [
+      "Boil the macaroni 2 minutes less than the packet says and drain.",
+      "Fry the mince with the onion in the oil for 8 minutes, add the tomatoes, oregano and salt and cook for 5 more minutes.",
+      "Mix the macaroni with the sauce in a baking dish and sprinkle with the kashkaval.",
+      "Bake at 200 °C for 15–20 minutes, until the cheese melts and browns."
+    ]
+  },
+  "kyufteta_doma_sos_oriz": {
+    "name": "Meatballs in tomato sauce with rice",
+    "steps": [
+      "Knead the mince with half the finely chopped onion, the egg, cumin, savory and salt and shape small meatballs.",
+      "Brown them in the oil on all sides for 5–6 minutes and take them out.",
+      "Cook the rest of the onion, add the flour, the tomatoes and half a cup of water and bring to the boil.",
+      "Return the meatballs and cook covered for 15 minutes. Serve with boiled rice, sprinkled with parsley."
+    ]
+  },
+  "burger_marulya_sladki_kartofi": {
+    "name": "Beef burger in lettuce with sweet potato fries",
+    "steps": [
+      "Cut the sweet potatoes into sticks, toss them with the olive oil, paprika and a little salt and bake at 220 °C for 25–30 minutes.",
+      "Shape the mince into a 2 cm thick patty, salt it and fry it for 4–5 minutes on each side. Put the kashkaval on top for the last minute.",
+      "Put the patty in large lettuce leaves with tomato slices and mustard.",
+      "Serve with the sweet potatoes."
+    ]
+  },
+  "zele_kayma_furna": {
+    "name": "Baked cabbage with mince",
+    "steps": [
+      "Fry the mince with the onion in the oil for 8 minutes, then add the paprika and tomato paste.",
+      "Cut the cabbage into strips and cook it with a little water for 10 minutes.",
+      "Mix the cabbage, the mince and, if you like, the washed rice in a baking dish, salt, sprinkle with black pepper and add water to cover halfway.",
+      "Bake at 200 °C for 30–35 minutes, until browned on top."
+    ]
+  },
+  "byala_riba_domati_maslini": {
+    "name": "Baked white fish with tomatoes and olives",
+    "steps": [
+      "Heat the oven to 200 °C.",
+      "Place the fish in a baking dish, salt it and pour over the lemon juice.",
+      "Cover with the sliced tomatoes, onion and olives, sprinkle with the oregano and drizzle with the olive oil.",
+      "Bake for 20–25 minutes, until the fish flakes easily. Serve with boiled potatoes."
+    ]
+  },
+  "syomga_medeno_gorchichen_sos_sladki_kartofi": {
+    "name": "Salmon with honey-mustard sauce and sweet potatoes",
+    "steps": [
+      "Heat the oven to 210 °C. Dice the sweet potatoes, toss them with the olive oil and a little salt and roast for 15 minutes.",
+      "Mix the mustard, honey and lemon juice.",
+      "Put the salmon next to the potatoes, brush it with the sauce and bake for 12–15 more minutes.",
+      "Serve with a fresh spinach salad."
+    ]
+  },
+  "pastarva_bademi_zelenchutsi": {
+    "name": "Trout with almonds and steamed vegetables",
+    "steps": [
+      "Clean the trout and salt it inside and out.",
+      "Fry it in half the butter for 5–6 minutes on each side, until the skin is crisp.",
+      "In a separate pot, cook the green beans and the sliced carrot with a little water for 8–10 minutes.",
+      "Toast the sliced almonds in the rest of the butter for 1–2 minutes, add the lemon juice and pour over the fish."
+    ]
+  },
+  "ribni_kyufteta_pyure": {
+    "name": "Baked fish cakes with mashed potatoes",
+    "steps": [
+      "Mince the fish (or chop it very finely) and mix it with the egg, oats, finely chopped onion, dill, lemon juice and salt.",
+      "Shape into patties, place them on a tray lined with paper, brush with the oil and bake at 200 °C for 20 minutes.",
+      "Boil the potatoes and mash them with the milk and butter.",
+      "Serve the fish cakes with the mashed potatoes."
+    ]
+  },
+  "skaridi_saganaki_oriz": {
+    "name": "Shrimp saganaki with tomatoes and feta",
+    "steps": [
+      "Cook the rice.",
+      "Cook the onion and garlic in the olive oil for 3 minutes, add the tomatoes and oregano and cook for 8 minutes, until the sauce thickens.",
+      "Add the cleaned shrimp and cook for 3–4 minutes, until pink.",
+      "Sprinkle with the crumbled sirene, leave covered for 2 minutes to soften and serve with the rice, sprinkled with parsley."
+    ]
+  },
+  "pasta_riba_ton_domati": {
+    "name": "Pasta with tuna and tomatoes",
+    "steps": [
+      "Cook the pasta as the packet says.",
+      "Cook the onion and garlic in the olive oil for 3 minutes, add the tomatoes and oregano and cook for 8 minutes.",
+      "Add the drained tuna and, if you like, the olives and heat for 2 minutes.",
+      "Toss with the pasta."
+    ]
+  },
+  "riba_plakiya": {
+    "name": "Fish plakia (baked with vegetables)",
+    "steps": [
+      "Cook the onion, cut into half-rings, and the grated carrot in the oil for 8 minutes.",
+      "Add the paprika, tomato paste and chopped tomatoes and cook for 5 more minutes.",
+      "Spread half the vegetables in a baking dish, lay the fish on top, salt it and cover with the rest of the vegetables and lemon slices.",
+      "Bake at 200 °C for 25 minutes. Sprinkle with parsley."
+    ]
+  },
+  "oriz_skaridi_zelenchutsi": {
+    "name": "Rice with shrimp and vegetables",
+    "steps": [
+      "Cook the onion, pepper and garlic in the olive oil for 4 minutes, add the rice and the paprika and stir for 1 minute.",
+      "Add the tomatoes, the salt and twice as much hot water and cook over low heat for 15 minutes.",
+      "Put the peas and the shrimp on top, cover and cook for 5–6 more minutes.",
+      "Drizzle with lemon juice."
+    ]
+  },
+  "ribni_takos_zelka": {
+    "name": "Fish tacos with crunchy cabbage",
+    "steps": [
+      "Sprinkle the fish with the paprika, cumin and salt and fry it in the olive oil for 3–4 minutes on each side. Break it into pieces.",
+      "Cut the cabbage into thin strips and mix it with half the lemon juice and a pinch of salt.",
+      "Mix the yogurt with the rest of the lemon juice.",
+      "Warm the tortillas and fill them with the cabbage, the fish, the sauce and, if you like, avocado."
+    ]
+  },
+  "syomga_teriyaki_oriz_brokoli": {
+    "name": "Teriyaki salmon with rice and broccoli",
+    "steps": [
+      "Cook the rice and steam the broccoli.",
+      "Mix the soy sauce, honey, grated ginger, garlic and 2 tablespoons of water.",
+      "Sear the salmon in the oil for 3–4 minutes on each side.",
+      "Pour over the sauce and cook for 1–2 more minutes, spooning it over the fish, until it thickens. Serve with the rice and broccoli."
+    ]
+  },
+  "salata_kinoa_nahut_sirene": {
+    "name": "Quinoa, chickpea and feta salad",
+    "steps": [
+      "Rinse the quinoa in a sieve and cook it in twice its volume of salted water for 12–15 minutes. Let it cool.",
+      "Dice the cucumber and tomatoes and chop the parsley finely.",
+      "Mix the quinoa, the drained chickpeas and the vegetables with the olive oil and lemon juice.",
+      "Sprinkle with the crumbled sirene."
+    ]
+  },
+  "tabule_bulgur_nahut": {
+    "name": "Tabbouleh with bulgur and chickpeas",
+    "steps": [
+      "Pour enough boiling salted water over the bulgur to cover it by 1 cm, cover and leave for 15 minutes to swell.",
+      "Finely chop the parsley, tomatoes and cucumber.",
+      "Fluff the bulgur with a fork and mix it with the vegetables, the drained chickpeas, mint, lemon juice and olive oil.",
+      "Leave for 10 minutes for the flavours to blend. If you like, sprinkle with crumbled sirene."
+    ]
+  },
+  "salata_bob_tsarevitsa_yaitse": {
+    "name": "Bean, corn and egg salad",
+    "steps": [
+      "Boil the eggs for 9–10 minutes, cool, peel and slice them.",
+      "Drain and rinse the beans and the corn.",
+      "Finely chop the pepper, the onion and the parsley.",
+      "Mix everything with the olive oil, vinegar and salt and top with the eggs."
+    ]
+  },
+  "salata_pushena_syomga_kartofi_kopar": {
+    "name": "Smoked salmon, potato and dill salad",
+    "steps": [
+      "Boil the potatoes in their skins for 18–20 minutes, peel and dice them. If you like, boil an egg as well.",
+      "Mix the yogurt with the mustard, lemon juice and chopped dill.",
+      "Combine the potatoes with the sliced cucumber and the sauce.",
+      "Top with the salmon and the egg."
+    ]
+  },
+  "salata_pileshko_tsarevitsa_kiselo_mlyako": {
+    "name": "Chicken, corn and yogurt salad",
+    "steps": [
+      "Boil or bake the chicken for 15–18 minutes, let it cool and dice it.",
+      "Slice the cucumber and the lettuce.",
+      "Mix the yogurt with the garlic, dill and salt.",
+      "Combine everything with the drained corn and the sauce."
+    ]
+  },
+  "topla_salata_teleshko_bulgur_chushki": {
+    "name": "Warm salad with beef, bulgur and roasted peppers",
+    "steps": [
+      "Cook the bulgur in twice its volume of salted water for 12 minutes.",
+      "Roast the peppers at 220 °C for 15 minutes, peel them and cut them into strips.",
+      "Sear the meat over high heat for 3–4 minutes on each side, rest it for 5 minutes and slice it thinly.",
+      "Mix the bulgur, peppers and lettuce with the olive oil, vinegar and garlic, and top with the meat and, if you like, crumbled sirene."
+    ]
+  },
+  "salata_yaitsa_kartofi_sirene": {
+    "name": "Egg, potato and feta salad",
+    "steps": [
+      "Boil the potatoes in their skins for 18–20 minutes and the eggs for 9–10 minutes. Peel them.",
+      "Dice the potatoes and eggs and finely chop the onion and parsley.",
+      "Mix with the olive oil, vinegar and salt.",
+      "Sprinkle with the crumbled sirene."
+    ]
+  },
+  "sredizemnomorska_salata_riba_ton_maslini_bob": {
+    "name": "Mediterranean salad with tuna, olives and beans",
+    "steps": [
+      "Drain the tuna and the beans.",
+      "Chop the tomatoes, cucumber and onion.",
+      "Mix everything with the olives, olive oil, lemon juice and oregano."
+    ]
+  },
+  "salata_skaridi_avokado": {
+    "name": "Shrimp and avocado salad",
+    "steps": [
+      "Fry the shrimp with the garlic in half the olive oil for 3–4 minutes, until pink.",
+      "Chop the lettuce, tomatoes and avocado.",
+      "Toss with the rest of the olive oil, the lemon juice and salt and top with the shrimp."
+    ]
+  },
+  "salata_leshta_sirene_domati": {
+    "name": "Lentil, feta and tomato salad",
+    "steps": [
+      "Cook the lentils in salted water for 20–25 minutes, until soft but still whole. Drain and let them cool.",
+      "Chop the tomatoes, cucumber, onion and parsley.",
+      "Mix with the lentils, olive oil, vinegar and salt.",
+      "Sprinkle with the crumbled sirene."
+    ]
+  },
+  "salata_pechena_tikva_kinoa_sirene": {
+    "name": "Roast pumpkin, quinoa and feta salad",
+    "steps": [
+      "Dice the pumpkin, toss it with half the olive oil and roast at 210 °C for 25 minutes.",
+      "Cook the rinsed quinoa in twice its volume of salted water for 12–15 minutes.",
+      "Mix the quinoa, pumpkin and spinach with the rest of the olive oil, the lemon juice and, if you like, honey.",
+      "Sprinkle with the crumbled sirene and the pumpkin seeds."
+    ]
+  },
+  "ovcharska_salata_pileshko": {
+    "name": "Shepherd's salad with chicken",
+    "steps": [
+      "Boil or bake the chicken and dice it. Boil the eggs.",
+      "Cook the sliced mushrooms in a little of the olive oil for 4–5 minutes.",
+      "Chop the tomatoes, cucumber and pepper and mix them with the chicken, mushrooms, the rest of the olive oil, the vinegar and salt.",
+      "Sprinkle with the grated kashkaval, the chopped egg and the parsley."
+    ]
+  },
+  "horiatiki_nahut": {
+    "name": "Greek village salad with chickpeas",
+    "steps": [
+      "Cut the tomatoes and cucumber into large pieces and the pepper and onion into rings.",
+      "Add the drained chickpeas and the olives.",
+      "Put a piece of sirene on top, sprinkle with the oregano and drizzle with the olive oil."
+    ]
+  },
+  "bob_chorba_dzhodzhen": {
+    "name": "Bean soup with mint",
+    "steps": [
+      "Soak the beans in cold water overnight (at least 8 hours) and drain them.",
+      "Cover the beans with cold water, boil for 5 minutes, discard the water and add fresh water (about 2 litres for 4 servings).",
+      "Simmer for about 60 minutes, until the beans are almost soft.",
+      "Add the finely chopped onion, carrot and pepper and cook for 20 more minutes.",
+      "Heat the oil, take it off the heat, stir in the paprika and the tomato paste and pour into the soup.",
+      "Season with salt, mint and savory and cook for 5 more minutes. Serve with a slice of bread."
+    ]
+  },
+  "leshta_yahniya": {
+    "name": "Lentil stew",
+    "steps": [
+      "Rinse the lentils and cover them with water (about 1.5 litres for 4 servings). Bring to the boil.",
+      "Add the chopped onion, the carrot and the whole garlic cloves and simmer for 30 minutes.",
+      "Heat the oil, stir in the paprika and add it at once to the pot together with the tomatoes.",
+      "Season with salt and savory and cook for 10 more minutes, until the lentils are completely soft and the stew thickens.",
+      "Serve with bread and, if you like, crumbled sirene on top."
+    ]
+  },
+  "chushki_byurek_na_furna": {
+    "name": "Baked peppers byurek (stuffed with feta)",
+    "steps": [
+      "Roast the peppers at 220 °C for 15–20 minutes, put them in a covered bowl for 10 minutes and peel them without tearing. Remove the seeds through the stem opening.",
+      "Mix the crumbled sirene with half the eggs and the chopped parsley and stuff the peppers.",
+      "Beat the rest of the eggs in a plate. Roll each pepper first in the flour, then in the egg.",
+      "Place the peppers on a tray lined with baking paper, spray them with the oil and bake at 200 °C for 8–10 minutes on each side, until golden.",
+      "Serve with a tomato salad."
+    ]
+  },
+  "zelenchukov_gyuvech_sirene_yaitse": {
+    "name": "Vegetable gyuvech with feta and egg",
+    "steps": [
+      "Heat the oven to 200 °C.",
+      "Cut all the vegetables into cubes of the same size and the tomatoes into slices.",
+      "Mix the vegetables (not the tomatoes) with the olive oil, salt and paprika in a clay pot or baking dish and lay the tomatoes on top.",
+      "Pour in a cup of water, cover and bake for 45 minutes, until the potatoes are soft.",
+      "Sprinkle with the crumbled sirene, crack the eggs on top and bake uncovered for 8–10 more minutes, until the whites set.",
+      "Sprinkle with parsley and serve."
+    ]
+  },
+  "musaka_leshta": {
+    "name": "Lentil moussaka",
+    "steps": [
+      "Cook the lentils in salted water for 20 minutes, until almost soft, and drain.",
+      "Cook the finely chopped onion and carrot in the oil for 5 minutes, add the lentils, tomatoes, paprika, savory and half the salt and cook for 5 more minutes.",
+      "Peel and dice the potatoes and mix them with the lentil mixture and the rest of the salt.",
+      "Pour into a baking dish, add water to cover halfway and bake at 200 °C for about 40 minutes, until the potatoes are soft.",
+      "Beat the eggs with the yogurt and the flour, pour over the moussaka and bake for 10–15 more minutes, until golden."
+    ]
+  },
+  "spanak_oriz_sirene": {
+    "name": "Spinach with rice and feta",
+    "steps": [
+      "Cook the chopped onion in the olive oil for 3–4 minutes, add the washed rice and the paprika and stir for 1 minute.",
+      "Pour in twice as much hot water and cook for 10 minutes.",
+      "Add the thawed spinach and the salt and cook for 10–12 more minutes, until the rice is soft and the liquid has almost gone.",
+      "Sprinkle with the crumbled sirene and bake at 200 °C for 5 minutes (or leave covered to soften).",
+      "Serve with yogurt."
+    ]
+  },
+  "bob_na_furna": {
+    "name": "Baked beans, Bulgarian style",
+    "steps": [
+      "Soak the beans overnight, drain them and boil them in fresh water for about 60 minutes, until soft.",
+      "Cook the chopped onion, pepper and carrot in the oil for 8–10 minutes.",
+      "Add the paprika and the tomato paste and stir for 1 minute.",
+      "Move the beans with some of their water to a clay dish and mix with the fried vegetables, salt and mint.",
+      "Bake at 200 °C for 30–40 minutes, until a crust forms on top and the beans thicken."
+    ]
+  },
+  "makaroni_na_furna_sirene_yaitsa": {
+    "name": "Baked macaroni with feta and eggs",
+    "steps": [
+      "Boil the macaroni in salted water 2 minutes less than the packet says and drain.",
+      "Butter a baking dish and mix the macaroni in it with the crumbled sirene.",
+      "Beat the eggs with the milk and pour over the macaroni.",
+      "Bake at 200 °C for 25–30 minutes, until set and golden on top."
+    ]
+  },
+  "musaka_tikvichki": {
+    "name": "Courgette moussaka",
+    "steps": [
+      "Slice the courgettes and the peeled potatoes into thin rounds and toss them with the olive oil and salt.",
+      "Layer them in a baking dish, sprinkling each layer with the crumbled sirene and chopped dill.",
+      "Bake covered at 200 °C for about 30 minutes, until the potatoes are soft.",
+      "Beat the eggs with the yogurt and the flour, pour over, sprinkle with the grated kashkaval and bake uncovered for 12–15 more minutes."
+    ]
+  },
+  "pasta_boloneze_leshta": {
+    "name": "Lentil bolognese pasta",
+    "steps": [
+      "Cook the lentils in salted water for 20–25 minutes, until soft, and drain.",
+      "Cook the finely chopped onion, carrot and garlic in the olive oil for 6–7 minutes.",
+      "Add the tomatoes, lentils, oregano and salt and simmer for 10 minutes, until the sauce thickens.",
+      "Meanwhile, cook the pasta as the packet says.",
+      "Toss the pasta with the sauce and serve with grated parmesan."
+    ]
+  },
+  "chili_bob_bez_meso": {
+    "name": "Bean chili (meat-free)",
+    "steps": [
+      "Cook the chopped onion, pepper and garlic in the olive oil for 5–6 minutes.",
+      "Add the cumin and paprika and stir for 30 seconds, until fragrant.",
+      "Add the tomatoes, the drained beans and corn and the salt and simmer for 15–20 minutes.",
+      "Meanwhile, cook the rice if you serve the chili with rice.",
+      "Serve the chili with rice and a spoonful of Greek yogurt on top."
+    ]
+  },
+  "falafel_na_furna_yogurtov_sos": {
+    "name": "Baked falafel with yogurt sauce",
+    "steps": [
+      "Soak the dry chickpeas in cold water overnight (at least 12 hours) and drain them well. Do not boil them.",
+      "Blend the chickpeas with the onion, garlic, parsley, cumin and salt into a fine but not completely smooth mixture. Add the flour and baking powder.",
+      "Shape small balls, flatten them slightly, place them on a tray lined with baking paper and brush with the olive oil.",
+      "Bake at 200 °C for 20–25 minutes, turning them halfway.",
+      "For the sauce, mix the Greek yogurt with a little grated cucumber, dill and a pinch of salt. Serve the falafel with the sauce and a tomato and cucumber salad."
+    ]
+  },
+  "tofu_kari_tikva_oriz": {
+    "name": "Tofu and pumpkin curry with rice",
+    "steps": [
+      "Cook the rice as the packet says.",
+      "Cut the tofu into cubes, pat it dry and fry it in half the oil until golden on all sides. Take it out.",
+      "In the same pot, cook the chopped onion, grated ginger and garlic in the rest of the oil for 3–4 minutes, add the curry powder and stir for 30 seconds.",
+      "Add the diced pumpkin, tomatoes, salt and 100 ml of water and cook covered for 12–15 minutes, until the pumpkin is soft.",
+      "Return the tofu, add the spinach if you like and cook for 2 more minutes. Serve with the rice."
+    ]
+  },
+  "rizoto_gabi_parmezan": {
+    "name": "Mushroom and parmesan risotto",
+    "steps": [
+      "Heat about 400 ml of salted water and keep it over low heat.",
+      "Cook the chopped onion and garlic in half the butter for 3 minutes, add the sliced mushrooms and cook until their water evaporates.",
+      "Add the rice and stir for 1 minute, until the grains turn translucent at the edges.",
+      "Add the hot water one ladle at a time, stirring, and add the next when the last is absorbed (about 18 minutes). Add the peas in the last 5 minutes.",
+      "Take off the heat and stir in the rest of the butter and the grated parmesan. Sprinkle with parsley."
+    ]
+  },
+  "pitsa_tortila_motsarela_zelenchutsi": {
+    "name": "Tortilla pizza with mozzarella and vegetables",
+    "steps": [
+      "Heat the oven to 220 °C.",
+      "Place the tortillas on a tray lined with baking paper and spread them with the tomatoes mixed with the oregano.",
+      "Top with the sliced mushrooms, pepper and mozzarella and drizzle with the olive oil.",
+      "Bake for 8–10 minutes, until the edges are crisp and the cheese melts. Serve with a green salad."
+    ]
+  },
+  "pileshka_supa_avgolemono": {
+    "name": "Chicken soup with rice and lemon",
+    "steps": [
+      "Boil the chicken in 1.5 litres of salted water with the onion and carrot for 25 minutes. Take the meat out and shred it.",
+      "Add the rice to the broth and cook for 15 minutes.",
+      "Beat the eggs with the lemon juice and slowly add a ladle of hot broth, stirring.",
+      "Take the soup off the heat, stir in the egg mixture and return the meat. Sprinkle with parsley."
+    ]
+  },
+  "supa_topcheta": {
+    "name": "Meatball soup",
+    "steps": [
+      "Knead the mince with the rice, half the onion, the savory and a little salt and shape small balls. Roll them lightly in flour or water.",
+      "Boil the rest of the onion, the carrot, pepper and potatoes in 1.5 litres of water for 10 minutes.",
+      "Drop in the meatballs one by one, add the tomatoes and the salt and simmer for 20 minutes.",
+      "Beat the eggs with the yogurt, temper with a little of the hot soup and stir it in. Sprinkle with parsley."
+    ]
+  },
+  "ribena_chorba": {
+    "name": "Fish soup",
+    "steps": [
+      "Boil the chopped potatoes, carrot, onion and pepper in 1.5 litres of salted water for 15 minutes.",
+      "Add the tomatoes and the fish in pieces and cook for 10–12 more minutes.",
+      "If you like, thicken with an egg beaten with the lemon juice; otherwise just add the lemon.",
+      "Sprinkle generously with parsley and serve with bread."
+    ]
+  },
+  "kurban_chorba_teleshko": {
+    "name": "Kurban soup with beef",
+    "steps": [
+      "Boil the diced meat in 2 litres of water for about 60 minutes, skimming off the foam.",
+      "Add the chopped onion, carrot and pepper and cook for 15 minutes.",
+      "Add the rice, tomatoes, paprika and salt and cook for 15 more minutes.",
+      "Season with mint and black pepper and sprinkle with parsley."
+    ]
+  },
+  "krem_supa_tikva_leshta": {
+    "name": "Pumpkin and red lentil cream soup",
+    "steps": [
+      "Cook the chopped onion, carrot and ginger in the olive oil for 5 minutes.",
+      "Add the diced pumpkin, the rinsed lentils, the cumin and 800 ml of water for 2 servings and cook for 20–25 minutes, until everything is soft.",
+      "Blend until smooth and add salt.",
+      "Serve with a spoonful of Greek yogurt and pumpkin seeds."
+    ]
+  },
+  "krem_supa_brokoli_pileshko": {
+    "name": "Broccoli cream soup with chicken",
+    "steps": [
+      "Boil the chicken in 1 litre of salted water for 20 minutes, take it out and cut it into bite-size pieces.",
+      "In the broth, cook the broccoli, potato, onion and garlic for 12–15 minutes.",
+      "Add the olive oil and the milk and blend until smooth.",
+      "Return the chicken and heat through. Serve sprinkled with grated parmesan."
+    ]
+  },
+  "pechena_tikva_med_orehi": {
+    "name": "Baked pumpkin with honey and walnuts",
+    "steps": [
+      "Heat the oven to 200 °C.",
+      "Peel the pumpkin, remove the seeds and cut it into pieces about 2 cm thick.",
+      "Place the pieces on a tray lined with baking paper, sprinkle with cinnamon and pour 2–3 tablespoons of water into the tray.",
+      "Bake for 35–40 minutes, until the pumpkin is soft and slightly caramelised at the edges.",
+      "Serve warm or cold, drizzled with honey and sprinkled with crushed walnuts, and if you like with a spoonful of Greek yogurt."
+    ]
+  },
+  "tikveni_mafini_ovesni": {
+    "name": "Pumpkin oat muffins",
+    "steps": [
+      "Heat the oven to 180 °C and grease a 6-cup muffin tin with the oil.",
+      "Boil or bake the pumpkin until soft and mash it (yesterday's baked pumpkin works too).",
+      "Grind the oats into flour in a blender.",
+      "Mix the pumpkin purée, eggs, yogurt and honey, then add the oat flour, baking powder, cinnamon and chopped walnuts.",
+      "Divide into the cups and bake for 22–25 minutes, until a skewer comes out dry."
+    ]
+  },
+  "energiyni_topcheta_furmi_kakao": {
+    "name": "Date, oat and cocoa energy balls",
+    "steps": [
+      "If the dates are dry, soak them in hot water for 10 minutes and drain. Remove any pits.",
+      "Grind the almonds and oats coarsely in a blender.",
+      "Add the dates, the cocoa and, if you like, the peanut butter and blend into a sticky mass.",
+      "With wet hands, shape walnut-size balls (3 per serving).",
+      "Keep them in a box in the fridge; they last up to a week."
+    ]
+  },
+  "shokoladov_mus_avokado_banan": {
+    "name": "Chocolate avocado and banana mousse",
+    "steps": [
+      "Peel the avocado and banana and cut them into pieces.",
+      "Blend them with the cocoa, vanilla and, if you like, honey into a smooth, silky cream.",
+      "Spoon into a glass and chill for at least 15 minutes.",
+      "Serve with a few berries on top."
+    ]
+  },
+  "oriz_s_mlyako_kanela": {
+    "name": "Rice pudding with cinnamon",
+    "steps": [
+      "Rinse the rice and cook it in a little water (just enough to cover) for 5 minutes, until the water is absorbed.",
+      "Add the milk and cook over very low heat for 20–25 minutes, stirring often so it does not burn.",
+      "When it thickens, take it off the heat and stir in the vanilla and honey.",
+      "Divide into bowls, sprinkle with cinnamon and chill."
+    ]
+  },
+  "pecheni_krushi_izvara_kanela": {
+    "name": "Baked pears with cottage cheese and cinnamon",
+    "steps": [
+      "Heat the oven to 190 °C.",
+      "Cut the pears in half and scoop out the seeds with a teaspoon.",
+      "Mix the cottage cheese with half the honey and the cinnamon and fill the pears.",
+      "Bake for 20–25 minutes, until the pears are soft.",
+      "Drizzle with the rest of the honey and sprinkle with crushed walnuts."
+    ]
+  },
+  "parfe_grutski_yogurt_gorski_plodove": {
+    "name": "Greek yogurt parfait with berries and oats",
+    "steps": [
+      "Toast the oats and sliced almonds in a dry pan for 2–3 minutes, until fragrant.",
+      "Thaw the berries or warm them for a minute with a little of the honey.",
+      "In a glass, alternate layers of yogurt, berries and toasted oats.",
+      "Finish with honey on top and serve at once, while the nuts are crunchy."
+    ]
+  },
+  "bananov_hlyab_orehi": {
+    "name": "Sugar-free banana bread with walnuts",
+    "steps": [
+      "Heat the oven to 175 °C and line a loaf tin with baking paper.",
+      "Mash the very ripe bananas and mix them with the eggs, yogurt and oil.",
+      "Grind the oats into flour and mix with the wheat flour, baking powder and cinnamon.",
+      "Combine the two mixtures, add the crushed walnuts and pour into the tin.",
+      "Bake for 45–50 minutes, until a skewer comes out dry. Once cool, cut into 8 slices."
+    ]
+  },
+  "proteinov_mus_skir_kakao": {
+    "name": "Protein chocolate skyr mousse",
+    "steps": [
+      "Whisk the skyr with the cocoa, honey and vanilla into a smooth, fluffy cream.",
+      "Spoon into a glass and chill for 10 minutes.",
+      "Sprinkle with grated dark chocolate and serve with strawberries."
+    ]
+  },
+  "biskviti_fastacheno_maslo_ovesni": {
+    "name": "Peanut butter oat cookies",
+    "steps": [
+      "Heat the oven to 180 °C and line a tray with baking paper.",
+      "Mash the banana and mix it with the peanut butter, egg and honey.",
+      "Add the oats, the baking powder and, if you like, the chopped chocolate and stir.",
+      "Shape 12 small cookies (2 per serving) and flatten them with a fork.",
+      "Bake for 10–12 minutes and let them cool on the tray before moving them."
+    ]
   }
 }
