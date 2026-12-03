@@ -34,7 +34,8 @@ jobs:
       # runtime deps only (Node strips the TS types itself); --ignore-scripts skips the husky "prepare" hook (a dev tool)
       - run: npm ci --omit=dev --ignore-scripts --no-audit --no-fund
       - name: Sync
-        run: node scripts/sync.ts ${{ inputs.details == false && '--no-details' || '' }}
+        # On a schedule there are no inputs (inputs.details is null, and null == false is true): only skip on a manual run
+        run: node scripts/sync.ts ${{ github.event_name == 'workflow_dispatch' && !inputs.details && '--no-details' || '' }}
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
