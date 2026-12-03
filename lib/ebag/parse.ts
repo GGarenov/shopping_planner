@@ -232,6 +232,20 @@ export function compileRule(pattern: string): RegExp {
   return new RegExp(pattern.replaceAll("\\b", WB).replaceAll("\\w", "[\\p{L}\\p{N}_]"), "iu");
 }
 
+/** A hit after "с"/"със" anywhere before it is in the "with …" part of the name, e.g. "Разядка … с Кисели
+ *  Краставички, Чесън, Копър и Орехи": the product only contains that ingredient. */
+const WITH_BEFORE = /\sс(?:ъс)?\s/iu;
+
+/** Length of the longest hit of `re` in `name` that is not after "с"/"със". A product that only contains the ingredient
+ *  is not the ingredient: "Протеинови Чашки … с Фъстъчен Крем" was linked to peanut butter and, as the cheapest
+ *  pack, bought for a recipe (2026-12-03); 39 such links in all (meatballs "с Боб", popcorn "с Морска Сол", …). */
+export function mainHit(name: string, re: RegExp): number {
+  let best = 0;
+  for (const m of name.matchAll(new RegExp(re.source, `${re.flags}g`)))
+    if (m[0].length > best && !WITH_BEFORE.test(name.slice(0, m.index))) best = m[0].length;
+  return best;
+}
+
 export function buildMatchers(
   ingredients: MatchableIngredient[],
   categoryGroups: Record<string, number[]>,
@@ -256,10 +270,7 @@ export function buildMatchers(
       if (m.cats.size && !categories.some((c) => m.cats.has(c))) continue;
       if (m.notCats.size && categories.some((c) => m.notCats.has(c))) continue;
       let best = 0;
-      for (const re of m.include) {
-        const r = name.match(re);
-        if (r && r[0].length > best) best = r[0].length;
-      }
+      for (const re of m.include) best = Math.max(best, mainHit(name, re));
       if (!best || m.exclude.some((re) => re.test(name))) continue;
       hits.push({ id: m.id, score: best, m });
     }

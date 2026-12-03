@@ -191,6 +191,31 @@ describe("buildMatchers with the real ingredient rules", () => {
     expect(agree / auto.length).toBeGreaterThan(0.95);
   });
 
+  it("a product that only contains the ingredient («… с Фъстъчен Крем») is not linked to it", () => {
+    const noCats = ingredients.map((i) => (i.match ? { ...i, match: { ...i.match, categories: [], exclude_categories: [] } } : i));
+    const match = buildMatchers(noCats, {}, []);
+    const id = (name: string) => match(name, [])?.ingredient_id ?? null;
+    // 2026-12-03: protein cups were bought as peanut butter (the cheapest pack for 25 g a week)
+    expect(id("Хрупкави Протеинови Чашки Born Winner с Фъстъчен Крем без Добавена Захар")).not.toBe("peanut_butter");
+    expect(id("Протеинов Сладолед Kri Kri Super Spoon с Фъстъчено Масло без Добавена Захар")).not.toBe("peanut_butter");
+    expect(id("Кюфтета с Боб Компас")).not.toBe("beans_white_dry");
+    expect(id("Тънки Наденички с Праз Адет без Консерванти")).not.toBe("leek");
+    expect(id("Печено Едамаме Ninja Mame с Морска Сол")).not.toBe("salt");
+    expect(id("Пелмени с Пуешко Месо")).not.toBe("turkey_breast");
+    expect(id("Разядка Земела с Кисели Краставички, Чесън, Копър и Орехи Веган без Консерванти")).not.toBe("walnuts");
+    // still linked: the ingredient is the product, whatever comes after "с"
+    expect(id("Фъстъчено Масло Шаламанов")).toBe("peanut_butter");
+    expect(id("Протеиново Фъстъчено Масло GO ON с Кокос без Добавена Захар")).toBe("peanut_butter");
+    expect(id("Пуешки Шницел от Филе Делиа")).toBe("turkey_breast");
+  });
+
+  it("no linked product only contains its ingredient", () => {
+    const noCats = ingredients.map((i) => (i.match ? { ...i, match: { ...i.match, categories: [], exclude_categories: [] } } : i));
+    const match = buildMatchers(noCats, {}, []);
+    for (const p of products.filter((p) => p.link === "auto" && / с(ъс)? /i.test(p.name)))
+      if (match(p.name, [])?.ingredient_id !== p.ingredient_id) expect.fail(`${p.ingredient_id}: ${p.name}`);
+  });
+
   it("global exclusions win", () => {
     const match = buildMatchers(ingredients, {}, ["\\bпреса\\b"]);
     expect(match("Преса за чесън", [])).toBeNull();

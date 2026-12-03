@@ -23,6 +23,62 @@
   },
   "products": [
     {
+      "ebag_id": 572742,
+      "ingredient_id": "turkey_breast",
+      "link": "auto",
+      "name": "Пуешки Шницел от Филе Делиа",
+      "brand": "Делиа",
+      "url": "https://ebag.bg/pueshki-shnitsel-ot-file-delia/572742",
+      "sold_by": "piece",
+      "available": true,
+      "stock": 46,
+      "pack": {
+        "label": "400 г",
+        "grams": 400,
+        "ml": null,
+        "count": null,
+        "variable_weight": false
+      },
+      "price": {
+        "regular": 6.59,
+        "promo": null,
+        "per_kg": 16.48
+      },
+      "label": null,
+      "organic": false,
+      "needs_review": false,
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03"
+    },
+    {
+      "ebag_id": 590319,
+      "ingredient_id": "turkey_breast",
+      "link": "auto",
+      "name": "Пуешки Късчета Делиа от Филе",
+      "brand": "Делиа",
+      "url": "https://ebag.bg/pueshki-kscheta-delia-ot-file/590319",
+      "sold_by": "piece",
+      "available": true,
+      "stock": 84,
+      "pack": {
+        "label": "400 г",
+        "grams": 400,
+        "ml": null,
+        "count": null,
+        "variable_weight": false
+      },
+      "price": {
+        "regular": 6.59,
+        "promo": null,
+        "per_kg": 16.48
+      },
+      "label": null,
+      "organic": false,
+      "needs_review": false,
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03"
+    },
+    {
       "ebag_id": 637505,
       "ingredient_id": "almonds",
       "link": "auto",
@@ -174,44 +230,6 @@
       "last_seen": "2026-12-03"
     },
     {
-      "ebag_id": 597447,
-      "ingredient_id": "almonds",
-      "link": "auto",
-      "name": "Био Курабия Kookie Cat с Карамелизирани Солени Бадеми",
-      "brand": "Куки Кет",
-      "url": "https://ebag.bg/bio-kurabiia-kookie-cat-s-karamelizirani-soleni-bademi/597447",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 40,
-      "pack": {
-        "label": "50 г",
-        "grams": 50,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 1.17,
-        "promo": null,
-        "per_kg": 23.4
-      },
-      "label": {
-        "kcal": 487,
-        "fat_g": 28,
-        "valid": true,
-        "salt_g": 0.23,
-        "source": "energy_values",
-        "carbs_g": 46,
-        "sugar_g": 18,
-        "protein_g": 10,
-        "sat_fat_g": 12
-      },
-      "organic": true,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
       "ebag_id": 11146,
       "ingredient_id": "almonds",
       "link": "auto",
@@ -322,44 +340,6 @@
         "sat_fat_g": 3.7
       },
       "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "ebag_id": 609772,
-      "ingredient_id": "almonds",
-      "link": "auto",
-      "name": "Био Курабия Курабийница с Фурми и Бадеми",
-      "brand": "Курабийница",
-      "url": "https://ebag.bg/bio-kurabiia-kurabiinitsa-s-furmi-i-bademi/609772",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 75,
-      "pack": {
-        "label": "40 г",
-        "grams": 40,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 1.02,
-        "promo": null,
-        "per_kg": 25.5
-      },
-      "label": {
-        "kcal": 433,
-        "fat_g": 21,
-        "valid": true,
-        "salt_g": 0.3,
-        "source": "energy_values",
-        "carbs_g": 49,
-        "sugar_g": 35,
-        "protein_g": 7,
-        "sat_fat_g": 11
-      },
-      "organic": true,
       "needs_review": false,
       "first_seen": "2026-11-23",
       "last_seen": "2026-12-03"
@@ -726,44 +706,6 @@
       "last_seen": "2026-12-03"
     },
     {
-      "ebag_id": 636649,
-      "ingredient_id": "almonds",
-      "link": "auto",
-      "name": "Шоко Фурми Chocodate Асорти с Цял Бадем",
-      "brand": "Chocodate",
-      "url": "https://ebag.bg/shoko-furmi-chocodate-asorti-s-tsial-badem/636649",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 41,
-      "pack": {
-        "label": "90 г",
-        "grams": 90,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 4.85,
-        "promo": null,
-        "per_kg": 53.89
-      },
-      "label": {
-        "kcal": 384,
-        "fat_g": 16.7,
-        "valid": true,
-        "salt_g": 0.002,
-        "source": "energy_values",
-        "carbs_g": 58.9,
-        "sugar_g": 47.2,
-        "protein_g": 5.7,
-        "sat_fat_g": 6.4
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
       "url": "https://ebag.bg/iablki-zlatna-prevzkhodna-ot-bul-eipl/648718",
       "link": "manual",
       "name": "Ябълки Златна Превъзходна от Бул Ейпъл",
@@ -1066,83 +1008,6 @@
       "organic": false,
       "needs_review": false,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "ebag_id": 584427,
-      "ingredient_id": "apple",
-      "link": "auto",
-      "name": "Меденки Постни с Ябълка от Сладкарска Работилница Искам Още",
-      "brand": "Искам още",
-      "url": "https://ebag.bg/medenki-postni-s-iablka-ot-sladkarska-rabotilnitsa-iskam-oshche/584427",
-      "sold_by": "piece",
-      "available": false,
-      "stock": 0,
-      "pack": {
-        "label": "100 г",
-        "grams": 100,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 2.7,
-        "promo": null,
-        "per_kg": 27
-      },
-      "label": {
-        "kcal": 347,
-        "fat_g": 14.84,
-        "valid": true,
-        "salt_g": 0.36,
-        "source": "energy_values",
-        "carbs_g": 56.05,
-        "fiber_g": 4.59,
-        "sugar_g": 0.17,
-        "protein_g": 5.54,
-        "sat_fat_g": 0.37
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "ebag_id": 597158,
-      "ingredient_id": "apple",
-      "link": "auto",
-      "name": "Постна Меденка с Ябълка от Сладкарска Работилница Искам Още",
-      "brand": "Искам още",
-      "url": "https://ebag.bg/postna-medenka-s-iablka-ot-sladkarska-rabotilnitsa-iskam-oshche/597158",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 31,
-      "pack": {
-        "label": "45 г",
-        "grams": 45,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 1.53,
-        "promo": null,
-        "per_kg": 34
-      },
-      "label": {
-        "kcal": 347,
-        "fat_g": 14.8,
-        "valid": true,
-        "salt_g": 0.9,
-        "source": "energy_values",
-        "carbs_g": 56.05,
-        "sugar_g": 0.17,
-        "protein_g": 5.54,
-        "sat_fat_g": 0.37
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
       "last_seen": "2026-12-03"
     },
     {
@@ -2592,82 +2457,6 @@
       "last_seen": "2026-12-03"
     },
     {
-      "ebag_id": 8388,
-      "ingredient_id": "beans_white_dry",
-      "link": "auto",
-      "name": "Наденица с Боб Компас",
-      "brand": "Компас",
-      "url": "https://ebag.bg/nadenitsa-s-bob-kompas/8388",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 241,
-      "pack": {
-        "label": "300 г",
-        "grams": 300,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 1.78,
-        "promo": null,
-        "per_kg": 5.93
-      },
-      "label": {
-        "kcal": 130,
-        "fat_g": 9.5,
-        "valid": true,
-        "salt_g": 1.1,
-        "source": "energy_values",
-        "carbs_g": 6.1,
-        "sugar_g": 0.5,
-        "protein_g": 4.9,
-        "sat_fat_g": 2.7
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "ebag_id": 8384,
-      "ingredient_id": "beans_white_dry",
-      "link": "auto",
-      "name": "Кюфтета с Боб Компас",
-      "brand": "Компас",
-      "url": "https://ebag.bg/kiufteta-s-bob-kompas/8384",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 87,
-      "pack": {
-        "label": "300 г",
-        "grams": 300,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 1.78,
-        "promo": null,
-        "per_kg": 5.93
-      },
-      "label": {
-        "kcal": 122,
-        "fat_g": 5.5,
-        "valid": true,
-        "salt_g": 1.3,
-        "source": "energy_values",
-        "carbs_g": 11,
-        "sugar_g": 0.5,
-        "protein_g": 6.8,
-        "sat_fat_g": 1.4
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
       "ebag_id": 598870,
       "ingredient_id": "beans_white_dry",
       "link": "auto",
@@ -2699,44 +2488,6 @@
         "sugar_g": 15.6,
         "protein_g": 23.8,
         "sat_fat_g": 0
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "ebag_id": 611249,
-      "ingredient_id": "beans_white_dry",
-      "link": "auto",
-      "name": "Свинско с Боб Compass",
-      "brand": "Компас",
-      "url": "https://ebag.bg/svinsko-s-bob-compass/611249",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 101,
-      "pack": {
-        "label": "300 г",
-        "grams": 300,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 1.94,
-        "promo": null,
-        "per_kg": 6.47
-      },
-      "label": {
-        "kcal": 137,
-        "fat_g": 8,
-        "valid": true,
-        "salt_g": 1.3,
-        "source": "energy_values",
-        "carbs_g": 10,
-        "sugar_g": 0.8,
-        "protein_g": 6,
-        "sat_fat_g": 2.7
       },
       "organic": false,
       "needs_review": false,
@@ -4053,44 +3804,6 @@
       },
       "label": null,
       "organic": true,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "ebag_id": 645732,
-      "ingredient_id": "berries_frozen",
-      "link": "auto",
-      "name": "Джелато Ванилия с Малини без Добавена Захар от Джелатерия Диана",
-      "brand": "Gelateria Diana",
-      "url": "https://ebag.bg/dzhelato-vaniliia-s-malini-bez-dobavena-zakhar-ot-dzhelateriia-diana/645732",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 53,
-      "pack": {
-        "label": "300 г",
-        "grams": 300,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 10.69,
-        "promo": null,
-        "per_kg": 35.63
-      },
-      "label": {
-        "kcal": 134,
-        "fat_g": 11,
-        "valid": true,
-        "salt_g": 0,
-        "source": "energy_values",
-        "carbs_g": 6,
-        "sugar_g": 3,
-        "protein_g": 3,
-        "sat_fat_g": 4
-      },
-      "organic": false,
       "needs_review": false,
       "first_seen": "2026-11-23",
       "last_seen": "2026-12-03"
@@ -6421,45 +6134,6 @@
       "last_seen": "2026-12-03"
     },
     {
-      "ebag_id": 577331,
-      "ingredient_id": "buckwheat",
-      "link": "auto",
-      "name": "Хляб Balviten Многозърнест Тъмен с Елда Без Глутен Нарязан със Семена",
-      "brand": "Balviten",
-      "url": "https://ebag.bg/khliab-balviten-mnogozrnest-tmen-s-elda-bez-gluten-nariazan-ss-semena/577331",
-      "sold_by": "piece",
-      "available": false,
-      "stock": 0,
-      "pack": {
-        "label": "350 г",
-        "grams": 350,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 3.78,
-        "promo": null,
-        "per_kg": 10.8
-      },
-      "label": {
-        "kcal": 256,
-        "fat_g": 7.2,
-        "valid": true,
-        "salt_g": 1.4,
-        "source": "energy_values",
-        "carbs_g": 39,
-        "fiber_g": 7.5,
-        "sugar_g": 3.7,
-        "protein_g": 5,
-        "sat_fat_g": 0.66
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
       "ebag_id": 4544,
       "ingredient_id": "bulgur",
       "link": "auto",
@@ -6966,44 +6640,6 @@
         "sugar_g": 0.5,
         "protein_g": 0.8,
         "sat_fat_g": 58
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "ebag_id": 647538,
-      "ingredient_id": "butter",
-      "link": "auto",
-      "name": "Розички с Краве Масло и Сладко от Вишни без Глутен от Пекарна Maestro",
-      "brand": "Пекарна Маестро",
-      "url": "https://ebag.bg/rozichki-s-krave-maslo-i-sladko-ot-vishni-bez-gluten-ot-pekarna-maestro/647538",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 66,
-      "pack": {
-        "label": "200 г",
-        "grams": 200,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 4.2,
-        "promo": null,
-        "per_kg": 21
-      },
-      "label": {
-        "kcal": 473,
-        "fat_g": 20.2,
-        "valid": true,
-        "salt_g": 0.3,
-        "source": "energy_values",
-        "carbs_g": 67,
-        "sugar_g": 30.8,
-        "protein_g": 5.4,
-        "sat_fat_g": 13.5
       },
       "organic": false,
       "needs_review": false,
@@ -9396,44 +9032,6 @@
       "ingredient_id": "chickpeas_dry"
     },
     {
-      "ebag_id": 617413,
-      "ingredient_id": "chickpeas_dry",
-      "link": "auto",
-      "name": "Био Протеинова Супа Bettr с Нахут Веган",
-      "brand": "Беттр",
-      "url": "https://ebag.bg/bio-proteinova-supa-bettr-s-nakhut-vegan/617413",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 99,
-      "pack": {
-        "label": "30 г",
-        "grams": 30,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 1.02,
-        "promo": null,
-        "per_kg": 34
-      },
-      "label": {
-        "kcal": 341,
-        "fat_g": 3,
-        "valid": true,
-        "salt_g": 5.43,
-        "source": "energy_values",
-        "carbs_g": 48,
-        "sugar_g": 1,
-        "protein_g": 25,
-        "sat_fat_g": 0.4
-      },
-      "organic": true,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
       "ebag_id": 616529,
       "ingredient_id": "cinnamon",
       "link": "auto",
@@ -10101,44 +9699,6 @@
         "sat_fat_g": 0.5
       },
       "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "ebag_id": 617486,
-      "ingredient_id": "corn_canned",
-      "link": "auto",
-      "name": "Био Пиле Le Picoreur без Вътрешности Хранено с Царевица Замразено",
-      "brand": "Le Picoreur",
-      "url": "https://ebag.bg/bio-pile-le-picoreur-bez-vtreshnosti-khraneno-s-tsarevitsa-zamrazeno/617486",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 3,
-      "pack": {
-        "label": "1.4 кг",
-        "grams": 1400,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 35.79,
-        "promo": null,
-        "per_kg": 25.56
-      },
-      "label": {
-        "kcal": 163,
-        "fat_g": 8.9,
-        "valid": true,
-        "salt_g": 0.15,
-        "source": "energy_values",
-        "carbs_g": 0.2,
-        "sugar_g": 0.5,
-        "protein_g": 20.8,
-        "sat_fat_g": 2.34
-      },
-      "organic": true,
       "needs_review": false,
       "first_seen": "2026-11-23",
       "last_seen": "2026-12-03"
@@ -13797,44 +13357,6 @@
       "last_seen": "2026-12-03"
     },
     {
-      "ebag_id": 647535,
-      "ingredient_id": "egg",
-      "link": "auto",
-      "name": "Гризини с Пармезан без Глутен и Яйца от Пекарна Maestro",
-      "brand": "Пекарна Маестро",
-      "url": "https://ebag.bg/grizini-s-parmezan-bez-gluten-i-iaitsa-ot-pekarna-maestro/647535",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 25,
-      "pack": {
-        "label": "150 г",
-        "grams": 150,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 3.5,
-        "promo": null,
-        "per_kg": 23.33
-      },
-      "label": {
-        "kcal": 446.6,
-        "fat_g": 22.2,
-        "valid": true,
-        "salt_g": 2.4,
-        "source": "energy_values",
-        "carbs_g": 52.4,
-        "sugar_g": 0.3,
-        "protein_g": 8.2,
-        "sat_fat_g": 0.3
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
       "ebag_id": 642094,
       "ingredient_id": "eggplant",
       "link": "auto",
@@ -17074,44 +16596,6 @@
       "last_seen": "2026-12-03"
     },
     {
-      "ebag_id": 636907,
-      "ingredient_id": "garlic",
-      "link": "auto",
-      "name": "Млечни Перли от Краве Мляко в Зехтин с Мащерка и Чесън от Млекарница Заара",
-      "brand": "Млекарница Заара",
-      "url": "https://ebag.bg/mlechni-perli-ot-krave-mliako-v-zekhtin-s-mashcherka-i-chesn-ot-mlekarnitsa-zaara/636907",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 8,
-      "pack": {
-        "label": "200 г",
-        "grams": 200,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 9.13,
-        "promo": null,
-        "per_kg": 45.65
-      },
-      "label": {
-        "kcal": 292,
-        "fat_g": 23.5,
-        "valid": true,
-        "salt_g": 0,
-        "source": "energy_values",
-        "carbs_g": 3.7,
-        "sugar_g": 0,
-        "protein_g": 16.5,
-        "sat_fat_g": 0
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
       "ebag_id": 587152,
       "ingredient_id": "garlic",
       "link": "auto",
@@ -19064,44 +18548,6 @@
       "last_seen": "2026-12-03"
     },
     {
-      "ebag_id": 600378,
-      "ingredient_id": "kashkaval",
-      "link": "auto",
-      "name": "Биренка с Кашкавал без Консерванти от Ферма Бредас",
-      "brand": "Бредас",
-      "url": "https://ebag.bg/birenka-s-kashkaval-bez-konservanti-ot-ferma-bredas/600378",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 16,
-      "pack": {
-        "label": "~ 750 г / бр",
-        "grams": 750,
-        "ml": null,
-        "count": null,
-        "variable_weight": true
-      },
-      "price": {
-        "regular": 10.49,
-        "promo": null,
-        "per_kg": 13.99
-      },
-      "label": {
-        "kcal": 75,
-        "fat_g": 28,
-        "valid": false,
-        "salt_g": 1.4,
-        "source": "energy_values",
-        "carbs_g": 0.8,
-        "sugar_g": 0,
-        "protein_g": 18,
-        "sat_fat_g": 6.8
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
       "ebag_id": 634421,
       "ingredient_id": "kashkaval",
       "link": "auto",
@@ -19722,82 +19168,6 @@
         "sugar_g": 3.2,
         "protein_g": 26,
         "sat_fat_g": 18
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "ebag_id": 622026,
-      "ingredient_id": "kashkaval",
-      "link": "auto",
-      "name": "Домашни Соленки Scala със Сирене, Масло и Кашкавал",
-      "brand": "Скала",
-      "url": "https://ebag.bg/domashni-solenki-scala-ss-sirene-maslo-i-kashkaval/622026",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 149,
-      "pack": {
-        "label": "500 г",
-        "grams": 500,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 8.69,
-        "promo": null,
-        "per_kg": 17.38
-      },
-      "label": {
-        "kcal": 201,
-        "fat_g": 6.2,
-        "valid": true,
-        "salt_g": 0.2,
-        "source": "energy_values",
-        "carbs_g": 28.5,
-        "sugar_g": 3.2,
-        "protein_g": 7.7,
-        "sat_fat_g": 2.3
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "ebag_id": 635065,
-      "ingredient_id": "kashkaval",
-      "link": "auto",
-      "name": "Кроасан с Масло, Филе и Кашкавал от Пекарна BorChef",
-      "brand": "БорЧеф",
-      "url": "https://ebag.bg/kroasan-s-maslo-file-i-kashkaval-ot-pekarna-borchef/635065",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 29,
-      "pack": {
-        "label": "135 г",
-        "grams": 135,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 2.35,
-        "promo": null,
-        "per_kg": 17.41
-      },
-      "label": {
-        "kcal": 338,
-        "fat_g": 18.5,
-        "valid": true,
-        "salt_g": 0.95,
-        "source": "energy_values",
-        "carbs_g": 36.5,
-        "sugar_g": 4.5,
-        "protein_g": 6.3,
-        "sat_fat_g": 11.2
       },
       "organic": false,
       "needs_review": false,
@@ -20819,44 +20189,6 @@
         "sugar_g": 0.5,
         "protein_g": 23.1,
         "sat_fat_g": 18.2
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "ebag_id": 622027,
-      "ingredient_id": "kashkaval",
-      "link": "auto",
-      "name": "Безглутенови  Домашни Соленки Scala със Сирене, Масло и Кашкавал",
-      "brand": "Скала",
-      "url": "https://ebag.bg/bezglutenovi-domashni-solenki-scala-ss-sirene-maslo-i-kashkaval/622027",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 24,
-      "pack": {
-        "label": "500 г",
-        "grams": 500,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 10.22,
-        "promo": null,
-        "per_kg": 20.44
-      },
-      "label": {
-        "kcal": 468,
-        "fat_g": 27.3,
-        "valid": true,
-        "salt_g": 1.6,
-        "source": "energy_values",
-        "carbs_g": 40.1,
-        "sugar_g": 1.5,
-        "protein_g": 15.5,
-        "sat_fat_g": 13.4
       },
       "organic": false,
       "needs_review": false,
@@ -22162,158 +21494,6 @@
       "ingredient_id": "leek"
     },
     {
-      "ebag_id": 640599,
-      "ingredient_id": "leek",
-      "link": "auto",
-      "name": "Сланина с Праз Лук Чифлик Кръстова Гора",
-      "brand": "Чифлик Кръстова Гора",
-      "url": "https://ebag.bg/slanina-s-praz-luk-chiflik-krstova-gora/640599",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 5,
-      "pack": {
-        "label": "~ 230 г / бр",
-        "grams": 230,
-        "ml": null,
-        "count": null,
-        "variable_weight": true
-      },
-      "price": {
-        "regular": 2.96,
-        "promo": null,
-        "per_kg": 12.87
-      },
-      "label": {
-        "kcal": 827,
-        "fat_g": 89.73,
-        "valid": true,
-        "salt_g": 1.97,
-        "source": "energy_values",
-        "carbs_g": 1.33,
-        "sugar_g": 0.62,
-        "protein_g": 3.54,
-        "sat_fat_g": 58.7
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "ebag_id": 648050,
-      "ingredient_id": "leek",
-      "link": "auto",
-      "name": "Тънки Наденички с Праз Адет без Консерванти",
-      "brand": "Адет",
-      "url": "https://ebag.bg/tnki-nadenichki-s-praz-adet-bez-konservanti/648050",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 35,
-      "pack": {
-        "label": "500 г",
-        "grams": 500,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 6.99,
-        "promo": null,
-        "per_kg": 13.98
-      },
-      "label": {
-        "kcal": 183,
-        "fat_g": 13,
-        "valid": true,
-        "salt_g": 2,
-        "source": "energy_values",
-        "carbs_g": 3,
-        "sugar_g": 1,
-        "protein_g": 13,
-        "sat_fat_g": 8
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "ebag_id": 622029,
-      "ingredient_id": "leek",
-      "link": "auto",
-      "name": "Домашна Сланина с Праз Адет без Консерванти",
-      "brand": "Адет",
-      "url": "https://ebag.bg/domashna-slanina-s-praz-adet-bez-konservanti/622029",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 20,
-      "pack": {
-        "label": "~ 430 г / бр",
-        "grams": 430,
-        "ml": null,
-        "count": null,
-        "variable_weight": true
-      },
-      "price": {
-        "regular": 6.07,
-        "promo": null,
-        "per_kg": 14.12
-      },
-      "label": {
-        "kcal": 827,
-        "fat_g": 89.73,
-        "valid": true,
-        "salt_g": 1.97,
-        "source": "energy_values",
-        "carbs_g": 1.33,
-        "sugar_g": 0.62,
-        "protein_g": 3.54,
-        "sat_fat_g": 58.68
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "ebag_id": 614324,
-      "ingredient_id": "leek",
-      "link": "auto",
-      "name": "Кълцаница с Праз от Ферма Бредас без Консерванти",
-      "brand": "Бредас",
-      "url": "https://ebag.bg/kltsanitsa-s-praz-ot-ferma-bredas-bez-konservanti/614324",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 150,
-      "pack": {
-        "label": "~ 170 г / бр",
-        "grams": 170,
-        "ml": null,
-        "count": null,
-        "variable_weight": true
-      },
-      "price": {
-        "regular": 7.55,
-        "promo": 5.78,
-        "per_kg": 44.41
-      },
-      "label": {
-        "kcal": 331,
-        "fat_g": 25,
-        "valid": true,
-        "salt_g": 2.8,
-        "source": "energy_values",
-        "carbs_g": 1.7,
-        "sugar_g": 0.5,
-        "protein_g": 31,
-        "sat_fat_g": 14
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
       "ebag_id": 642442,
       "ingredient_id": "lemon",
       "link": "auto",
@@ -22457,44 +21637,6 @@
         "sugar_g": 4,
         "protein_g": 0.3,
         "sat_fat_g": 0
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "ebag_id": 648271,
-      "ingredient_id": "lemon",
-      "link": "auto",
-      "name": "Какаови Зърна с Кафе и Лимон от Flow Cacao Roasters",
-      "brand": "Flow Cacao Roasters",
-      "url": "https://ebag.bg/kakaovi-zrna-s-kafe-i-limon-ot-flow-cacao-roasters/648271",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 10,
-      "pack": {
-        "label": "100 г",
-        "grams": 100,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 7.2,
-        "promo": null,
-        "per_kg": 72
-      },
-      "label": {
-        "kcal": 425,
-        "fat_g": 20,
-        "valid": false,
-        "salt_g": 0,
-        "source": "energy_values",
-        "carbs_g": 31.5,
-        "sugar_g": 12,
-        "protein_g": 12.3,
-        "sat_fat_g": 13
       },
       "organic": false,
       "needs_review": false,
@@ -27490,44 +26632,6 @@
       "last_seen": "2026-12-03"
     },
     {
-      "ebag_id": 595479,
-      "ingredient_id": "mozzarella",
-      "link": "auto",
-      "name": "Прясна Паста Rana Равиоли с Домат и Моцарела",
-      "brand": "Рана",
-      "url": "https://ebag.bg/priasna-pasta-rana-ravioli-s-domat-i-motsarela/595479",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 25,
-      "pack": {
-        "label": "250 г",
-        "grams": 250,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 3.57,
-        "promo": null,
-        "per_kg": 14.28
-      },
-      "label": {
-        "kcal": 266,
-        "fat_g": 8.7,
-        "valid": true,
-        "salt_g": 0.85,
-        "source": "energy_values",
-        "carbs_g": 33,
-        "sugar_g": 6,
-        "protein_g": 11,
-        "sat_fat_g": 3.5
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
       "ebag_id": 640023,
       "ingredient_id": "mozzarella",
       "link": "auto",
@@ -27923,44 +27027,6 @@
       "last_seen": "2026-12-03"
     },
     {
-      "ebag_id": 598295,
-      "ingredient_id": "mozzarella",
-      "link": "auto",
-      "name": "Крекери Scala с Моцарела, Сушени Домати и Босилек",
-      "brand": "Скала",
-      "url": "https://ebag.bg/krekeri-scala-s-motsarela-susheni-domati-i-bosilek/598295",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 74,
-      "pack": {
-        "label": "100 г",
-        "grams": 100,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 2.25,
-        "promo": null,
-        "per_kg": 22.5
-      },
-      "label": {
-        "kcal": 265,
-        "fat_g": 15.7,
-        "valid": true,
-        "salt_g": 0.4,
-        "source": "energy_values",
-        "carbs_g": 19.2,
-        "sugar_g": 0.8,
-        "protein_g": 11.7,
-        "sat_fat_g": 7.7
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
       "ebag_id": 584359,
       "ingredient_id": "mozzarella",
       "link": "auto",
@@ -28182,44 +27248,6 @@
         "sugar_g": 0,
         "protein_g": 17.2,
         "sat_fat_g": 17
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "ebag_id": 648944,
-      "ingredient_id": "mozzarella",
-      "link": "auto",
-      "name": "Гризини Baci Dolci с Моцарела",
-      "brand": "Baci Dolci",
-      "url": "https://ebag.bg/grizini-baci-dolci-s-motsarela/648944",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 41,
-      "pack": {
-        "label": "300 г",
-        "grams": 300,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 10.79,
-        "promo": null,
-        "per_kg": 35.97
-      },
-      "label": {
-        "kcal": 361,
-        "fat_g": 18,
-        "valid": true,
-        "salt_g": 1.6,
-        "source": "energy_values",
-        "carbs_g": 38.9,
-        "sugar_g": 7,
-        "protein_g": 9.4,
-        "sat_fat_g": 12.2
       },
       "organic": false,
       "needs_review": false,
@@ -28912,34 +27940,6 @@
         "protein_g": 6.3,
         "sat_fat_g": 0.2
       },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "ebag_id": 531869,
-      "ingredient_id": "mustard",
-      "link": "auto",
-      "name": "Терин Avon & Ragobert Заешко с Горчица",
-      "brand": "Ейвън Рагоберт",
-      "url": "https://ebag.bg/terin-avon-ragobert-zaeshko-s-gorchitsa/531869",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 25,
-      "pack": {
-        "label": "180 г",
-        "grams": 180,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 3.27,
-        "promo": null,
-        "per_kg": 18.17
-      },
-      "label": null,
       "organic": false,
       "needs_review": false,
       "first_seen": "2026-11-23",
@@ -31385,44 +30385,6 @@
       "last_seen": "2026-12-03"
     },
     {
-      "ebag_id": 612825,
-      "ingredient_id": "orange",
-      "link": "auto",
-      "name": "Какаови Зърна с Портокал, Канела и Индийско Орехче от Flow Cacao Roasters",
-      "brand": "Flow Cacao Roasters",
-      "url": "https://ebag.bg/kakaovi-zrna-s-portokal-kanela-i-indiisko-orekhche-ot-flow-cacao-roasters/612825",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 11,
-      "pack": {
-        "label": "100 г",
-        "grams": 100,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 7.2,
-        "promo": null,
-        "per_kg": 72
-      },
-      "label": {
-        "kcal": 480,
-        "fat_g": 19.7,
-        "valid": true,
-        "salt_g": 0,
-        "source": "energy_values",
-        "carbs_g": 63,
-        "sugar_g": 15,
-        "protein_g": 12.6,
-        "sat_fat_g": 8
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
       "ebag_id": 616537,
       "ingredient_id": "oregano",
       "link": "auto",
@@ -31795,73 +30757,6 @@
       "last_seen": "2026-12-03"
     },
     {
-      "ebag_id": 649233,
-      "ingredient_id": "parmesan",
-      "link": "auto",
-      "name": "Прясна Паста Fini Тортелини с Прошуто и Пармезан",
-      "brand": "Fini",
-      "url": "https://ebag.bg/priasna-pasta-fini-tortelini-s-proshuto-i-parmezan/649233",
-      "sold_by": "piece",
-      "available": false,
-      "stock": 0,
-      "pack": {
-        "label": "2 x 250 г",
-        "grams": 500,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 5.3,
-        "promo": null,
-        "per_kg": 10.6,
-        "bundle_note": "-19% multi-pack (was 6.58)"
-      },
-      "label": null,
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "ebag_id": 649229,
-      "ingredient_id": "parmesan",
-      "link": "auto",
-      "name": "Прясна Паста Fini Тортелини с Прошуто и Пармезан",
-      "brand": "Fini",
-      "url": "https://ebag.bg/priasna-pasta-fini-tortelini-s-proshuto-i-parmezan/649229",
-      "sold_by": "piece",
-      "available": false,
-      "stock": 0,
-      "pack": {
-        "label": "250 г",
-        "grams": 250,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 3.29,
-        "promo": null,
-        "per_kg": 13.16
-      },
-      "label": {
-        "kcal": 285,
-        "fat_g": 6.2,
-        "valid": true,
-        "salt_g": 1.8,
-        "source": "energy_values",
-        "carbs_g": 42,
-        "sugar_g": 1.1,
-        "protein_g": 14,
-        "sat_fat_g": 2.6
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-26",
-      "last_seen": "2026-12-03"
-    },
-    {
       "ebag_id": 644085,
       "ingredient_id": "parmesan",
       "link": "auto",
@@ -32189,44 +31084,6 @@
         "sugar_g": 0,
         "protein_g": 33,
         "sat_fat_g": 18
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "ebag_id": 596384,
-      "ingredient_id": "parmesan",
-      "link": "auto",
-      "name": "Веган Продукт Violife Просоциано с Вкус на Пармезан",
-      "brand": "Violife",
-      "url": "https://ebag.bg/vegan-produkt-violife-prosotsiano-s-vkus-na-parmezan/596384",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 13,
-      "pack": {
-        "label": "150 г",
-        "grams": 150,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 5.52,
-        "promo": null,
-        "per_kg": 36.8
-      },
-      "label": {
-        "kcal": 279,
-        "fat_g": 17,
-        "valid": true,
-        "salt_g": 3.5,
-        "source": "energy_values",
-        "carbs_g": 30,
-        "sugar_g": 0.3,
-        "protein_g": 0,
-        "sat_fat_g": 16
       },
       "organic": false,
       "needs_review": false,
@@ -35634,44 +34491,6 @@
       "last_seen": "2026-12-03"
     },
     {
-      "ebag_id": 617280,
-      "ingredient_id": "peanut_butter",
-      "link": "auto",
-      "name": "Протеинов Сладолед Kri Kri Super Spoon с Фъстъчено Масло без Добавена Захар",
-      "brand": "Кри Кри",
-      "url": "https://ebag.bg/proteinov-sladoled-kri-kri-super-spoon-s-fstcheno-maslo-bez-dobavena-zakhar/617280",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 60,
-      "pack": {
-        "label": "105 г",
-        "grams": 105,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 2.3,
-        "promo": null,
-        "per_kg": 21.9
-      },
-      "label": {
-        "kcal": 138,
-        "fat_g": 5.2,
-        "valid": true,
-        "salt_g": 0.23,
-        "source": "energy_values",
-        "carbs_g": 20,
-        "sugar_g": 4.4,
-        "protein_g": 7.5,
-        "sat_fat_g": 2.7
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
       "ebag_id": 595186,
       "ingredient_id": "peanut_butter",
       "link": "auto",
@@ -35703,120 +34522,6 @@
         "sugar_g": 2.2,
         "protein_g": 12,
         "sat_fat_g": 4.4
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "ebag_id": 616839,
-      "ingredient_id": "peanut_butter",
-      "link": "auto",
-      "name": "Био Кето Гранола Amore с Фъстъчено Масло без Глутен",
-      "brand": "Amore",
-      "url": "https://ebag.bg/bio-keto-granola-amore-s-fstcheno-maslo-bez-gluten/616839",
-      "sold_by": "piece",
-      "available": false,
-      "stock": 0,
-      "pack": {
-        "label": "250 г",
-        "grams": 250,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 6.03,
-        "promo": null,
-        "per_kg": 24.12
-      },
-      "label": {
-        "kcal": 588,
-        "fat_g": 47,
-        "valid": true,
-        "salt_g": 0.02,
-        "source": "energy_values",
-        "carbs_g": 15,
-        "sugar_g": 4.5,
-        "protein_g": 17,
-        "sat_fat_g": 14
-      },
-      "organic": true,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "ebag_id": 644005,
-      "ingredient_id": "peanut_butter",
-      "link": "auto",
-      "name": "Хрупкави Протеинови Чашки Born Winner с Фъстъчен Крем без Добавена Захар",
-      "brand": "Born Winner",
-      "url": "https://ebag.bg/khrupkavi-proteinovi-chashki-born-winner-s-fstchen-krem-bez-dobavena-zakhar/644005",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 128,
-      "pack": {
-        "label": "25 г",
-        "grams": 25,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 2.15,
-        "promo": null,
-        "per_kg": 86
-      },
-      "label": {
-        "kcal": 566,
-        "fat_g": 39,
-        "valid": true,
-        "salt_g": 0.08,
-        "source": "energy_values",
-        "carbs_g": 28,
-        "sugar_g": 2.7,
-        "protein_g": 24,
-        "sat_fat_g": 22
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "ebag_id": 644003,
-      "ingredient_id": "peanut_butter",
-      "link": "auto",
-      "name": "Протеинови Чашки Born Winner с Фъстъчен Крем без Добавена Захар",
-      "brand": "Born Winner",
-      "url": "https://ebag.bg/proteinovi-chashki-born-winner-s-fstchen-krem-bez-dobavena-zakhar/644003",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 193,
-      "pack": {
-        "label": "21 г",
-        "grams": 21,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 2.15,
-        "promo": null,
-        "per_kg": 102.38
-      },
-      "label": {
-        "kcal": 523,
-        "fat_g": 40,
-        "valid": true,
-        "salt_g": 1.4,
-        "source": "energy_values",
-        "carbs_g": 23,
-        "sugar_g": 3,
-        "protein_g": 28,
-        "sat_fat_g": 26
       },
       "organic": false,
       "needs_review": false,
@@ -36526,44 +35231,6 @@
       "last_seen": "2026-12-03"
     },
     {
-      "ebag_id": 635913,
-      "ingredient_id": "peanuts",
-      "link": "auto",
-      "name": "Био Курабийка Kookie Cat с Шамфъстък Веган",
-      "brand": "Куки Кет",
-      "url": "https://ebag.bg/bio-kurabiika-kookie-cat-s-shamfstk-vegan/635913",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 45,
-      "pack": {
-        "label": "50 г",
-        "grams": 50,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 1.78,
-        "promo": null,
-        "per_kg": 35.6
-      },
-      "label": {
-        "kcal": 468,
-        "fat_g": 26,
-        "valid": true,
-        "salt_g": 0,
-        "source": "energy_values",
-        "carbs_g": 45,
-        "sugar_g": 22,
-        "protein_g": 10,
-        "sat_fat_g": 9.7
-      },
-      "organic": true,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
       "ebag_id": 645734,
       "ingredient_id": "peanuts",
       "link": "auto",
@@ -36633,44 +35300,6 @@
         "sugar_g": 5.2,
         "protein_g": 22,
         "sat_fat_g": 6.7
-      },
-      "organic": true,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "ebag_id": 611393,
-      "ingredient_id": "peanuts",
-      "link": "auto",
-      "name": "Био Хапки Bettr с Пълнеж Шамфъстък Веган без Добавена Захар и Глутен",
-      "brand": "Беттр",
-      "url": "https://ebag.bg/bio-khapki-bettr-s-plnezh-shamfstk-vegan-bez-dobavena-zakhar-i-gluten/611393",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 45,
-      "pack": {
-        "label": "3 x 15 г",
-        "grams": 45,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 2.04,
-        "promo": null,
-        "per_kg": 45.33
-      },
-      "label": {
-        "kcal": 400,
-        "fat_g": 20,
-        "valid": true,
-        "salt_g": 0.03,
-        "source": "energy_values",
-        "carbs_g": 42,
-        "sugar_g": 42,
-        "protein_g": 7.6,
-        "sat_fat_g": 5
       },
       "organic": true,
       "needs_review": false,
@@ -37590,82 +36219,6 @@
         "per_kg": 14.45
       },
       "label": null,
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "ebag_id": 644365,
-      "ingredient_id": "pepper_sweet",
-      "link": "auto",
-      "name": "Био Овче Прясно Сирене с Копър и Люта Чушка  от Ферма Ръченица",
-      "brand": "Ръченица",
-      "url": "https://ebag.bg/bio-ovche-priasno-sirene-s-kopr-i-liuta-chushka-ot-ferma-rchenitsa/644365",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 47,
-      "pack": {
-        "label": "~ 380 г / бр",
-        "grams": 380,
-        "ml": null,
-        "count": null,
-        "variable_weight": true
-      },
-      "price": {
-        "regular": 6.46,
-        "promo": null,
-        "per_kg": 17
-      },
-      "label": {
-        "kcal": 291,
-        "fat_g": 23.5,
-        "valid": true,
-        "salt_g": 2.9,
-        "source": "energy_values",
-        "carbs_g": 1.6,
-        "sugar_g": 1.6,
-        "protein_g": 16.8,
-        "sat_fat_g": 15.5
-      },
-      "organic": true,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "ebag_id": 616898,
-      "ingredient_id": "pepper_sweet",
-      "link": "auto",
-      "name": "Катък от Овче мляко А2 със Сирене и Пушена Чушка Чипотле Пикантен от Ферма Багри",
-      "brand": "Багри",
-      "url": "https://ebag.bg/katk-ot-ovche-mliako-a2-ss-sirene-i-pushena-chushka-chipotle-pikanten-ot-ferma-bagri/616898",
-      "sold_by": "piece",
-      "available": false,
-      "stock": 0,
-      "pack": {
-        "label": "240 г",
-        "grams": 240,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 5.24,
-        "promo": null,
-        "per_kg": 21.83
-      },
-      "label": {
-        "kcal": 127,
-        "fat_g": 9,
-        "valid": true,
-        "salt_g": 1.03,
-        "source": "energy_values",
-        "carbs_g": 3.28,
-        "sugar_g": 2.11,
-        "protein_g": 8.18,
-        "sat_fat_g": 6.45
-      },
       "organic": false,
       "needs_review": false,
       "first_seen": "2026-11-23",
@@ -38754,44 +37307,6 @@
       "last_seen": "2026-12-03"
     },
     {
-      "ebag_id": 638764,
-      "ingredient_id": "potato",
-      "link": "auto",
-      "name": "Рибно Филе Пане с Бланширани Картофи Family Fish",
-      "brand": "Family Fish",
-      "url": "https://ebag.bg/ribno-file-pane-s-blanshirani-kartofi-family-fish/638764",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 22,
-      "pack": {
-        "label": "400 г",
-        "grams": 400,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 3.27,
-        "promo": null,
-        "per_kg": 8.18
-      },
-      "label": {
-        "kcal": 147,
-        "fat_g": 5.1,
-        "valid": true,
-        "salt_g": 0.27,
-        "source": "energy_values",
-        "carbs_g": 20,
-        "sugar_g": 0.9,
-        "protein_g": 4.4,
-        "sat_fat_g": 0.5
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
       "ebag_id": 637248,
       "ingredient_id": "potato",
       "link": "auto",
@@ -39548,44 +38063,6 @@
         "sugar_g": 2.5,
         "protein_g": 14.1,
         "sat_fat_g": 0.7
-      },
-      "organic": true,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "ebag_id": 598816,
-      "ingredient_id": "quinoa",
-      "link": "auto",
-      "name": "Био Протеинови Фетучини Max Sport от Соя с Киноа Веган без Глутен",
-      "brand": "Макс Спорт",
-      "url": "https://ebag.bg/bio-proteinovi-fetuchini-max-sport-ot-soia-s-kinoa-vegan-bez-gluten/598816",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 3,
-      "pack": {
-        "label": "200 г",
-        "grams": 200,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 5.26,
-        "promo": null,
-        "per_kg": 26.3
-      },
-      "label": {
-        "kcal": 334,
-        "fat_g": 7.5,
-        "valid": true,
-        "salt_g": 0,
-        "source": "energy_values",
-        "carbs_g": 18.8,
-        "sugar_g": 7,
-        "protein_g": 38,
-        "sat_fat_g": 1.5
       },
       "organic": true,
       "needs_review": false,
@@ -41825,82 +40302,6 @@
       "last_seen": "2026-12-03"
     },
     {
-      "ebag_id": 645646,
-      "ingredient_id": "salt",
-      "link": "auto",
-      "name": "Печено Едамаме Ninja Mame с Морска Сол",
-      "brand": "Ninja Mame",
-      "url": "https://ebag.bg/pecheno-edamame-ninja-mame-s-morska-sol/645646",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 59,
-      "pack": {
-        "label": "120 г",
-        "grams": 120,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 4.19,
-        "promo": null,
-        "per_kg": 34.92
-      },
-      "label": {
-        "kcal": 416,
-        "fat_g": 18,
-        "valid": true,
-        "salt_g": 2.55,
-        "source": "energy_values",
-        "carbs_g": 27.2,
-        "sugar_g": 5.3,
-        "protein_g": 45.4,
-        "sat_fat_g": 3
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "ebag_id": 613172,
-      "ingredient_id": "salt",
-      "link": "auto",
-      "name": "Кето Колагенови Пуканки Ammi с 93% Протеин с Морска Сол",
-      "brand": "Амми",
-      "url": "https://ebag.bg/keto-kolagenovi-pukanki-ammi-s-93-protein-s-morska-sol/613172",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 15,
-      "pack": {
-        "label": "30 г",
-        "grams": 30,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 1.07,
-        "promo": null,
-        "per_kg": 35.67
-      },
-      "label": {
-        "kcal": 563,
-        "fat_g": 43.5,
-        "valid": true,
-        "salt_g": 3.5,
-        "source": "energy_values",
-        "carbs_g": 0,
-        "sugar_g": 0,
-        "protein_g": 52,
-        "sat_fat_g": 25
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
       "ebag_id": 522647,
       "ingredient_id": "salt",
       "link": "auto",
@@ -41921,34 +40322,6 @@
         "regular": 5.11,
         "promo": null,
         "per_kg": 40.88
-      },
-      "label": null,
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "ebag_id": 16805,
-      "ingredient_id": "salt",
-      "link": "auto",
-      "name": "Чили с Морска Сол Kotanyi Мелничка",
-      "brand": "Котани",
-      "url": "https://ebag.bg/chili-s-morska-sol-kotanyi-melnichka/16805",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 18,
-      "pack": {
-        "label": "35 г",
-        "grams": 35,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 3.57,
-        "promo": null,
-        "per_kg": 102
       },
       "label": null,
       "organic": false,
@@ -42607,82 +40980,6 @@
       "last_seen": "2026-12-03"
     },
     {
-      "ebag_id": 637223,
-      "ingredient_id": "shrimp",
-      "link": "auto",
-      "name": "Протеинови Нудли Fripozo със Скариди",
-      "brand": "Fripozo",
-      "url": "https://ebag.bg/proteinovi-nudli-fripozo-ss-skaridi/637223",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 34,
-      "pack": {
-        "label": "320 г",
-        "grams": 320,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 5.11,
-        "promo": null,
-        "per_kg": 15.97
-      },
-      "label": {
-        "kcal": 123,
-        "fat_g": 2,
-        "valid": true,
-        "salt_g": 1.6,
-        "source": "energy_values",
-        "carbs_g": 16,
-        "sugar_g": 1.2,
-        "protein_g": 9.4,
-        "sat_fat_g": 0.5
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "ebag_id": 646773,
-      "ingredient_id": "shrimp",
-      "link": "auto",
-      "name": "Пролетни Рулца Bibigo със Скариди",
-      "brand": "Бибиго",
-      "url": "https://ebag.bg/proletni-rultsa-bibigo-ss-skaridi/646773",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 57,
-      "pack": {
-        "label": "10 x 25 г",
-        "grams": 250,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 4.29,
-        "promo": null,
-        "per_kg": 17.16
-      },
-      "label": {
-        "kcal": 190,
-        "fat_g": 9,
-        "valid": true,
-        "salt_g": 1.1,
-        "source": "energy_values",
-        "carbs_g": 20,
-        "sugar_g": 2,
-        "protein_g": 6.5,
-        "sat_fat_g": 2.5
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
       "ebag_id": 577227,
       "ingredient_id": "shrimp",
       "link": "auto",
@@ -42752,44 +41049,6 @@
         "sugar_g": 4.3,
         "protein_g": 4.8,
         "sat_fat_g": 5.5
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "ebag_id": 610487,
-      "ingredient_id": "shrimp",
-      "link": "auto",
-      "name": "Крем от Хайвер Zigmas от Мойва със Скариди",
-      "brand": "Зигмас",
-      "url": "https://ebag.bg/krem-ot-khaiver-zigmas-ot-moiva-ss-skaridi/610487",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 44,
-      "pack": {
-        "label": "160 г",
-        "grams": 160,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 4.09,
-        "promo": null,
-        "per_kg": 25.56
-      },
-      "label": {
-        "kcal": 348,
-        "fat_g": 34,
-        "valid": true,
-        "salt_g": 2.8,
-        "source": "energy_values",
-        "carbs_g": 4.7,
-        "sugar_g": 4.5,
-        "protein_g": 5.8,
-        "sat_fat_g": 4.7
       },
       "organic": false,
       "needs_review": false,
@@ -44041,44 +42300,6 @@
       "last_seen": "2026-12-03"
     },
     {
-      "ebag_id": 647542,
-      "ingredient_id": "spinach_fresh",
-      "link": "auto",
-      "name": "Веган Брускети със Спанак без Глутен и Лактоза от Пекарна Maestro",
-      "brand": "Пекарна Маестро",
-      "url": "https://ebag.bg/vegan-brusketi-ss-spanak-bez-gluten-i-laktoza-ot-pekarna-maestro/647542",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 10,
-      "pack": {
-        "label": "60 г",
-        "grams": 60,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 2.5,
-        "promo": null,
-        "per_kg": 41.67
-      },
-      "label": {
-        "kcal": 386,
-        "fat_g": 7.43,
-        "valid": true,
-        "salt_g": 2.28,
-        "source": "energy_values",
-        "carbs_g": 72.59,
-        "sugar_g": 3.48,
-        "protein_g": 7.27,
-        "sat_fat_g": 0.58
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
       "ebag_id": 607597,
       "ingredient_id": "spinach_frozen",
       "link": "auto",
@@ -44939,44 +43160,6 @@
         "sugar_g": 13,
         "protein_g": 2.8,
         "sat_fat_g": 1.2
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "ebag_id": 624165,
-      "ingredient_id": "sugar",
-      "link": "auto",
-      "name": "Меденки с Шипков Мармалад от Пекарна Maestro без Глутен, Лактоза и без Кристална Захар",
-      "brand": "Пекарна Маестро",
-      "url": "https://ebag.bg/medenki-s-shipkov-marmalad-ot-pekarna-maestro-bez-gluten-laktoza-i-bez-kristalna-zakhar/624165",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 109,
-      "pack": {
-        "label": "270 г",
-        "grams": 270,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 5.11,
-        "promo": null,
-        "per_kg": 18.93
-      },
-      "label": {
-        "kcal": 364,
-        "fat_g": 16,
-        "valid": true,
-        "salt_g": 0.3,
-        "source": "energy_values",
-        "carbs_g": 56.1,
-        "sugar_g": 20.6,
-        "protein_g": 2,
-        "sat_fat_g": 2.2
       },
       "organic": false,
       "needs_review": false,
@@ -45849,34 +44032,6 @@
       "last_seen": "2026-12-03"
     },
     {
-      "ebag_id": 588358,
-      "ingredient_id": "sweet_potato",
-      "link": "auto",
-      "name": "Био Микс за Крем Супа със Сладки Картофи от Моравско село",
-      "brand": "Моравско Село",
-      "url": "https://ebag.bg/bio-miks-za-krem-supa-ss-sladki-kartofi-ot-moravsko-selo/588358",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 37,
-      "pack": {
-        "label": "650 г",
-        "grams": 650,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 3.85,
-        "promo": null,
-        "per_kg": 5.92
-      },
-      "label": null,
-      "organic": true,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
       "ebag_id": 582668,
       "ingredient_id": "sweet_potato",
       "link": "auto",
@@ -46302,45 +44457,6 @@
       "last_seen": "2026-12-03"
     },
     {
-      "ebag_id": 586615,
-      "ingredient_id": "tahini",
-      "link": "auto",
-      "name": "Сусамов Крем Sisinni Sesame с Тахан и Стевия",
-      "brand": "Сисини",
-      "url": "https://ebag.bg/susamov-krem-sisinni-sesame-s-takhan-i-steviia/586615",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 5,
-      "pack": {
-        "label": "380 г",
-        "grams": 380,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 5.49,
-        "promo": null,
-        "per_kg": 14.45
-      },
-      "label": {
-        "kcal": 497,
-        "fat_g": 34,
-        "valid": true,
-        "salt_g": 0.2,
-        "source": "energy_values",
-        "carbs_g": 50,
-        "fiber_g": 8.6,
-        "sugar_g": 0.3,
-        "protein_g": 10.6,
-        "sat_fat_g": 4.8
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
       "ebag_id": 617827,
       "ingredient_id": "tahini",
       "link": "auto",
@@ -46524,82 +44640,6 @@
         "sugar_g": 0.3,
         "protein_g": 19,
         "sat_fat_g": 6.9
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "ebag_id": 640059,
-      "ingredient_id": "tahini",
-      "link": "auto",
-      "name": "Био Барче Bettr със Сусамов Тахан без Глутен и Добавена Захар",
-      "brand": "Беттр",
-      "url": "https://ebag.bg/bio-barche-bettr-ss-susamov-takhan-bez-gluten-i-dobavena-zakhar/640059",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 84,
-      "pack": {
-        "label": "30 г",
-        "grams": 30,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 0.76,
-        "promo": null,
-        "per_kg": 25.33
-      },
-      "label": {
-        "kcal": 360,
-        "fat_g": 13,
-        "valid": true,
-        "salt_g": 0.01,
-        "source": "energy_values",
-        "carbs_g": 46,
-        "sugar_g": 44,
-        "protein_g": 8.9,
-        "sat_fat_g": 2.2
-      },
-      "organic": true,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "ebag_id": 637575,
-      "ingredient_id": "tahini",
-      "link": "auto",
-      "name": "Сладолед Yeah! Aisu Японски Стил с Тахан от Черен Сусам и Мочи",
-      "brand": "Yeah",
-      "url": "https://ebag.bg/sladoled-yeah-aisu-iaponski-stil-s-takhan-ot-cheren-susam-i-mochi/637575",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 5,
-      "pack": {
-        "label": "500 г",
-        "grams": 500,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 14.82,
-        "promo": null,
-        "per_kg": 29.64
-      },
-      "label": {
-        "kcal": 270,
-        "fat_g": 16.4,
-        "valid": true,
-        "salt_g": 0.42,
-        "source": "energy_values",
-        "carbs_g": 24,
-        "sugar_g": 20.1,
-        "protein_g": 5.7,
-        "sat_fat_g": 7.1
       },
       "organic": false,
       "needs_review": false,
@@ -46977,44 +45017,6 @@
       "last_seen": "2026-12-03"
     },
     {
-      "ebag_id": 635351,
-      "ingredient_id": "tofu",
-      "link": "auto",
-      "name": "Песто Sacla с Босилек и Тофу Веган Без Добавена Захар",
-      "brand": "Сакла",
-      "url": "https://ebag.bg/pesto-sacla-s-bosilek-i-tofu-vegan-bez-dobavena-zakhar/635351",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 28,
-      "pack": {
-        "label": "190 г",
-        "grams": 190,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 3.78,
-        "promo": null,
-        "per_kg": 19.89
-      },
-      "label": {
-        "kcal": 345,
-        "fat_g": 35,
-        "valid": true,
-        "salt_g": 1,
-        "source": "energy_values",
-        "carbs_g": 4.5,
-        "sugar_g": 3.2,
-        "protein_g": 1.9,
-        "sat_fat_g": 4
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-27",
-      "last_seen": "2026-12-03"
-    },
-    {
       "ebag_id": 635340,
       "ingredient_id": "tofu",
       "link": "auto",
@@ -47122,44 +45124,6 @@
         "sugar_g": 1.4,
         "protein_g": 14,
         "sat_fat_g": 2.6
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "ebag_id": 615228,
-      "ingredient_id": "tofu",
-      "link": "auto",
-      "name": "Татък с Прясно Тофу Green Dona",
-      "brand": "Грийн Дона",
-      "url": "https://ebag.bg/tatk-s-priasno-tofu-green-dona/615228",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 9,
-      "pack": {
-        "label": "200 г",
-        "grams": 200,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 4.84,
-        "promo": null,
-        "per_kg": 24.2
-      },
-      "label": {
-        "kcal": 157,
-        "fat_g": 11,
-        "valid": true,
-        "salt_g": 1,
-        "source": "energy_values",
-        "carbs_g": 9,
-        "sugar_g": 2,
-        "protein_g": 8,
-        "sat_fat_g": 3
       },
       "organic": false,
       "needs_review": false,
@@ -50566,44 +48530,6 @@
       "last_seen": "2026-12-03"
     },
     {
-      "ebag_id": 649055,
-      "ingredient_id": "turkey_breast",
-      "link": "auto",
-      "name": "Пелмени с Пуешко Месо",
-      "brand": "Берьозка",
-      "url": "https://ebag.bg/pelmeni-s-pueshko-meso/649055",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 35,
-      "pack": {
-        "label": "1 кг",
-        "grams": 1000,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 11.99,
-        "promo": null,
-        "per_kg": 11.99
-      },
-      "label": {
-        "kcal": 127,
-        "fat_g": 10.7,
-        "valid": false,
-        "salt_g": 0.2,
-        "source": "energy_values",
-        "carbs_g": 22.6,
-        "sugar_g": 10,
-        "protein_g": 15.7,
-        "sat_fat_g": 3.8
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-12-03"
-    },
-    {
       "ebag_id": 647715,
       "ingredient_id": "vanilla",
       "link": "auto",
@@ -50936,82 +48862,6 @@
         "sugar_g": 2.6,
         "protein_g": 15.2,
         "sat_fat_g": 6.1
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "ebag_id": 608883,
-      "ingredient_id": "walnuts",
-      "link": "auto",
-      "name": "Разядка Земела с Кисели Краставички, Чесън, Копър и Орехи Веган без Консерванти",
-      "brand": "Земела",
-      "url": "https://ebag.bg/raziadka-zemela-s-kiseli-krastavichki-chesn-kopr-i-orekhi-vegan-bez-konservanti/608883",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 29,
-      "pack": {
-        "label": "200 г",
-        "grams": 200,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 3.31,
-        "promo": null,
-        "per_kg": 16.55
-      },
-      "label": {
-        "kcal": 511.3,
-        "fat_g": 56.5,
-        "valid": true,
-        "salt_g": 0.7,
-        "source": "energy_values",
-        "carbs_g": 1.2,
-        "sugar_g": 0.5,
-        "protein_g": 1.6,
-        "sat_fat_g": 7.8
-      },
-      "organic": false,
-      "needs_review": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "ebag_id": 608884,
-      "ingredient_id": "walnuts",
-      "link": "auto",
-      "name": "Разядка Земела с Патладжан, Копър и Орехи Веган без Консерванти",
-      "brand": "Земела",
-      "url": "https://ebag.bg/raziadka-zemela-s-patladzhan-kopr-i-orekhi-vegan-bez-konservanti/608884",
-      "sold_by": "piece",
-      "available": true,
-      "stock": 64,
-      "pack": {
-        "label": "200 г",
-        "grams": 200,
-        "ml": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price": {
-        "regular": 3.31,
-        "promo": null,
-        "per_kg": 16.55
-      },
-      "label": {
-        "kcal": 405.5,
-        "fat_g": 44.5,
-        "valid": true,
-        "salt_g": 0.4,
-        "source": "energy_values",
-        "carbs_g": 1.2,
-        "sugar_g": 1.1,
-        "protein_g": 1.2,
-        "sat_fat_g": 4.4
       },
       "organic": false,
       "needs_review": false,
