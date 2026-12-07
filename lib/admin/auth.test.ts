@@ -1,8 +1,22 @@
-import { describe, expect, it, vi } from "vitest";
-import { adminEmails, adminUserIds, isAdmin } from "./auth";
+import { afterEach, describe, expect, it, vi } from "vitest";
+import { adminDb, adminEmails, adminUserIds, isAdmin, requireAdmin } from "./auth";
 
 vi.mock("server-only", () => ({}));
-vi.mock("@/lib/supabase/server", () => ({ createClient: async () => null, createAdminClient: () => null }));
+const session = vi.hoisted(() => ({ user: null as unknown }));
+vi.mock("@/lib/supabase/server", () => ({
+  createClient: async () => ({ auth: { getUser: async () => ({ data: { user: session.user } }) } }),
+  createAdminClient: () => ({ service: true }),
+}));
+vi.mock("next/navigation", () => ({
+  notFound: () => {
+    throw new Error("NEXT_NOT_FOUND");
+  },
+}));
+
+afterEach(() => {
+  vi.unstubAllEnvs();
+  session.user = null;
+});
 
 const google = (email: string, extra: Record<string, unknown> = {}) => ({
   id: "11111111-1111-4111-8111-111111111111",
@@ -54,5 +68,26 @@ describe("isAdmin", () => {
     expect(isAdmin(guest, [], [guest.id])).toBe(false);
     expect(isAdmin(null, emails)).toBe(false);
     expect(isAdmin(google("owner@example.com"), [], [])).toBe(false);
+  });
+});
+
+describe("requireAdmin / adminDb", () => {
+  const id = "55555555-5555-4555-8555-555555555555";
+
+  it("a listed admin gets through, and only then the service-role client", async () => {
+    vi.stubEnv("ADMIN_USER_IDS", id);
+    session.user = password(id);
+    expect(await requireAdmin()).toMatchObject({ id });
+    expect(await adminDb()).toEqual({ service: true });
+  });
+
+  it("anyone else, and nobody signed in, gets a 404 (the panel does not show it exists)", async () => {
+    vi.stubEnv("ADMIN_USER_IDS", id);
+    vi.stubEnv("ADMIN_EMAILS", "");
+    session.user = password("66666666-6666-4666-8666-666666666666");
+    await expect(requireAdmin()).rejects.toThrow("NEXT_NOT_FOUND");
+    await expect(adminDb()).rejects.toThrow("NEXT_NOT_FOUND");
+    session.user = null;
+    await expect(requireAdmin()).rejects.toThrow("NEXT_NOT_FOUND");
   });
 });
