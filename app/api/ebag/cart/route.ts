@@ -11,6 +11,7 @@ import { fillCartItem, getCartSummary, type CartItemResult } from "@/lib/ebag/ca
 import { firstSlots, parseCart, parseDelivery, type RawCart } from "@/lib/ebag/cartView";
 import { withUserEbag } from "@/lib/ebag/session";
 import { AppError } from "@/lib/api/errors";
+import { cartValue, recordEvent } from "@/lib/events";
 import { apiHandler } from "@/lib/api/handler";
 import { getPlan } from "@/lib/plans/load";
 
@@ -88,7 +89,7 @@ export const POST = apiHandler("POST /api/ebag/cart", async ({ log }, req: NextR
   const t = await getTranslations("ebag.api");
   const parsed = postBody.safeParse(await req.json().catch(() => null));
   if (!parsed.success) throw new AppError(400, "invalid_request", t("invalidRequest"));
-  return withUserEbag(log, async ({ api, supabase }) => {
+  return withUserEbag(log, async ({ api, supabase, user }) => {
     const plan = await getPlan(supabase, parsed.data.planId); // RLS: only the user's own plans
     if (!plan) throw new AppError(404, "not_found", t("planNotFound"));
     const wanted = new Set(parsed.data.ebagIds);
@@ -100,6 +101,15 @@ export const POST = apiHandler("POST /api/ebag/cart", async ({ log }, req: NextR
     }
     const summary = parsed.data.summary && !pending.length ? await getCartSummary(api) : null;
     log.info("ebag.cart_filled", { items: results.length, pending: pending.length, ms: Date.now() - t0 });
+    // One event per batch (the client sends 6 items at a time); the admin panel adds them up per plan.
+    if (results.length)
+      await recordEvent(log, "cart_sent", user, {
+        plan_id: plan.id,
+        added: results.filter((r) => r.status === "added").length,
+        replaced: results.filter((r) => r.status === "replaced").length,
+        missing: results.filter((r) => r.status === "missing").length,
+        value_eur: cartValue(results),
+      });
     return NextResponse.json({ results, pending, summary });
   });
 });

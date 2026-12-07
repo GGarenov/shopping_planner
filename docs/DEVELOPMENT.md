@@ -117,8 +117,27 @@ Migrations live in `supabase/migrations/`. To apply them to the hosted project:
 ```bash
 npx supabase login
 npx supabase link --project-ref <project-ref>
+npm run db:push:dry   # lists the migrations that would run; changes nothing
 npm run db:push
 ```
+
+Supabase CLI 3.x pushes to a local Docker stack unless told otherwise: both scripts pass `--remote`.
+
+## Admin panel (`/admin`)
+
+Read-only numbers for the owner: users, plans, carts sent to eBag, weekly activity, whether people come back
+(cohorts), failed plans, feedback and the nightly sync.
+
+- **Access:** set `ADMIN_EMAILS` (comma separated) in `.env.local` and in Vercel. Those people must sign in with
+  **Google** (email sign-up has no confirmation here). Or set `ADMIN_USER_IDS` to exact Supabase user IDs, which may
+  sign in any way: e.g. an admin account made in Supabase → Authentication → Users → Add user (password). Everyone
+  else gets a 404. Checks: `lib/admin/auth.ts`.
+- **Data:** the table `events` (`plan_created`, `plan_failed`, `cart_sent`, `ebag_connected`), written by the API
+  routes through `lib/events.ts`. Events outlive guests (deleted after 3 days), so the history stays. "Delete my
+  account" unlinks the user's events. Users cannot read or write the table. The SQL functions `admin_*` are for the
+  service role only. Migration: `supabase/migrations/20261207000000_events_admin.sql` (it also fills `events` from
+  the plans and eBag connections that exist).
+- Orders are not visible: payment happens on eBag. The panel shows what was put into carts, not what was bought.
 
 ## Data scripts (Node.js)
 

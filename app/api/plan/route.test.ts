@@ -6,6 +6,8 @@ import { POST } from "./route";
 vi.mock("next-intl/server", async () => (await import("@/test/server")).intlServer);
 const supabase = vi.hoisted(() => ({ current: null as unknown }));
 vi.mock("@/lib/supabase/server", () => ({ createClient: async () => supabase.current }));
+const recordEvent = vi.hoisted(() => vi.fn(async () => {}));
+vi.mock("@/lib/events", () => ({ recordEvent }));
 const loadPlannerData = vi.fn();
 vi.mock("@/lib/planner/load", () => ({ loadPlannerData: (...a: unknown[]) => loadPlannerData(...a) }));
 // The optimizer itself is tested in lib/planner/plan.test.ts; here only the route around it.
@@ -61,6 +63,7 @@ beforeEach(() => {
   intl.locale = "bg";
   loadPlannerData.mockResolvedValue({ ingredients: [], recipes: [], products: [], pricesDate: "2026-11-24" });
   generatePlan.mockReset();
+  recordEvent.mockClear();
 });
 
 describe("POST /api/plan", () => {
@@ -131,6 +134,14 @@ describe("POST /api/plan", () => {
       eaten_eur: 31.1,
       solver: { budget_eur: 50, prices_date: "2026-11-24" },
     });
+    // for the admin panel: business numbers only, no body data
+    expect(recordEvent).toHaveBeenCalledWith(
+      expect.anything(),
+      "plan_created",
+      USER,
+      expect.objectContaining({ plan_id: "plan-9", checkout_eur: 50.45, budget_eur: 50, goal: "lose" }),
+    );
+    expect(JSON.stringify(recordEvent.mock.calls)).not.toMatch(/weight|height|age|sex/);
   });
 
   it("the nutrition mode reaches the planner and the targets (High protein: 2.2 g/kg)", async () => {
@@ -192,6 +203,12 @@ describe("POST /api/plan", () => {
     expect(body.error).toMatchObject({ code: "budget_too_low", details: { min_budget_eur: 79 } });
     expect(body.error.message).toContain(expected);
     if (locale === "en") expect(body.error.message).toContain("€79");
+    expect(recordEvent).toHaveBeenCalledWith(
+      expect.anything(),
+      "plan_failed",
+      USER,
+      expect.objectContaining({ reason: "budget_too_low", budget_eur: 50, min_budget_eur: 79 }),
+    );
   });
 
   it("422 timeout is reported as «try again», not as missing recipes", async () => {

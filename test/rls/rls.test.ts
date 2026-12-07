@@ -119,8 +119,8 @@ describe.skipIf(!configured)("Row Level Security (test Supabase project)", () =>
     });
   });
 
-  describe("secrets (eBag tokens, sync tokens, product details): service role only", () => {
-    for (const table of ["ebag_connections", "system_secrets", "ebag_details"]) {
+  describe("secrets (eBag tokens, sync tokens, product details, usage events): service role only", () => {
+    for (const table of ["ebag_connections", "system_secrets", "ebag_details", "events"]) {
       it(`${table}: signed-in users and anonymous visitors get no access at all`, async () => {
         for (const client of [A.db, anon]) {
           expect((await client.from(table).select("*")).error).not.toBeNull();
@@ -128,6 +128,25 @@ describe.skipIf(!configured)("Row Level Security (test Supabase project)", () =>
         }
       });
     }
+  });
+
+  describe("admin panel functions (/admin)", () => {
+    it("only the service role may call them: they read every user's email", async () => {
+      for (const fn of ["admin_users", "admin_totals", "admin_weekly", "admin_retention"]) {
+        for (const db of [anon, A.db]) expect((await db.rpc(fn)).error, `${fn} must be refused`).not.toBeNull();
+        expect((await admin.rpc(fn)).error, `${fn} for the service role`).toBeNull();
+      }
+    });
+
+    it("events outlive the user; «delete my account» can unlink them", async () => {
+      const D = await signedInUser("d");
+      expect((await admin.from("events").insert({ user_id: D.id, type: "plan_created", data: { plan_id: "x" } })).error).toBeNull();
+      await admin.auth.admin.deleteUser(D.id);
+      created.splice(created.indexOf(D.id), 1);
+      expect((await admin.from("events").select("id").eq("user_id", D.id)).data).toHaveLength(1);
+      await admin.from("events").update({ user_id: null }).eq("user_id", D.id);
+      expect((await admin.from("events").select("id").eq("user_id", D.id)).data).toEqual([]);
+    }, 30_000);
   });
 
   describe("feedback", () => {

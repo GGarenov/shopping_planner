@@ -70,6 +70,9 @@ export async function mergeGuestInto(admin: SupabaseClient, guestId: string, use
     const { error } = await admin.from("ebag_connections").update({ user_id: userId }).eq("user_id", guestId);
     if (error) throw new Error(`guest merge: eBag connection move failed: ${error.message}`);
   }
+  // The guest's usage history (lib/events.ts) belongs to the person: it follows them, so the admin panel counts one
+  // person who came back, not a guest who left and a new account. Statistics only: a failure must not stop the merge.
+  await admin.from("events").update({ user_id: userId, guest: false }).eq("user_id", guestId);
   // The guest is no longer needed either way (cascades to its profile, plans, ticks and any eBag connection left).
   await admin.auth.admin.deleteUser(guestId);
   return result;
