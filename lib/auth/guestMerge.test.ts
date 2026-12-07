@@ -8,8 +8,11 @@ vi.mock("server-only", () => ({}));
 type Row = Record<string, unknown>;
 
 /** In-memory admin client: profiles, plans and eBag connections by user_id, auth users by id. */
-function fakeAdmin(users: Record<string, { is_anonymous?: boolean }>, given: { profiles: Row[]; plans: Row[]; ebag_connections?: Row[] }) {
-  const data = { ebag_connections: [] as Row[], ...given };
+function fakeAdmin(
+  users: Record<string, { is_anonymous?: boolean }>,
+  given: { profiles: Row[]; plans: Row[]; ebag_connections?: Row[]; events?: Row[] },
+) {
+  const data = { ebag_connections: [] as Row[], events: [] as Row[], ...given };
   const deleted: string[] = [];
   const from = (table: keyof typeof data) => {
     let patch: Row | null = null;
@@ -90,6 +93,15 @@ describe("mergeGuestInto", () => {
     );
     await mergeGuestInto(own.admin, "g", "u");
     expect(own.data.ebag_connections.find((c) => c.user_id === "u")).toEqual({ user_id: "u", tokens_encrypted: "ut" });
+  });
+
+  it("the guest's usage events follow the person to the account (the admin panel counts them once)", async () => {
+    const f = fakeAdmin(
+      { g: { is_anonymous: true } },
+      { profiles: [{ user_id: "u", age: 40 }], plans: [], events: [{ user_id: "g", type: "plan_created", guest: true }] },
+    );
+    await mergeGuestInto(f.admin, "g", "u");
+    expect(f.data.events).toEqual([{ user_id: "u", type: "plan_created", guest: false }]);
   });
 
   it("does nothing when the guest is the account itself", async () => {

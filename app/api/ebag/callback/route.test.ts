@@ -9,6 +9,7 @@ import { GET } from "./route";
 
 const db = vi.hoisted(() => ({ client: null as unknown }));
 vi.mock("@/lib/supabase/server", () => ({ createClient: async () => db.client, createAdminClient: () => ({ admin: true }) }));
+vi.mock("@/lib/events", () => ({ recordEvent: vi.fn(async () => {}) }));
 
 const saveConnection = vi.fn(async () => {});
 vi.mock("@/lib/ebag/oauth", () => ({

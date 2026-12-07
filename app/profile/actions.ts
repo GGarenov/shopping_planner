@@ -62,6 +62,10 @@ export async function deleteAccount(_prev: { error?: string } | null, form: Form
     (await requestLog({ action: "deleteAccount" })).error("account.delete_failed", { err: new Error(error.message) });
     return { error: t("failed") };
   }
+  // Usage events stay for the totals, but no longer point to this person (supabase/migrations/…_events_admin.sql).
+  const { error: eventsError } = await admin.from("events").update({ user_id: null }).eq("user_id", user.id);
+  if (eventsError)
+    (await requestLog({ action: "deleteAccount" })).error("account.events_anonymise_failed", { err: new Error(eventsError.message) });
   (await requestLog({ action: "deleteAccount" })).info("account.deleted", { user: user.id });
   redirect("/login?deleted=1");
 }

@@ -6,6 +6,8 @@ import { GET, PATCH, POST } from "./route";
 vi.mock("next-intl/server", async () => (await import("@/test/server")).intlServer);
 const db = vi.hoisted(() => ({ client: null as unknown }));
 vi.mock("@/lib/supabase/server", () => ({ createClient: async () => db.client, createAdminClient: () => ({}) }));
+const recordEvent = vi.hoisted(() => vi.fn(async () => {}));
+vi.mock("@/lib/events", async (importOriginal) => ({ ...(await importOriginal<object>()), recordEvent }));
 
 // The user's eBag connection: stored tokens + their status.
 const conn = vi.hoisted(() => ({ tokens: true, status: "connected" as string }));
@@ -226,6 +228,14 @@ describe("/api/ebag/cart", () => {
       ]);
       expect(results[1].line).toMatchObject({ ebag_id: 22, qty: 2 }); // 500 g needed / 250 g packs
       expect(ebag.calls.some(([n]) => n === "checkout")).toBe(false); // never orders
+      // the admin panel learns what went into the cart: 1 × 1 € + 2 × 1 €
+      expect(recordEvent).toHaveBeenLastCalledWith(expect.anything(), "cart_sent", expect.objectContaining({ id: "user-1" }), {
+        plan_id: PLAN_ID,
+        added: 1,
+        replaced: 1,
+        missing: 1,
+        value_eur: 3,
+      });
     });
   });
 });

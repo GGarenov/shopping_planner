@@ -4,6 +4,7 @@ import { exchangeAuthorization } from "@modelcontextprotocol/sdk/client/auth.js"
 import { EBAG_ISSUER, EBAG_RESOURCE, getAppClient, getMetadata, saveConnection } from "@/lib/ebag/oauth";
 import { FLOW_COOKIE, flowCookieOptions, openFlow } from "@/lib/ebag/flowCookie";
 import { apiHandler } from "@/lib/api/handler";
+import { recordEvent } from "@/lib/events";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
 
 export const runtime = "nodejs";
@@ -49,6 +50,7 @@ export const GET = apiHandler("GET /api/ebag/callback", async ({ log }, req: Nex
       true,
     );
     log.info("ebag.connected", { user: user.id });
+    await recordEvent(log, "ebag_connected", user, {}, admin);
     return done("connected=1");
   } catch (e) {
     log.error("ebag.exchange_failed", { err: e });

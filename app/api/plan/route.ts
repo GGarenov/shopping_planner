@@ -4,6 +4,7 @@ import { getLocale, getTranslations } from "next-intl/server";
 import { AppError, type ErrorCode } from "@/lib/api/errors";
 import { apiHandler } from "@/lib/api/handler";
 import { isGuest } from "@/lib/auth/guest";
+import { recordEvent } from "@/lib/events";
 import { num } from "@/lib/i18n/format";
 import { resolveTargets } from "@/lib/planner/targets";
 import { generatePlan, NO_RECIPES_MESSAGE_BG, type PlanDay, type PlanResult } from "@/lib/planner/plan";
@@ -120,6 +121,13 @@ export const POST = apiHandler("POST /api/plan", async ({ log }) => {
 
   if (!res.ok) {
     log.warn("plan.infeasible", { user: user.id, reason: res.reason, solver_log: res.log });
+    await recordEvent(log, "plan_failed", user, {
+      reason: res.reason ?? null,
+      budget_eur: profile.budget_eur,
+      min_budget_eur: res.min_budget_eur ?? null,
+      goal: profile.goal,
+      nutrition_mode: body.nutrition_mode,
+    });
     throw failure(res, profile.budget_eur, t, locale);
   }
 
@@ -156,6 +164,15 @@ export const POST = apiHandler("POST /api/plan", async ({ log }) => {
     solve_s: (tSolved - tLoaded) / 1000,
     total_s: (Date.now() - t0) / 1000,
     checkout: out.checkout_eur,
+  });
+  await recordEvent(log, "plan_created", user, {
+    plan_id: saved.id,
+    checkout_eur: out.checkout_eur,
+    budget_eur: profile.budget_eur,
+    goal: profile.goal,
+    nutrition_mode: body.nutrition_mode,
+    cheapest: !!out.solver.budget_fallback,
+    seconds: (Date.now() - t0) / 1000,
   });
   return NextResponse.json({
     id: saved.id,
