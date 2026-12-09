@@ -6,6 +6,7 @@
       "name": "Пилешко филе с ориз и броколи",
       "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "fitness",
       "prep_min": 10, "cook_min": 20, "batch_servings": 1, "keeps_days": 3,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "chicken_breast", "min_g": 120, "max_g": 250 },
         { "id": "rice_white", "min_g": 40, "max_g": 100 },
@@ -31,6 +32,7 @@
       "name": "Пиле с ориз на фурна",
       "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "bulgarian",
       "prep_min": 15, "cook_min": 50, "batch_servings": 4, "keeps_days": 3,
+      "equipment": ["stovetop", "oven"],
       "ingredients": [
         { "id": "chicken_thigh", "min_g": 150, "max_g": 280, "note": "обезкостено месо" },
         { "id": "rice_white", "min_g": 50, "max_g": 100 },
@@ -55,6 +57,7 @@
       "name": "Печени пилешки бутчета с картофи",
       "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "bulgarian",
       "prep_min": 10, "cook_min": 50, "batch_servings": 2, "keeps_days": 3,
+      "equipment": ["oven"],
       "ingredients": [
         { "id": "chicken_thigh", "min_g": 150, "max_g": 300, "note": "месо без кост" },
         { "id": "potato", "min_g": 150, "max_g": 350 },
@@ -72,6 +75,17 @@
         "Разбъркайте картофите, лука, бутчетата, зехтина, чесъна и подправките в тава.",
         "Печете 45–50 минути, като обърнете веднъж по средата, докато бутчетата се зачервят."
       ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": ["airfryer"],
+          "steps": {
+            "1": "Загрейте air fryer-а на 190 °C.",
+            "3": "Разбъркайте картофите, лука, бутчетата, зехтина, чесъна и подправките в купа.",
+            "4": "Печете в коша на един пласт 25–30 минути, като разклатите и обърнете по средата, докато бутчетата се зачервят."
+          }
+        }
+      ],
       "tags": ["family", "one_pan", "mediterranean"]
     },
     {
@@ -79,6 +93,7 @@
       "name": "Пилешко къри с ориз",
       "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "international",
       "prep_min": 10, "cook_min": 25, "batch_servings": 2, "keeps_days": 3,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "chicken_breast", "min_g": 120, "max_g": 250 },
         { "id": "rice_white", "min_g": 40, "max_g": 100 },
@@ -105,6 +120,7 @@
       "name": "Пилешки сувлаки с дзадзики и булгур",
       "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "international",
       "prep_min": 20, "cook_min": 20, "keeps_days": 2,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "chicken_breast", "min_g": 120, "max_g": 250 },
         { "id": "bulgur", "min_g": 40, "max_g": 90 },
@@ -133,6 +149,7 @@
       "name": "Паста с пилешко и спанак",
       "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "international",
       "prep_min": 10, "cook_min": 20, "keeps_days": 2,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "pasta", "min_g": 60, "max_g": 110 },
         { "id": "chicken_breast", "min_g": 100, "max_g": 200 },
@@ -158,6 +175,7 @@
       "name": "Тортила с пиле и зеленчуци",
       "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "international",
       "prep_min": 10, "cook_min": 12,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "tortilla", "min_g": 60, "max_g": 120, "step_g": 60 },
         { "id": "chicken_breast", "min_g": 100, "max_g": 200 },
@@ -184,6 +202,7 @@
       "name": "Пуешко филе с булгур и печени зеленчуци",
       "meal_types": ["lunch", "dinner"], "protein": "turkey", "cuisine": "fitness",
       "prep_min": 15, "cook_min": 30, "keeps_days": 3,
+      "equipment": ["stovetop", "oven"],
       "ingredients": [
         { "id": "turkey_breast", "min_g": 120, "max_g": 250 },
         { "id": "bulgur", "min_g": 40, "max_g": 90 },
@@ -202,6 +221,15 @@
         "Овкусете пуешкото филе със сол, черен пипер и чесън и го изпечете на тиган с останалия зехтин по 4–5 минути от всяка страна.",
         "Оставете месото да почине 3 минути, нарежете го и сервирайте с булгура и зеленчуците."
       ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": ["stovetop", "airfryer"],
+          "steps": {
+            "1": "Нарежете тиквичките, чушките и лука на едри парчета, разбъркайте ги с половината зехтин, риган и сол и ги печете в air fryer на 190 °C 15–18 минути, като разклатите коша по средата."
+          }
+        }
+      ],
       "tags": ["high_protein", "meal_prep", "mediterranean"]
     },
     {
@@ -209,6 +237,7 @@
       "name": "Пилешка яхния с картофи",
       "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "bulgarian",
       "prep_min": 15, "cook_min": 45, "batch_servings": 4, "keeps_days": 3,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "chicken_thigh", "min_g": 150, "max_g": 250 },
         { "id": "potato", "min_g": 150, "max_g": 250 },
@@ -234,6 +263,7 @@
       "name": "Пиле с кисело зеле на фурна",
       "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "bulgarian",
       "prep_min": 15, "cook_min": 60, "batch_servings": 4, "keeps_days": 3,
+      "equipment": ["stovetop", "oven"],
       "ingredients": [
         { "id": "chicken_thigh", "min_g": 150, "max_g": 250 },
         { "id": "sauerkraut", "min_g": 150, "max_g": 250 },
@@ -257,6 +287,7 @@
       "name": "Пилешко филе в гъбен сос с картофено пюре",
       "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "international",
       "prep_min": 15, "cook_min": 30,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "chicken_breast", "min_g": 120, "max_g": 220 },
         { "id": "mushrooms", "min_g": 100, "max_g": 150 },
@@ -282,6 +313,7 @@
       "name": "Пилешки кюфтета с тиквички на фурна",
       "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "fitness",
       "prep_min": 20, "cook_min": 25, "batch_servings": 3, "keeps_days": 3,
+      "equipment": ["oven"],
       "ingredients": [
         { "id": "minced_chicken", "min_g": 120, "max_g": 200 },
         { "id": "zucchini", "g": 60 },
@@ -302,6 +334,17 @@
         "Печете 20–25 минути, като ги обърнете по средата.",
         "Сервирайте с кисело мляко и салата."
       ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": ["airfryer"],
+          "steps": {
+            "1": "Загрейте air fryer-а на 190 °C.",
+            "3": "Оформете кюфтета, наредете ги в коша на air fryer-а върху хартия за печене и ги намажете със зехтина.",
+            "4": "Печете 12–15 минути, като ги обърнете по средата."
+          }
+        }
+      ],
       "tags": ["high_protein", "meal_prep", "mediterranean"]
     },
     {
@@ -309,6 +352,7 @@
       "name": "Пилешки дробчета с лук и ориз",
       "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "bulgarian",
       "prep_min": 10, "cook_min": 25,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "chicken_liver", "min_g": 120, "max_g": 200 },
         { "id": "onion", "g": 80 },
@@ -332,6 +376,7 @@
       "name": "Пилешки гърди с кашкавал и домати на фурна",
       "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "international",
       "prep_min": 10, "cook_min": 25,
+      "equipment": ["oven"],
       "ingredients": [
         { "id": "chicken_breast", "min_g": 130, "max_g": 220 },
         { "id": "tomato", "g": 80 },
@@ -347,6 +392,18 @@
         "Наредете отгоре резени домат, поръсете с ригана и печете 15 минути.",
         "Поръсете с настъргания кашкавал и печете още 8–10 минути. По желание печете до тях картофи на резени."
       ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": ["airfryer"],
+          "steps": {
+            "1": "Загрейте air fryer-а на 180 °C.",
+            "2": "Срежете пилешките гърди хоризонтално на по-тънки пържоли, посолете ги и ги намажете със зехтина.",
+            "3": "Наредете ги в коша, сложете отгоре резени домат, поръсете с ригана и печете 10–12 минути.",
+            "4": "Поръсете с настъргания кашкавал и печете още 3–4 минути, докато се разтопи."
+          }
+        }
+      ],
       "tags": ["high_protein", "low_carb_friendly"]
     },
     {
@@ -354,6 +411,7 @@
       "name": "Пилешко с броколи в соев сос и ориз",
       "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "international",
       "prep_min": 10, "cook_min": 20,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "chicken_breast", "min_g": 120, "max_g": 220 },
         { "id": "broccoli_frozen", "min_g": 100, "max_g": 200 },
@@ -378,6 +436,7 @@
       "name": "Пилешко соте с чушки и кус-кус",
       "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "international",
       "prep_min": 10, "cook_min": 15,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "chicken_breast", "min_g": 120, "max_g": 220 },
         { "id": "pepper_sweet", "g": 100 },
@@ -402,6 +461,7 @@
       "name": "Хрупкави пилешки стрипсове на фурна с йогуртов дип",
       "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "fitness",
       "prep_min": 15, "cook_min": 20,
+      "equipment": ["oven", "blender"],
       "ingredients": [
         { "id": "chicken_breast", "min_g": 130, "max_g": 220 },
         { "id": "oats_rolled", "g": 25 },
@@ -421,6 +481,16 @@
         "Наредете в тава с хартия, напръскайте с олиото и печете 15–18 минути, като ги обърнете по средата.",
         "За дипа разбъркайте йогурта с чесъна и копъра. Сервирайте със салата."
       ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": ["airfryer", "blender"],
+          "steps": {
+            "1": "Загрейте air fryer-а на 190 °C.",
+            "4": "Наредете стрипсовете в коша на един пласт, напръскайте ги с олиото и печете 10–12 минути, като ги обърнете по средата."
+          }
+        }
+      ],
       "tags": ["high_protein", "family"]
     },
     {
@@ -428,6 +498,7 @@
       "name": "Пилешки бутчета в кисело мляко с булгур",
       "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "international",
       "prep_min": 15, "cook_min": 45, "batch_servings": 2, "keeps_days": 3,
+      "equipment": ["stovetop", "oven"],
       "ingredients": [
         { "id": "chicken_thigh", "min_g": 150, "max_g": 250 },
         { "id": "yogurt_whole", "g": 60 },
@@ -445,6 +516,15 @@
         "Печете пилето във фурна на 200 °C 35–40 минути, докато се зачерви.",
         "Междувременно задушете булгура 2 минути в зехтина, добавете нарязания домат и двойно количество гореща вода и гответе 12–15 минути.",
         "Сервирайте пилето върху булгура."
+      ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": ["stovetop", "airfryer"],
+          "steps": {
+            "2": "Печете пилето в air fryer на 190 °C 22–25 минути, като го обърнете по средата, докато се зачерви."
+          }
+        }
       ],
       "tags": ["high_protein", "meal_prep", "mediterranean"]
     }

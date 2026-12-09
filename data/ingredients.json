@@ -2,7 +2,7 @@
   "_about": {
     "description": "Generic ingredients the planner works with. Macros come from USDA FoodData Central and are filled in by scripts/fill_usda_macros.mjs from usda.fdc_id; do not edit per_100g by hand. eBag products link here via ingredient_id in ebag_products.json.",
     "version": 2,
-    "updated": "2026-12-03",
+    "updated": "2026-12-09",
     "macros_basis": "per 100 g edible portion, raw/uncooked unless the USDA description says otherwise",
     "edible_fraction": "share of the bought weight you actually eat (peel, core, shell, bone). edible_fraction_rules override it per product when the product name matches (e.g. fillet = 1.0).",
     "allergens": "EU 14 allergen list: gluten, milk, eggs, fish, crustaceans, molluscs, peanuts, nuts, soy, sesame, celery, mustard, lupin, sulphites",
@@ -127,6 +127,54 @@
           "колбас",
           "наденица",
           "дюнер",
+          "сувид|су вид"
+        ],
+        "categories": [
+          "meat_fish"
+        ]
+      }
+    },
+    {
+      "id": "chicken_wings",
+      "name_en": "Chicken wings, with skin, raw",
+      "name_bg": "Пилешки крилца",
+      "aisle": "meat",
+      "usda": {
+        "fdc_id": 172390,
+        "dataset": "sr_legacy",
+        "description": "Chicken, broilers or fryers, wing, meat and skin, raw"
+      },
+      "per_100g": {
+        "kcal": 191,
+        "protein_g": 17.52,
+        "fat_g": 12.85,
+        "carbs_g": 0,
+        "fiber_g": 0,
+        "sugar_g": 0,
+        "sat_fat_g": 3.54,
+        "sodium_mg": 84
+      },
+      "edible_fraction": 0.55,
+      "diets": [
+        "low_carb"
+      ],
+      "tags": [
+        "poultry"
+      ],
+      "allergens": [],
+      "match": {
+        "include": [
+          "пилешкw* крилц",
+          "крилцw* пилешк"
+        ],
+        "exclude": [
+          "панир",
+          "маринов",
+          "печен",
+          "готов",
+          "пушен",
+          "барбекю|bbq",
+          "хрупкав",
           "сувид|су вид"
         ],
         "categories": [
@@ -2057,7 +2105,8 @@
         "pescatarian"
       ],
       "tags": [
-        "gluten"
+        "gluten",
+        "pasta"
       ],
       "allergens": [
         "gluten"
@@ -2151,7 +2200,8 @@
         "pescatarian"
       ],
       "tags": [
-        "gluten"
+        "gluten",
+        "pasta"
       ],
       "allergens": [
         "gluten"
@@ -2790,7 +2840,9 @@
         "vegetarian",
         "pescatarian"
       ],
-      "tags": [],
+      "tags": [
+        "legumes"
+      ],
       "allergens": [],
       "match": {
         "include": [
@@ -2847,7 +2899,9 @@
         "vegetarian",
         "pescatarian"
       ],
-      "tags": [],
+      "tags": [
+        "legumes"
+      ],
       "allergens": [],
       "match": {
         "include": [
@@ -2911,7 +2965,9 @@
         "vegetarian",
         "pescatarian"
       ],
-      "tags": [],
+      "tags": [
+        "legumes"
+      ],
       "allergens": [],
       "match": {
         "include": [
@@ -2973,7 +3029,9 @@
         "vegetarian",
         "pescatarian"
       ],
-      "tags": [],
+      "tags": [
+        "legumes"
+      ],
       "allergens": [],
       "notes": "Macros are for drained chickpeas; a 400 g can is ~240 g drained.",
       "match": {
@@ -3020,7 +3078,9 @@
         "vegetarian",
         "pescatarian"
       ],
-      "tags": [],
+      "tags": [
+        "legumes"
+      ],
       "allergens": [],
       "match": {
         "include": [
@@ -3087,7 +3147,9 @@
         "vegetarian",
         "pescatarian"
       ],
-      "tags": [],
+      "tags": [
+        "legumes"
+      ],
       "allergens": [],
       "match": {
         "include": [

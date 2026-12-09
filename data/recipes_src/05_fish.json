@@ -6,6 +6,7 @@
       "name": "Сьомга с картофи и броколи",
       "meal_types": ["lunch", "dinner"], "protein": "fish", "cuisine": "fitness",
       "prep_min": 10, "cook_min": 30, "keeps_days": 2,
+      "equipment": ["oven"],
       "ingredients": [
         { "id": "salmon", "min_g": 120, "max_g": 200 },
         { "id": "potato", "min_g": 150, "max_g": 300 },
@@ -22,6 +23,17 @@
         "Печете още 12–15 минути, докато рибата лесно се разделя с вилица.",
         "Поръсете с копър и сервирайте с резен лимон."
       ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": ["airfryer"],
+          "steps": {
+            "1": "Загрейте air fryer-а на 190 °C. Нарежете картофите на кубчета, разбъркайте ги със зехтина и малко сол и ги печете 12 минути.",
+            "2": "Добавете в коша броколите и сьомгата, овкусена със сол, черен пипер и лимонов сок.",
+            "3": "Печете още 8–10 минути, докато рибата лесно се разделя с вилица."
+          }
+        }
+      ],
       "tags": ["high_protein", "one_pan", "omega3", "mediterranean"]
     },
     {
@@ -29,6 +41,7 @@
       "name": "Бяла риба на фурна със зеленчуци",
       "meal_types": ["lunch", "dinner"], "protein": "fish", "cuisine": "international",
       "prep_min": 15, "cook_min": 30, "keeps_days": 2,
+      "equipment": ["oven"],
       "ingredients": [
         { "id": "white_fish", "min_g": 150, "max_g": 250 },
         { "id": "zucchini", "min_g": 100, "max_g": 200 },
@@ -48,6 +61,17 @@
         "Сложете отгоре филетата риба, овкусени със сол, чесън и лимонов сок, и полейте с останалия зехтин.",
         "Печете 18–20 минути. Поръсете с магданоз преди сервиране."
       ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": ["airfryer"],
+          "steps": {
+            "1": "Загрейте air fryer-а на 180 °C. Нарежете картофите (ако използвате) на тънки резени и ги печете 10 минути с половината зехтин.",
+            "2": "Нарежете тиквичките, чушките, доматите и лука и ги добавете в коша.",
+            "4": "Печете 10–12 минути. Поръсете с магданоз преди сервиране."
+          }
+        }
+      ],
       "tags": ["high_protein", "one_pan", "low_carb_friendly", "mediterranean"]
     },
     {
@@ -55,6 +79,7 @@
       "name": "Скумрия на фурна с картофи",
       "meal_types": ["lunch", "dinner"], "protein": "fish", "cuisine": "bulgarian",
       "prep_min": 15, "cook_min": 40,
+      "equipment": ["oven"],
       "ingredients": [
         { "id": "mackerel", "min_g": 150, "max_g": 250, "note": "филе или почистена риба" },
         { "id": "potato", "min_g": 150, "max_g": 300 },
@@ -73,6 +98,16 @@
         "Наредете рибата върху картофите и печете още 18–20 минути.",
         "Направете салата от ситно нарязаното зеле с оцет и щипка сол и сервирайте заедно."
       ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": ["airfryer"],
+          "steps": {
+            "1": "Загрейте air fryer-а на 190 °C. Нарежете картофите на резени, а лука – на кръгчета, разбъркайте с олиото и половината сол и ги печете 12 минути.",
+            "3": "Наредете рибата върху картофите и печете още 12–15 минути, като я обърнете внимателно по средата."
+          }
+        }
+      ],
       "tags": ["omega3"]
     },
     {
@@ -80,6 +115,7 @@
       "name": "Пъстърва с лимон и картофи",
       "meal_types": ["lunch", "dinner"], "protein": "fish", "cuisine": "bulgarian",
       "prep_min": 10, "cook_min": 30,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "trout", "min_g": 150, "max_g": 250 },
         { "id": "potato", "min_g": 150, "max_g": 300 },
@@ -103,6 +139,7 @@
       "name": "Паста със скариди и чесън",
       "meal_types": ["lunch", "dinner"], "protein": "seafood", "cuisine": "international",
       "prep_min": 10, "cook_min": 15,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "pasta", "min_g": 60, "max_g": 110 },
         { "id": "shrimp", "min_g": 100, "max_g": 200, "note": "обелени" },
@@ -126,6 +163,7 @@
       "name": "Купа с риба тон, ориз и зеленчуци (поке)",
       "meal_types": ["lunch", "dinner"], "protein": "fish", "cuisine": "international",
       "prep_min": 15, "cook_min": 15, "keeps_days": 1,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "rice_white", "min_g": 50, "max_g": 100 },
         { "id": "tuna_canned_water", "min_g": 100, "max_g": 180, "note": "отцедена" },
@@ -149,6 +187,7 @@
       "name": "Бяла риба на фурна с домати и маслини",
       "meal_types": ["lunch", "dinner"], "protein": "fish", "cuisine": "international",
       "prep_min": 10, "cook_min": 25,
+      "equipment": ["stovetop", "oven"],
       "ingredients": [
         { "id": "white_fish", "min_g": 150, "max_g": 250 },
         { "id": "tomato", "g": 120 },
@@ -166,6 +205,17 @@
         "Покрийте с нарязаните домати, лук и маслини, поръсете с ригана и полейте със зехтина.",
         "Печете 20–25 минути, докато рибата се разделя лесно. Сервирайте с варени картофи."
       ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": ["stovetop", "airfryer"],
+          "steps": {
+            "1": "Загрейте air fryer-а на 180 °C.",
+            "2": "Наредете рибата в съд, който се събира в air fryer-а, посолете и полейте с лимоновия сок.",
+            "4": "Печете 12–15 минути, докато рибата се разделя лесно. Сервирайте с варени картофи."
+          }
+        }
+      ],
       "tags": ["high_protein", "low_carb_friendly", "omega3", "mediterranean"]
     },
     {
@@ -173,6 +223,7 @@
       "name": "Сьомга с медено-горчичен сос и сладки картофи",
       "meal_types": ["lunch", "dinner"], "protein": "fish", "cuisine": "international",
       "prep_min": 10, "cook_min": 30,
+      "equipment": ["oven"],
       "ingredients": [
         { "id": "salmon", "min_g": 120, "max_g": 200 },
         { "id": "sweet_potato", "min_g": 150, "max_g": 250 },
@@ -189,6 +240,16 @@
         "Сложете сьомгата при картофите, намажете я със соса и печете още 12–15 минути.",
         "Сервирайте със салата от пресен спанак."
       ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": ["airfryer"],
+          "steps": {
+            "1": "Загрейте air fryer-а на 190 °C. Нарежете сладките картофи на кубчета, разбъркайте ги със зехтина и малко сол и ги печете 10 минути.",
+            "3": "Сложете сьомгата при картофите, намажете я със соса и печете още 8–10 минути."
+          }
+        }
+      ],
       "tags": ["high_protein", "omega3"]
     },
     {
@@ -196,6 +257,7 @@
       "name": "Пъстърва с бадеми и задушени зеленчуци",
       "meal_types": ["lunch", "dinner"], "protein": "fish", "cuisine": "international",
       "prep_min": 10, "cook_min": 20,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "trout", "min_g": 200, "max_g": 320 },
         { "id": "almonds", "min_g": 10, "max_g": 20 },
@@ -218,6 +280,7 @@
       "name": "Рибни кюфтета на фурна с картофено пюре",
       "meal_types": ["lunch", "dinner"], "protein": "fish", "cuisine": "bulgarian",
       "prep_min": 20, "cook_min": 30,
+      "equipment": ["stovetop", "oven"],
       "ingredients": [
         { "id": "white_fish", "min_g": 150, "max_g": 230 },
         { "id": "egg", "g": 20 },
@@ -237,6 +300,15 @@
         "Сварете картофите и ги намачкайте с млякото и маслото.",
         "Сервирайте кюфтетата с пюрето."
       ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": ["stovetop", "airfryer"],
+          "steps": {
+            "2": "Оформете кюфтета, намажете ги с олиото и ги печете в air fryer на 190 °C 10–12 минути, като ги обърнете по средата."
+          }
+        }
+      ],
       "tags": ["high_protein", "family"]
     },
     {
@@ -244,6 +316,7 @@
       "name": "Скариди саганаки с домати и сирене",
       "meal_types": ["lunch", "dinner"], "protein": "seafood", "cuisine": "international",
       "prep_min": 10, "cook_min": 20,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "shrimp", "min_g": 130, "max_g": 220 },
         { "id": "tomatoes_canned", "g": 150 },
@@ -268,6 +341,7 @@
       "name": "Паста с риба тон и домати",
       "meal_types": ["lunch", "dinner"], "protein": "fish", "cuisine": "international",
       "prep_min": 5, "cook_min": 15,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "pasta", "min_g": 70, "max_g": 110 },
         { "id": "tuna_canned_water", "min_g": 80, "max_g": 150 },
@@ -292,6 +366,7 @@
       "name": "Риба плакия",
       "meal_types": ["lunch", "dinner"], "protein": "fish", "cuisine": "bulgarian",
       "prep_min": 15, "cook_min": 35,
+      "equipment": ["stovetop", "oven"],
       "ingredients": [
         { "id": "white_fish", "min_g": 150, "max_g": 250 },
         { "id": "onion", "g": 80 },
@@ -318,6 +393,7 @@
       "name": "Ориз със скариди и зеленчуци",
       "meal_types": ["lunch", "dinner"], "protein": "seafood", "cuisine": "international",
       "prep_min": 10, "cook_min": 25,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "shrimp", "min_g": 120, "max_g": 200 },
         { "id": "rice_white", "min_g": 60, "max_g": 90 },
@@ -344,6 +420,7 @@
       "name": "Рибни такос с хрупкаво зеле",
       "meal_types": ["lunch", "dinner"], "protein": "fish", "cuisine": "international",
       "prep_min": 15, "cook_min": 12,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "white_fish", "min_g": 130, "max_g": 200 },
         { "id": "tortilla", "min_g": 60, "max_g": 120, "step_g": 60 },
@@ -369,6 +446,7 @@
       "name": "Сьомга терияки с ориз и броколи",
       "meal_types": ["lunch", "dinner"], "protein": "fish", "cuisine": "international",
       "prep_min": 10, "cook_min": 20,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "salmon", "min_g": 120, "max_g": 200 },
         { "id": "rice_white", "min_g": 50, "max_g": 90 },

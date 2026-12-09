@@ -9,6 +9,7 @@ import {
   ACTIVITY_OPTIONS,
   ALLERGEN_OPTIONS,
   BREAKFAST_OPTIONS,
+  EQUIPMENT_OPTIONS,
   EXCLUDE_OPTIONS,
   GOAL_OPTIONS,
   MODE_OPTIONS,
@@ -20,6 +21,7 @@ import {
   type ShoppingStyle,
 } from "@/lib/profile/options";
 import { targetsOverrideSchema } from "@/lib/profile/schema";
+import type { Equipment } from "@/lib/recipes/equipment";
 import { PlanLoading } from "@/components/PlanLoading";
 import type { TeaserRecipe } from "@/lib/recipes/teaser";
 import { usePlanGenerator } from "../usePlanGenerator";
@@ -39,6 +41,8 @@ export interface SettingsValues {
   pantry: string[];
   breakfast_style: BreakfastStyle;
   shopping_style: ShoppingStyle;
+  /** Kitchen equipment (profiles.options.equipment). */
+  equipment: Equipment[];
   manual: boolean;
   kcal_min: string;
   kcal_max: string;
@@ -123,6 +127,7 @@ export function PlanSettingsForm({ initial, teaser = [] }: { initial: SettingsVa
         pantry: v.pantry,
         breakfast_style: v.breakfast_style,
         shopping_style: v.shopping_style,
+        equipment: v.equipment,
         targets: v.manual ? { mode: "manual", kcal_min: v.kcal_min, kcal_max: v.kcal_max, protein_min: v.protein_min } : { mode: "auto" },
       });
       if (res.error) return gen.setError(res.error);
@@ -306,6 +311,18 @@ export function PlanSettingsForm({ initial, teaser = [] }: { initial: SettingsVa
             />
           ))}
         </div>
+      </section>
+
+      <section className="card flex flex-col gap-3" aria-labelledby="s-kitchen">
+        <h2 id="s-kitchen" className="text-lg font-semibold">
+          {t("kitchen")}
+        </h2>
+        <p className="text-sm text-subtle">{t("kitchenNote")}</p>
+        <Chips
+          options={chips("equipment", EQUIPMENT_OPTIONS)}
+          selected={v.equipment}
+          onToggle={(x) => set("equipment", toggle(v.equipment, x) as Equipment[])}
+        />
       </section>
 
       <details className="card flex flex-col gap-3">

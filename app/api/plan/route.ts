@@ -10,7 +10,8 @@ import { resolveTargets } from "@/lib/planner/targets";
 import { generatePlan, NO_RECIPES_MESSAGE_BG, type PlanDay, type PlanResult } from "@/lib/planner/plan";
 import { loadPlannerData } from "@/lib/planner/load";
 import { planWeekStart } from "@/lib/planner/week";
-import { nutritionMode, planStyles } from "@/lib/profile/options";
+import { equipmentOf, nutritionMode, planStyles } from "@/lib/profile/options";
+import { EQUIPMENT } from "@/lib/recipes/equipment";
 import { isComplete, type ProfileRow } from "@/lib/profile/schema";
 import { createClient } from "@/lib/supabase/server";
 
@@ -23,7 +24,8 @@ const GUEST_PLANS_PER_DAY = 10;
 type Translator = Awaited<ReturnType<typeof getTranslations>>;
 
 /** The user-facing "no plan" error in the user's language, built from the planner's reason (its `message` is Bulgarian). */
-function failure(res: Extract<PlanResult, { ok: false }>, budget: number, t: Translator, locale: string): AppError {
+/** `fewEquipment`: the user left some kitchen equipment out, so fewer recipes were usable. */
+function failure(res: Extract<PlanResult, { ok: false }>, budget: number, t: Translator, locale: string, fewEquipment = false): AppError {
   // Same rounding as budgetMessageBg: bg "80,5 €", en "€80.5".
   const money = (n: number) => (locale === "en" ? `€${num(n, locale, 2)}` : `${num(n, locale, 2)} €`);
   const no = (code: ErrorCode, message: string, details?: Record<string, unknown>) => new AppError(422, code, message, details);
@@ -32,7 +34,10 @@ function failure(res: Extract<PlanResult, { ok: false }>, budget: number, t: Tra
       min_budget_eur: res.min_budget_eur,
     });
   if (res.reason === "timeout") return no("timeout", t("timeout"));
-  if (res.reason === "no_recipes" || res.message === NO_RECIPES_MESSAGE_BG) return no("no_recipes", t("noRecipes"));
+  const noRecipes = res.reason === "no_recipes" || res.message === NO_RECIPES_MESSAGE_BG;
+  // Fewer appliances = fewer recipes: say what to change. Budget and timeout keep their own messages (above).
+  if (fewEquipment && (noRecipes || res.reason === "no_meal_plan")) return no("no_recipes", t("noRecipesEquipment"));
+  if (noRecipes) return no("no_recipes", t("noRecipes"));
   return no("no_plan", t("noPlan"), { reason: res.reason });
 }
 
@@ -100,6 +105,7 @@ export const POST = apiHandler("POST /api/plan", async ({ log }) => {
     targets_override: targets,
     avoid_recipes: avoid,
     ...planStyles(profile.options),
+    equipment: equipmentOf(profile.options),
     // A new random seed for every plan: different weeks for different people and for each "new plan". Saved in
     // plans.solver, so a plan can be made again.
     variety_seed: Math.floor(Math.random() * 2 ** 31),
@@ -128,7 +134,7 @@ export const POST = apiHandler("POST /api/plan", async ({ log }) => {
       goal: profile.goal,
       nutrition_mode: body.nutrition_mode,
     });
-    throw failure(res, profile.budget_eur, t, locale);
+    throw failure(res, profile.budget_eur, t, locale, planProfile.equipment.length < EQUIPMENT.length);
   }
 
   const out = res.output;

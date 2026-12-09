@@ -41,6 +41,8 @@ export interface RecipeImage {
   credit?: string;
   score: number;
   fetched: string;
+  /** Imported by scripts/import_generated_images.ts: never replaced or removed here, even with --force. */
+  generated?: boolean;
 }
 
 // Wikimedia Commons: an override may be a Commons file page (https://commons.wikimedia.org/wiki/File:...).
@@ -160,7 +162,7 @@ async function main() {
   const recipes = readJson<{ recipes: { id: string; name: string }[] }>(path.join(ROOT, "data", "recipes.json"), { recipes: [] }).recipes;
   const db = readJson<Record<string, RecipeImage>>(DB, {});
   const overrides = readJson<Record<string, string | null>>(OVERRIDES, {});
-  const todo = recipes.filter((r) => (ONLY ? r.id === ONLY : FORCE || !db[r.id]));
+  const todo = recipes.filter((r) => !db[r.id]?.generated && (ONLY ? r.id === ONLY : FORCE || !db[r.id]));
   console.log(`${todo.length} recipes to do${DRY ? " (dry run)" : ""}`);
   const today = new Date().toISOString().slice(0, 10);
 

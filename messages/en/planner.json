@@ -1,6 +1,7 @@
 {
   "noPlan": "We couldn’t put together a plan with these settings. Try a bigger budget, fewer exclusions or a wider calorie range.",
   "noRecipes": "We don’t have enough recipes that fit your diet and exclusions while also meeting your daily targets. Try fewer exclusions or a wider calorie range.",
+  "noRecipesEquipment": "We don’t have enough recipes for the equipment you chose and your exclusions. Add an appliance under “What do you cook with?” or remove an exclusion.",
   "timeout": "We couldn’t put the plan together in time. Please try again — the second attempt usually works.",
   "guestLimit": "You’ve made a lot of plans today. Continue with Google to make more, or try again tomorrow.",
   "budgetTooLow": "We couldn’t fit a weekly plan with your targets into a budget of {budget}. The cheapest plan we found is about {min}. Raise the budget and try again.",

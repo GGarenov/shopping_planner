@@ -12,6 +12,7 @@
   "kcalMax": "At most 5000 kcal",
   "proteinRange": "Protein 30–300 g",
   "kcalSpan": "The range must be at least 100 kcal",
+  "equipmentRequired": "Choose at least one",
   "invalidData": "Invalid data",
   "invalidValues": "Invalid values",
   "saveFailed": "Couldn't save. Please try again.",

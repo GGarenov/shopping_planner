@@ -8,6 +8,7 @@ import {
   ACTIVITY_OPTIONS,
   ALLERGEN_OPTIONS,
   BREAKFAST_OPTIONS,
+  EQUIPMENT_OPTIONS,
   EXCLUDE_OPTIONS,
   GOAL_OPTIONS,
   MODE_OPTIONS,
@@ -22,6 +23,7 @@ import { errorKey, profileInputSchema, type ErrorKey } from "@/lib/profile/schem
 import { BudgetField, Chips, Choice, NumberField } from "@/components/form/fields";
 import { usePlanGenerator } from "@/app/plan/usePlanGenerator";
 import { PlanLoading } from "@/components/PlanLoading";
+import type { Equipment } from "@/lib/recipes/equipment";
 import type { TeaserRecipe } from "@/lib/recipes/teaser";
 import { createClient } from "@/lib/supabase/client";
 import { saveProfile } from "./actions";
@@ -40,6 +42,7 @@ export interface WizardValues {
   pantry: string[];
   breakfast_style: BreakfastStyle;
   shopping_style: ShoppingStyle;
+  equipment: Equipment[];
   consent: boolean;
 }
 
@@ -60,6 +63,7 @@ const STEPS: Step[] = [
   { key: "mode", hint: true, fields: ["nutrition_mode"] },
   { key: "budget", hint: true, fields: ["budget_eur"] },
   { key: "style", hint: true, fields: ["breakfast_style", "shopping_style"] },
+  { key: "kitchen", hint: true, fields: ["equipment"] },
   { key: "exclude", hint: true, fields: ["exclude_tags", "allergens"] },
   { key: "pantry", hint: true, fields: ["pantry"] },
   { key: "consent", fields: ["consent"] },
@@ -206,7 +210,7 @@ function StepBody({
 }) {
   const t = useTranslations("onboarding");
   const to = useTranslations("options");
-  const chips = (opts: { value: string }[], group: "exclude" | "allergen" | "pantry") =>
+  const chips = (opts: { value: string }[], group: "exclude" | "allergen" | "pantry" | "equipment") =>
     opts.map((o) => ({ value: o.value, label: to(`${group}.${o.value}`) }));
   switch (step) {
     case "sex":
@@ -301,6 +305,14 @@ function StepBody({
             ))}
           </div>
         </>
+      );
+    case "kitchen":
+      return (
+        <Chips
+          options={chips(EQUIPMENT_OPTIONS, "equipment")}
+          selected={values.equipment}
+          onToggle={(v) => set("equipment", toggle(values.equipment, v) as Equipment[])}
+        />
       );
     case "exclude":
       return (

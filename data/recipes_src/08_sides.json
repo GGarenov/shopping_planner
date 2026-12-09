@@ -6,6 +6,7 @@
       "name": "Шопска салата",
       "meal_types": ["side"], "protein": "dairy", "cuisine": "bulgarian",
       "prep_min": 10, "cook_min": 0,
+      "equipment": [],
       "ingredients": [
         { "id": "tomato", "min_g": 120, "max_g": 200 },
         { "id": "cucumber", "min_g": 80, "max_g": 150 },
@@ -29,6 +30,7 @@
       "name": "Снежанка",
       "meal_types": ["side", "snack"], "protein": "dairy", "cuisine": "bulgarian",
       "prep_min": 10, "cook_min": 0,
+      "equipment": [],
       "ingredients": [
         { "id": "greek_yogurt", "min_g": 100, "max_g": 200, "note": "или цедено кисело мляко" },
         { "id": "cucumber", "min_g": 80, "max_g": 150 },
@@ -50,6 +52,7 @@
       "name": "Таратор",
       "meal_types": ["side", "lunch"], "protein": "dairy", "cuisine": "bulgarian",
       "prep_min": 10, "cook_min": 0,
+      "equipment": [],
       "ingredients": [
         { "id": "yogurt_whole", "min_g": 150, "max_g": 250 },
         { "id": "cucumber", "min_g": 80, "max_g": 150 },
@@ -72,6 +75,7 @@
       "name": "Пилешка супа със застройка",
       "meal_types": ["side", "lunch", "dinner"], "protein": "chicken", "cuisine": "bulgarian",
       "prep_min": 10, "cook_min": 40, "batch_servings": 4, "keeps_days": 3,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "chicken_breast", "min_g": 60, "max_g": 120 },
         { "id": "carrot", "g": 40 },
@@ -97,6 +101,7 @@
       "name": "Пилешка супа с ориз и лимон",
       "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "international",
       "prep_min": 10, "cook_min": 40, "batch_servings": 4, "keeps_days": 3,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "chicken_breast", "min_g": 100, "max_g": 170 },
         { "id": "rice_white", "min_g": 25, "max_g": 40 },
@@ -120,6 +125,7 @@
       "name": "Супа топчета",
       "meal_types": ["lunch", "dinner"], "protein": "mixed_meat", "cuisine": "bulgarian",
       "prep_min": 20, "cook_min": 35, "batch_servings": 4, "keeps_days": 3,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "minced_mixed", "min_g": 100, "max_g": 160 },
         { "id": "rice_white", "g": 25 },
@@ -147,6 +153,7 @@
       "name": "Рибена чорба",
       "meal_types": ["lunch", "dinner"], "protein": "fish", "cuisine": "bulgarian",
       "prep_min": 15, "cook_min": 35, "batch_servings": 4, "keeps_days": 2,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "white_fish", "min_g": 120, "max_g": 200 },
         { "id": "potato", "g": 80 },
@@ -173,6 +180,7 @@
       "name": "Курбан чорба с телешко",
       "meal_types": ["lunch", "dinner"], "protein": "beef", "cuisine": "bulgarian",
       "prep_min": 15, "cook_min": 100, "batch_servings": 4, "keeps_days": 3,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "beef_steak", "min_g": 120, "max_g": 200 },
         { "id": "onion", "g": 40 },
@@ -199,6 +207,7 @@
       "name": "Крем супа от тиква и червена леща",
       "meal_types": ["lunch", "dinner"], "protein": "legumes", "cuisine": "international",
       "prep_min": 10, "cook_min": 30, "batch_servings": 3, "keeps_days": 3,
+      "equipment": ["stovetop", "blender"],
       "ingredients": [
         { "id": "pumpkin", "g": 150 },
         { "id": "lentils_red", "min_g": 60, "max_g": 90 },
@@ -224,6 +233,7 @@
       "name": "Крем супа от броколи с пилешко",
       "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "international",
       "prep_min": 10, "cook_min": 30, "batch_servings": 3, "keeps_days": 3,
+      "equipment": ["stovetop", "blender"],
       "ingredients": [
         { "id": "broccoli_fresh", "min_g": 150, "max_g": 250 },
         { "id": "chicken_breast", "min_g": 100, "max_g": 160 },

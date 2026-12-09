@@ -14,6 +14,7 @@
 // interrupt callbacks). Tried and dropped: whole-pack costs inside stage 1 — HiGHS WASM can't solve that in seconds.
 // scripts/plan.mjs is a CLI wrapper around this file.
 // Imports use .ts extensions so Node can run this file directly (type stripping) from scripts/.
+import { BASE_WAY, pickWay, type RecipeAlternative } from "../recipes/equipment.ts";
 import { getHighs } from "./highs.ts";
 import { computeTargets, type Activity, type Goal, type NutritionMode, type Sex, type Targets } from "./targets.ts";
 
@@ -49,6 +50,11 @@ export interface Recipe {
   protein?: string;
   treat?: boolean;
   tags?: string[];
+  /** Ingredient tags of the required ingredients ("legumes", "pork", …), from build_recipes.mjs. */
+  exclusion_tags?: string[];
+  /** Kitchen equipment the recipe as written needs, and other ways to cook it (lib/recipes/equipment.ts). */
+  equipment?: string[];
+  alternatives?: RecipeAlternative[];
   ingredients: RecipeIngredient[];
   [k: string]: unknown;
 }
@@ -121,6 +127,12 @@ export interface PlanProfile {
   min_fish_per_week?: number;
   /** Red meat (pork, beef, minced meat) lunches/dinners per week (default: no limit; Mediterranean 1). */
   max_red_meat_per_week?: number;
+  /** Meals with legumes per week, any slot (default DEFAULT_MAX_LEGUMES_PER_WEEK; null = no limit). No limit by
+   *  default for vegetarian and vegan diets, where legumes are the main protein. */
+  max_legumes_per_week?: number | null;
+  /** Kitchen equipment the user has (lib/recipes/equipment.ts). null/undefined = everything. A recipe is used only
+   *  when one of its ways to cook it needs nothing else. */
+  equipment?: string[] | null;
   no_same_protein_per_day?: boolean;
   candidates_per_slot?: number;
   products_per_ingredient?: number;
@@ -204,6 +216,8 @@ export interface PlanMeal extends Macros {
   recipe_id: string;
   recipe: string;
   items: PlanItem[];
+  /** How to cook it with the user's equipment, when not as written: an alternative's id (e.g. "airfryer"). */
+  way?: string;
 }
 export interface PlanDay extends Macros {
   day: string;
@@ -281,6 +295,10 @@ const SLOT_TYPES: Record<Slot, string[]> = { breakfast: ["breakfast"], lunch: ["
 const MAIN_PROTEINS = new Set(["chicken", "turkey", "pork", "beef", "mixed_meat", "fish", "seafood"]);
 const FISH = new Set(["fish", "seafood"]);
 export const RED_MEAT = new Set(["pork", "beef", "mixed_meat"]);
+/** Default cap on meals with legumes (beans, lentils, chickpeas) per week: cheap protein made them half the mains. */
+export const DEFAULT_MAX_LEGUMES_PER_WEEK = 2;
+/** A recipe with legumes as a required ingredient (build_recipes.mjs derives exclusion_tags from those). */
+export const hasLegumes = (r: Recipe) => !!r.exclusion_tags?.includes("legumes");
 const ROUNDING_MARGIN_KCAL = 5;
 const ROUNDING_MARGIN_PROTEIN_G = 1;
 
@@ -385,6 +403,8 @@ interface UsableItem extends RecipeIngredient {
 }
 interface UsableRecipe extends Recipe {
   items: UsableItem[];
+  /** The way to cook it with the user's equipment (BASE_WAY = as written). */
+  way: string;
   _score?: number;
 }
 
@@ -394,6 +414,9 @@ export const CHEAPEST: Partial<PlanProfile> = {
   variety_seed: null,
   breakfast_style: null,
   max_repeats_per_slot: {},
+  // Beans and lentils are the cheapest protein: a tight budget gets them rather than "budget too low". An exclusion
+  // ("Не ям: Бобови") still applies.
+  max_legumes_per_week: null,
 };
 
 /**
@@ -475,8 +498,14 @@ async function generatePlanOnce(input: PlanInput, now: () => number = Date.now):
     !!ing && ![...(ing.tags || []), ...(ing.allergens || [])].some((t) => banned.has(t)) && (!diet || !!ing.diets?.includes(diet));
   const usable: UsableRecipe[] = [];
   const dropped: string[] = [];
+  let noEquipment = 0;
   for (const r of recipesAll) {
     if (r.meal_types.every((m) => m === "side")) continue;
+    const way = pickWay(r, profile.equipment);
+    if (!way) {
+      noEquipment++;
+      continue;
+    }
     const items: UsableItem[] = [];
     let ok = true;
     for (const it of r.ingredients) {
@@ -490,7 +519,7 @@ async function generatePlanOnce(input: PlanInput, now: () => number = Date.now):
       }
       items.push({ ...it, ing: ing! });
     }
-    if (ok) usable.push({ ...r, items });
+    if (ok) usable.push({ ...r, items, way: way.id });
   }
 
   // ---------- 4. prefilter: best candidates per slot ----------
@@ -522,6 +551,9 @@ async function generatePlanOnce(input: PlanInput, now: () => number = Date.now):
   const maxRedMeat = [profile.max_red_meat_per_week, modeRule.max_red_meat != null ? perWeek(modeRule.max_red_meat) : undefined]
     .filter((x): x is number => x != null)
     .reduce<number | null>((a, x) => (a == null ? x : Math.min(a, x)), null);
+  const meatFree = diet === "vegetarian" || diet === "vegan";
+  const maxLegumes =
+    profile.max_legumes_per_week !== undefined ? profile.max_legumes_per_week : meatFree ? null : perWeek(DEFAULT_MAX_LEGUMES_PER_WEEK);
   const candidates = {} as Record<Slot, UsableRecipe[]>;
   for (const s of slots) {
     const pool = usable.filter((r) => r.meal_types.some((m) => SLOT_TYPES[s].includes(m))).sort((a, b) => a._score! - b._score!);
@@ -540,6 +572,12 @@ async function generatePlanOnce(input: PlanInput, now: () => number = Date.now):
         .forEach((r) => pick.add(r));
     }
     if (s === "lunch" || s === "dinner") {
+      // With the legume cap, the cheapest mains alone (mostly beans and lentils) would leave too little to choose from.
+      if (maxLegumes != null)
+        pool
+          .filter((r) => !r.treat && !hasLegumes(r))
+          .slice(0, k)
+          .forEach((r) => pick.add(r));
       pool
         .filter((r) => FISH.has(r.protein ?? ""))
         .slice(0, Math.max(3, minFish + 2))
@@ -570,7 +608,7 @@ async function generatePlanOnce(input: PlanInput, now: () => number = Date.now):
       ok: false,
       reason: "no_recipes",
       message: NO_RECIPES_MESSAGE_BG,
-      log: [`no recipes for some slot; dropped: ${dropped.length}`],
+      log: [`no recipes for some slot; dropped: ${dropped.length}, without the equipment: ${noEquipment}`],
     };
   }
 
@@ -662,7 +700,7 @@ async function generatePlanOnce(input: PlanInput, now: () => number = Date.now):
 
   log.push(`Targets: ${T.kcal_min}-${T.kcal_max} kcal/day, protein >= ${T.protein_min} g/day, budget ${profile.budget_eur} EUR`);
   log.push(
-    `Recipes: ${usable.length} usable (${dropped.length} dropped); candidates: ${slots.map((s) => `${s} ${candidates[s].length}`).join(", ")}`,
+    `Recipes: ${usable.length} usable (${dropped.length} dropped, ${noEquipment} without the equipment); candidates: ${slots.map((s) => `${s} ${candidates[s].length}`).join(", ")}`,
   );
 
   // ---------- 5. stage 1: choose meals ----------
@@ -789,6 +827,13 @@ async function generatePlanOnce(input: PlanInput, now: () => number = Date.now):
         mains.filter((v) => RED_MEAT.has(v.r.protein ?? "")).map((v) => term(1, v.name)),
         "<=",
         maxRedMeat,
+      );
+    // Legume cap (any slot). Like the red-meat cap, dropped at level 0 when it makes a plan impossible.
+    if (maxLegumes != null && level > 0)
+      m1.add(
+        s1.X.filter((v) => hasLegumes(v.r)).map((v) => term(1, v.name)),
+        "<=",
+        maxLegumes,
       );
     return { m1, s1, weekly };
   }
@@ -921,7 +966,14 @@ async function generatePlanOnce(input: PlanInput, now: () => number = Date.now):
           }))
           .filter((i) => i.grams > 0);
         const n = (m: Macro) => Math.round(items.reduce((a, i) => a + macroPerG(d, i.id, m) * i.grams, 0) * 10) / 10;
-        meals.push({ slot: s, recipe_id: r.id, recipe: r.name, items, ...(Object.fromEntries(MACROS.map((m) => [m, n(m)])) as Macros) });
+        meals.push({
+          slot: s,
+          recipe_id: r.id,
+          recipe: r.name,
+          items,
+          ...(Object.fromEntries(MACROS.map((m) => [m, n(m)])) as Macros),
+          ...(r.way !== BASE_WAY ? { way: r.way } : {}),
+        });
       }
       const sum = (m: Macro) => Math.round(meals.reduce((a, x) => a + x[m], 0));
       plan.push({ day: DAY_BG[d % 7]!, meals, ...(Object.fromEntries(MACROS.map((m) => [m, sum(m)])) as Macros) });

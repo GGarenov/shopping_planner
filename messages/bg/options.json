@@ -39,7 +39,9 @@
     "eggs": "Яйца",
     "dairy": "Млечни продукти",
     "gluten": "Глутен",
-    "nuts": "Ядки"
+    "nuts": "Ядки",
+    "legumes": "Бобови (боб, леща, нахут)",
+    "pasta": "Паста"
   },
   "allergen": {
     "gluten": "Глутен",
@@ -72,5 +74,12 @@
     "mustard": "Горчица",
     "garlic": "Чесън",
     "lemon": "Лимон"
+  },
+  "equipment": {
+    "stovetop": "Котлон / тиган",
+    "oven": "Фурна",
+    "airfryer": "Air fryer",
+    "microwave": "Микровълнова",
+    "blender": "Блендер / пасатор"
   }
 }

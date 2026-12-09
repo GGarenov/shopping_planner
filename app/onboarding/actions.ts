@@ -15,14 +15,15 @@ export async function saveProfile(input: unknown): Promise<SaveProfileResult> {
   if (!parsed.success) return { error: t(errorKey(parsed.error.issues[0]?.message)) };
 
   const { supabase, user, profile } = await getUserAndProfile();
-  // consent and the two plan styles are stored in options, not columns
-  const { consent: _consent, breakfast_style, shopping_style, ...fields } = parsed.data;
+  // consent, the two plan styles and the kitchen equipment are stored in options, not columns
+  const { consent: _consent, breakfast_style, shopping_style, equipment, ...fields } = parsed.data;
   void _consent;
   const options = {
     ...(profile?.options ?? {}),
     consent_at: profile?.options?.consent_at ?? new Date().toISOString(),
     breakfast_style,
     shopping_style,
+    equipment,
   };
 
   const diet = dietForMode(fields.nutrition_mode, profile?.diet);

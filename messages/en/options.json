@@ -36,7 +36,9 @@
     "eggs": "Eggs",
     "dairy": "Dairy",
     "gluten": "Gluten",
-    "nuts": "Nuts"
+    "nuts": "Nuts",
+    "legumes": "Legumes (beans, lentils, chickpeas)",
+    "pasta": "Pasta"
   },
   "allergen": {
     "gluten": "Gluten",
@@ -69,5 +71,12 @@
     "mustard": "Mustard",
     "garlic": "Garlic",
     "lemon": "Lemon"
+  },
+  "equipment": {
+    "stovetop": "Hob / pan",
+    "oven": "Oven",
+    "airfryer": "Air fryer",
+    "microwave": "Microwave",
+    "blender": "Blender"
   }
 }

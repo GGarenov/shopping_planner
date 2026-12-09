@@ -10,6 +10,10 @@
     "budget": { "title": "Weekly budget", "hint": "How much you want to spend on food at eBag per week." },
     "mode": { "title": "How do you want to eat?", "hint": "You can change this any time you make a new plan." },
     "style": { "title": "What should your week look like?", "hint": "You can change these any time you make a new plan." },
+    "kitchen": {
+      "title": "What do you cook with?",
+      "hint": "We’ll pick recipes you can make with these. If you have an air fryer, oven recipes that work in it come with air fryer times and temperatures."
+    },
     "exclude": { "title": "Exclusions and allergies", "hint": "Recipes with these products won't be in the plan." },
     "pantry": { "title": "What do you have at home?", "hint": "These products are used in recipes but not bought." },
     "consent": { "title": "Last step" }

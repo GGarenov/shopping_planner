@@ -30,6 +30,12 @@ const PROTEINS = new Set([
   "tofu",
   "none",
 ]);
+/**
+ * Kitchen equipment a recipe needs (agents/bug_fix_and_improvements.md, stage B). `equipment` lists everything the
+ * recipe as written needs ([] = no cooking). `alternatives` are other ways to cook it, e.g. in an air fryer instead
+ * of the oven: { id, equipment: the full list for that way, steps: { "<step number from 1>": "replacement text" } }.
+ */
+const EQUIPMENT = new Set(["stovetop", "oven", "airfryer", "microwave", "blender"]);
 const MACROS = ["kcal", "protein_g", "fat_g", "carbs_g", "fiber_g"];
 const DIETS = ["vegan", "vegetarian", "pescatarian"];
 
@@ -38,6 +44,33 @@ const errors = [],
 const err = (r, m) => errors.push(`${r}: ${m}`);
 const warn = (r, m) => warnings.push(`${r}: ${m}`);
 const round = (x) => Math.round(x * 10) / 10;
+
+const sameSet = (a, b) => a.length === b.length && a.every((x) => b.includes(x));
+function checkEquipmentList(id, list, where) {
+  if (!Array.isArray(list)) return err(id, `${where}: equipment must be a list`);
+  for (const e of list) if (!EQUIPMENT.has(e)) err(id, `${where}: unknown equipment ${e}`);
+  if (new Set(list).size !== list.length) err(id, `${where}: equipment listed twice`);
+}
+function checkEquipment(id, r) {
+  checkEquipmentList(id, r.equipment, "equipment");
+  if (r.alternatives == null) return;
+  if (!Array.isArray(r.alternatives)) return err(id, "alternatives must be a list");
+  const ids = new Set();
+  for (const a of r.alternatives) {
+    const where = `alternative ${a.id}`;
+    if (!/^[a-z_]+$/.test(a.id ?? "")) err(id, `${where}: id must be lowercase latin letters`);
+    if (ids.has(a.id)) err(id, `${where}: duplicate id`);
+    ids.add(a.id);
+    checkEquipmentList(id, a.equipment, where);
+    if (Array.isArray(a.equipment) && Array.isArray(r.equipment) && sameSet(a.equipment, r.equipment))
+      err(id, `${where}: same equipment as the recipe itself`);
+    for (const [n, text] of Object.entries(a.steps ?? {})) {
+      const i = Number(n);
+      if (!Number.isInteger(i) || i < 1 || i > (r.steps?.length ?? 0)) err(id, `${where}: no step ${n}`);
+      if (typeof text !== "string" || !text.trim()) err(id, `${where}: empty text for step ${n}`);
+    }
+  }
+}
 
 const files = fs
   .readdirSync(SRC)
@@ -58,6 +91,7 @@ for (const file of files) {
     if (!CUISINES.has(r.cuisine)) err(id, `bad cuisine ${r.cuisine}`);
     if (!PROTEINS.has(r.protein)) err(id, `bad protein ${r.protein}`);
     if (!r.steps?.length) err(id, "no steps");
+    checkEquipment(id, r);
 
     const lo = Object.fromEntries(MACROS.map((m) => [m, 0]));
     const hi = Object.fromEntries(MACROS.map((m) => [m, 0]));
@@ -133,6 +167,8 @@ fs.writeFileSync(
         amounts:
           "Grams per serving of raw, edible ingredient (peeled, without bone). min_g/max_g = range the solver may choose; g = fixed; min_g 0 = optional; step_g = whole pieces only (eggs 60 g each).",
         batch_servings: "Smallest sensible batch to cook at once (e.g. a tray of brownies = 8). Leftovers keep for keeps_days.",
+        equipment:
+          "Kitchen equipment the recipe as written needs (stovetop, oven, airfryer, microwave, blender; [] = no cooking). alternatives: other ways to cook it, each with its full equipment list and replacement texts for some steps (keys are step numbers from 1).",
         diets: "Derived: a diet fits if all required ingredients fit it. low_carb = 20 g carbs or less per serving at mid amounts.",
         nutrition_per_serving:
           "Macros with every ingredient at its min and at its max amount (USDA or manual values from ingredients.json).",
@@ -155,3 +191,5 @@ console.log(`Wrote ${recipes.length} recipes to data/recipes.json`);
 console.log("meal types:", by("meal_types"));
 console.log("protein:", by("protein"));
 console.log("diets:", by("diets"));
+console.log("equipment:", by("equipment"));
+console.log("with an air fryer alternative:", recipes.filter((r) => r.alternatives?.some((a) => a.equipment.includes("airfryer"))).length);

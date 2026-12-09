@@ -24,6 +24,7 @@ const initial: SettingsValues = {
   pantry: ["salt"],
   breakfast_style: "mixed",
   shopping_style: "balanced",
+  equipment: ["stovetop", "oven", "airfryer", "microwave", "blender"],
   manual: false,
   kcal_min: "",
   kcal_max: "",
@@ -163,6 +164,20 @@ describe("PlanSettingsForm («Нов план»)", () => {
     await user.click(screen.getByRole("button", { name: "Задай ги ръчно" }));
     expect(screen.getByLabelText("kcal от").nextElementSibling).toBeNull();
     expect(screen.getByLabelText("Протеин поне").nextElementSibling).toHaveTextContent("г на ден");
+  });
+
+  it("«С какво готвиш?»: everything is ticked for older profiles; unticking the oven saves the rest", async () => {
+    const { user } = renderWithIntl(<PlanSettingsForm initial={initial} />);
+    const oven = screen.getByRole("button", { name: "Фурна" });
+    expect(oven).toHaveAttribute("aria-pressed", "true");
+    await user.click(oven);
+    expect(oven).toHaveAttribute("aria-pressed", "false");
+    await user.click(submit());
+    await waitFor(() =>
+      expect(savePlanSettings).toHaveBeenCalledWith(
+        expect.objectContaining({ equipment: ["stovetop", "airfryer", "microwave", "blender"] }),
+      ),
+    );
   });
 
   it("a rejected setting is shown and no plan is made", async () => {

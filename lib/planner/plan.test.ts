@@ -4,6 +4,8 @@ import path from "node:path";
 import { beforeAll, describe, expect, it } from "vitest";
 import {
   breakfastRule,
+  DEFAULT_MAX_LEGUMES_PER_WEEK,
+  hasLegumes,
   budgetMessageBg,
   generatePlan,
   MODE_RULES,
@@ -314,5 +316,129 @@ describe("shopping style Quality / Organic (agents/plan_update.md, Phase 3)", ()
     });
     if (!res.ok) throw new Error(`no plan: ${res.reason} — ${res.log.join(" | ")}`);
     expect(res.output.checkout_eur).toBeLessThanOrEqual(90);
+  }, 180_000);
+});
+
+describe("«Не ям»: бобови и паста (agents/bug_fix_and_improvements.md, етап A)", () => {
+  const ingredients = new Map(data.ingredients.map((i) => [i.id, i]));
+  const recipes = new Map(data.recipes.map((r) => [r.id, r]));
+
+  it("legumes and pasta are tagged on the ingredients and reach the recipes, salads with chickpeas included", () => {
+    for (const id of ["lentils_red", "lentils_brown", "chickpeas_dry", "chickpeas_canned", "beans_white_dry", "beans_canned"])
+      expect(ingredients.get(id)?.tags, id).toContain("legumes");
+    for (const id of ["pasta", "pasta_wholewheat"]) expect(ingredients.get(id)?.tags, id).toContain("pasta");
+    for (const id of ["bob_chorba_dzhodzhen", "leshta_yahniya", "salata_nahut_krastavitsa_domati"])
+      expect(recipes.get(id)?.exclusion_tags, id).toContain("legumes");
+    expect(recipes.get("pasta_boloneze")?.exclusion_tags).toContain("pasta");
+  });
+
+  it("with legumes and pasta excluded, no meal of the week uses them", async () => {
+    const res = await generatePlan({
+      ...data,
+      profile: { ...testProfile, exclude_tags: ["legumes", "pasta"], breakfast_style: "mixed", variety_seed: 5 },
+    });
+    if (!res.ok) throw new Error(`no plan: ${res.reason} — ${res.log.join(" | ")}`);
+    for (const d of res.output.plan)
+      for (const m of d.meals)
+        for (const it of m.items) {
+          const tags = ingredients.get(it.id)?.tags ?? [];
+          expect(tags.includes("legumes") || tags.includes("pasta"), `${m.recipe_id}: ${it.id}`).toBe(false);
+        }
+  }, 180_000);
+});
+
+describe("legume cap (agents/bug_fix_and_improvements.md, A6)", () => {
+  const recipes = new Map(data.recipes.map((r) => [r.id, r]));
+  const legumeMeals = (o: PlanOutput) => o.plan.flatMap((d) => d.meals).filter((m) => hasLegumes(recipes.get(m.recipe_id)!));
+
+  it("by default at most 2 meals with legumes a week (they were half the lunches and dinners)", async () => {
+    expect(DEFAULT_MAX_LEGUMES_PER_WEEK).toBe(2);
+    for (const variety_seed of [1, 3]) {
+      const res = await generatePlan({ ...data, profile: { ...testProfile, breakfast_style: "mixed", variety_seed } });
+      if (!res.ok) throw new Error(`no plan: ${res.reason} — ${res.log.join(" | ")}`);
+      expect(legumeMeals(res.output).length).toBeLessThanOrEqual(2);
+      expect(res.output.solver.variety_relaxed).toBeUndefined();
+    }
+  }, 300_000);
+
+  it("the cap is a setting: null lifts it", async () => {
+    const res = await generatePlan({
+      ...data,
+      profile: { ...testProfile, breakfast_style: "mixed", variety_seed: 1, max_legumes_per_week: null },
+    });
+    if (!res.ok) throw new Error(`no plan: ${res.reason} — ${res.log.join(" | ")}`);
+    expect(legumeMeals(res.output).length).toBeGreaterThan(2);
+  }, 180_000);
+});
+
+describe("kitchen equipment on the recipes (agents/bug_fix_and_improvements.md, stage B)", () => {
+  const EQUIPMENT = ["stovetop", "oven", "airfryer", "microwave", "blender"];
+  type Alt = { id: string; equipment: string[]; steps?: Record<string, string> };
+  const all = data.recipes as ((typeof data.recipes)[number] & { equipment?: string[]; alternatives?: Alt[]; steps: string[] })[];
+  const byId = new Map(all.map((r) => [r.id, r]));
+
+  it("every recipe says what it needs, with known equipment; alternatives replace real steps", () => {
+    for (const r of all) {
+      expect(Array.isArray(r.equipment), r.id).toBe(true);
+      for (const e of r.equipment!) expect(EQUIPMENT, r.id).toContain(e);
+      for (const a of r.alternatives ?? []) {
+        for (const e of a.equipment) expect(EQUIPMENT, `${r.id} / ${a.id}`).toContain(e);
+        for (const n of Object.keys(a.steps ?? {}))
+          expect(Number(n) >= 1 && Number(n) <= r.steps.length, `${r.id} / ${a.id} step ${n}`).toBe(true);
+      }
+    }
+  });
+
+  it("spot checks: salads need nothing, oven dishes say oven, air fryer variants swap the oven out", () => {
+    expect(byId.get("shopska_salata")?.equipment).toEqual([]);
+    expect(byId.get("musaka")?.equipment).toEqual(["stovetop", "oven"]);
+    expect(byId.get("domashen_humus_hlyab_zelenchutsi")?.equipment).toEqual(["blender"]);
+    const af = byId.get("kebapcheta_furna_pecheni_chushki")?.alternatives?.find((a) => a.id === "airfryer");
+    expect(af?.equipment).toEqual(["airfryer"]);
+    expect(af?.steps?.["3"]).toMatch(/200 °C/);
+    // Big trays with liquid do not fit an air fryer.
+    expect(byId.get("musaka")?.alternatives).toBeUndefined();
+  });
+
+  it("with only a stovetop and an air fryer, and no legumes or pasta, there are still enough recipes for every meal", () => {
+    const kit = ["stovetop", "airfryer"];
+    const fits = (r: (typeof all)[number]) =>
+      [r.equipment!, ...(r.alternatives ?? []).map((a) => a.equipment)].some((o) => o.every((e) => kit.includes(e))) &&
+      !r.exclusion_tags?.some((t) => t === "legumes" || t === "pasta");
+    const usable = all.filter(fits);
+    const count = (types: string[]) => usable.filter((r) => r.meal_types.some((m) => types.includes(m))).length;
+    expect(count(["breakfast"])).toBeGreaterThanOrEqual(20);
+    expect(count(["lunch"])).toBeGreaterThanOrEqual(50);
+    expect(count(["dinner"])).toBeGreaterThanOrEqual(50);
+    expect(count(["snack", "dessert"])).toBeGreaterThanOrEqual(15);
+  });
+});
+
+describe("«С какво готвиш?» in the planner (agents/bug_fix_and_improvements.md, stage C)", () => {
+  type Alt = { id: string; equipment: string[] };
+  const byId = new Map(
+    (data.recipes as ((typeof data.recipes)[number] & { equipment?: string[]; alternatives?: Alt[] })[]).map((r) => [r.id, r]),
+  );
+
+  it("stovetop + air fryer, no legumes or pasta: every meal can be cooked with them, oven dishes come as air fryer", async () => {
+    const kit = ["stovetop", "airfryer"];
+    const res = await generatePlan({
+      ...data,
+      profile: { ...testProfile, equipment: kit, exclude_tags: ["legumes", "pasta"], breakfast_style: "mixed", variety_seed: 2 },
+    });
+    if (!res.ok) throw new Error(`no plan: ${res.reason} — ${res.log.join(" | ")}`);
+    const meals = res.output.plan.flatMap((d) => d.meals);
+    for (const m of meals) {
+      const r = byId.get(m.recipe_id)!;
+      const used = m.way ? r.alternatives!.find((a) => a.id === m.way)!.equipment : (r.equipment ?? []);
+      for (const e of used) expect(kit, `${m.recipe_id} (${m.way ?? "as written"})`).toContain(e);
+    }
+    // Recipes written for the oven are there only by their air fryer way.
+    for (const m of meals.filter((x) => byId.get(x.recipe_id)!.equipment?.includes("oven"))) expect(m.way, m.recipe_id).toBe("airfryer");
+  }, 180_000);
+
+  it("a kitchen that can cook almost nothing gets no plan instead of an impossible one", async () => {
+    const res = await generatePlan({ ...data, profile: { ...testProfile, equipment: ["microwave"], diagnose: false } });
+    expect(res.ok).toBe(false);
   }, 180_000);
 });

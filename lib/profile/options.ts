@@ -4,6 +4,7 @@
 // options.mode.<v>.label/.hint, options.exclude.<v>, options.allergen.<v>, options.pantry.<v>.
 import type { BreakfastStyle, ShoppingStyle } from "@/lib/planner/plan";
 import type { Activity, Goal, NutritionMode, Sex } from "@/lib/planner/targets";
+import { EQUIPMENT, type Equipment } from "@/lib/recipes/equipment";
 
 export type { BreakfastStyle, NutritionMode, ShoppingStyle };
 
@@ -81,6 +82,22 @@ export function planStyles(options: Record<string, unknown> | null | undefined):
   };
 }
 
+/** Kitchen equipment (labels: options.equipment.<v>). Stored in profiles.options.equipment; at least one. */
+export const EQUIPMENT_OPTIONS: { value: Equipment; label: string }[] = [
+  { value: "stovetop", label: "Котлон / тиган" },
+  { value: "oven", label: "Фурна" },
+  { value: "airfryer", label: "Air fryer" },
+  { value: "microwave", label: "Микровълнова" },
+  { value: "blender", label: "Блендер / пасатор" },
+];
+
+/** The user's equipment from profiles.options; everything for profiles made before the question existed. */
+export function equipmentOf(options: Record<string, unknown> | null | undefined): Equipment[] {
+  const e = options?.equipment;
+  const list = Array.isArray(e) ? EQUIPMENT.filter((x) => e.includes(x)) : [];
+  return list.length ? list : [...EQUIPMENT];
+}
+
 /** Ingredient `tags` the user can exclude ("I don't eat …"). */
 export const EXCLUDE_OPTIONS: { value: string; label: string }[] = [
   { value: "pork", label: "Свинско" },
@@ -92,6 +109,8 @@ export const EXCLUDE_OPTIONS: { value: string; label: string }[] = [
   { value: "dairy", label: "Млечни продукти" },
   { value: "gluten", label: "Глутен" },
   { value: "nuts", label: "Ядки" },
+  { value: "legumes", label: "Бобови (боб, леща, нахут)" },
+  { value: "pasta", label: "Паста" },
 ];
 
 /** Ingredient `allergens` (EU list subset present in the data). */

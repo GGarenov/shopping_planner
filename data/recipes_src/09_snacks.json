@@ -6,6 +6,7 @@
       "name": "Хумус със зеленчукови пръчици",
       "meal_types": ["snack"], "protein": "legumes", "cuisine": "international",
       "prep_min": 10, "cook_min": 0, "batch_servings": 4, "keeps_days": 4,
+      "equipment": ["blender"],
       "ingredients": [
         { "id": "chickpeas_canned", "min_g": 80, "max_g": 150, "note": "отцеден" },
         { "id": "tahini", "min_g": 10, "max_g": 20 },
@@ -28,6 +29,7 @@
       "name": "Извара с ябълка и канела",
       "meal_types": ["snack", "breakfast"], "protein": "dairy", "cuisine": "fitness",
       "prep_min": 5, "cook_min": 0,
+      "equipment": [],
       "ingredients": [
         { "id": "cottage_cheese_lowfat", "min_g": 120, "max_g": 250 },
         { "id": "apple", "min_g": 100, "max_g": 180 },
@@ -45,6 +47,7 @@
       "name": "Кисело мляко с орехи и мед",
       "meal_types": ["snack", "breakfast"], "protein": "dairy", "cuisine": "bulgarian",
       "prep_min": 2, "cook_min": 0,
+      "equipment": [],
       "ingredients": [
         { "id": "yogurt_whole", "min_g": 150, "max_g": 250 },
         { "id": "walnuts", "min_g": 10, "max_g": 25 },
@@ -60,6 +63,7 @@
       "name": "Ябълка с фъстъчено масло",
       "meal_types": ["snack"], "protein": "legumes", "cuisine": "fitness",
       "prep_min": 2, "cook_min": 0,
+      "equipment": [],
       "ingredients": [
         { "id": "apple", "min_g": 120, "max_g": 200 },
         { "id": "peanut_butter", "min_g": 10, "max_g": 25 }
@@ -74,6 +78,7 @@
       "name": "Оризовки с извара и домат",
       "meal_types": ["snack"], "protein": "dairy", "cuisine": "fitness",
       "prep_min": 3, "cook_min": 0,
+      "equipment": [],
       "ingredients": [
         { "id": "rice_cakes", "min_g": 18, "max_g": 36, "step_g": 9, "note": "2–4 броя" },
         { "id": "cottage_cheese_lowfat", "min_g": 80, "max_g": 150 },
@@ -92,6 +97,7 @@
       "name": "Варени яйца с краставица",
       "meal_types": ["snack"], "protein": "eggs", "cuisine": "fitness",
       "prep_min": 2, "cook_min": 9, "keeps_days": 3,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "egg", "min_g": 60, "max_g": 180, "step_g": 60 },
         { "id": "cucumber", "min_g": 100, "max_g": 200 },
@@ -108,6 +114,7 @@
       "name": "Плодова салата с кисело мляко",
       "meal_types": ["snack", "breakfast", "dessert"], "protein": "dairy", "cuisine": "international",
       "prep_min": 10, "cook_min": 0,
+      "equipment": [],
       "ingredients": [
         { "id": "apple", "min_g": 60, "max_g": 120 },
         { "id": "banana", "min_g": 50, "max_g": 100 },
@@ -128,6 +135,7 @@
       "name": "Моркови и чушки с дип от кисело мляко и копър",
       "meal_types": ["snack"], "protein": "dairy", "cuisine": "fitness",
       "prep_min": 8, "cook_min": 0,
+      "equipment": [],
       "ingredients": [
         { "id": "carrot", "min_g": 60, "max_g": 120 },
         { "id": "pepper_sweet", "min_g": 60, "max_g": 120 },

@@ -6,6 +6,7 @@
       "name": "Крем супа от червена леща",
       "meal_types": ["lunch", "dinner"], "protein": "legumes", "cuisine": "international",
       "prep_min": 10, "cook_min": 25, "batch_servings": 4, "keeps_days": 3,
+      "equipment": ["stovetop", "blender"],
       "ingredients": [
         { "id": "lentils_red", "min_g": 50, "max_g": 90 },
         { "id": "carrot", "min_g": 60, "max_g": 100 },
@@ -31,6 +32,7 @@
       "name": "Къри с нахут и спанак",
       "meal_types": ["lunch", "dinner"], "protein": "legumes", "cuisine": "international",
       "prep_min": 10, "cook_min": 20, "batch_servings": 2, "keeps_days": 3,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "chickpeas_canned", "min_g": 150, "max_g": 250, "note": "отцеден" },
         { "id": "spinach_fresh", "min_g": 60, "max_g": 120 },
@@ -56,6 +58,7 @@
       "name": "Тофу със зеленчуци и ориз",
       "meal_types": ["lunch", "dinner"], "protein": "tofu", "cuisine": "international",
       "prep_min": 15, "cook_min": 15,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "tofu", "min_g": 120, "max_g": 220 },
         { "id": "rice_white", "min_g": 40, "max_g": 90 },
@@ -80,6 +83,7 @@
       "name": "Елда с гъби и яйце",
       "meal_types": ["lunch", "dinner"], "protein": "eggs", "cuisine": "international",
       "prep_min": 10, "cook_min": 20,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "buckwheat", "min_g": 50, "max_g": 90 },
         { "id": "mushrooms", "min_g": 100, "max_g": 200 },
@@ -103,6 +107,7 @@
       "name": "Фритата със зеленчуци и сирене",
       "meal_types": ["lunch", "dinner", "breakfast"], "protein": "eggs", "cuisine": "international",
       "prep_min": 10, "cook_min": 20, "batch_servings": 2, "keeps_days": 2,
+      "equipment": ["stovetop", "oven"],
       "ingredients": [
         { "id": "egg", "min_g": 120, "max_g": 240, "step_g": 60 },
         { "id": "zucchini", "min_g": 80, "max_g": 150 },
@@ -127,6 +132,7 @@
       "name": "Боб чорба с джоджен",
       "meal_types": ["lunch", "dinner"], "protein": "legumes", "cuisine": "bulgarian",
       "prep_min": 15, "cook_min": 90, "batch_servings": 4, "keeps_days": 4,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "beans_white_dry", "min_g": 80, "max_g": 130 },
         { "id": "onion", "g": 50 },
@@ -155,6 +161,7 @@
       "name": "Леща яхния",
       "meal_types": ["lunch", "dinner"], "protein": "legumes", "cuisine": "bulgarian",
       "prep_min": 10, "cook_min": 45, "batch_servings": 4, "keeps_days": 4,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "lentils_brown", "min_g": 70, "max_g": 120 },
         { "id": "onion", "g": 50 },
@@ -182,6 +189,7 @@
       "name": "Чушки бюрек на фурна",
       "meal_types": ["lunch", "dinner"], "protein": "dairy", "cuisine": "bulgarian",
       "prep_min": 25, "cook_min": 30,
+      "equipment": ["oven"],
       "ingredients": [
         { "id": "pepper_sweet", "min_g": 150, "max_g": 250 },
         { "id": "feta_cheese", "min_g": 60, "max_g": 100 },
@@ -198,6 +206,16 @@
         "Наредете чушките в тава с хартия за печене, напръскайте ги с олиото и печете на 200 °C по 8–10 минути от страна, до златисто.",
         "Сервирайте с доматена салата."
       ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": ["airfryer"],
+          "steps": {
+            "1": "Изпечете чушките в air fryer на 200 °C 10–12 минути, сложете ги в купа под капак за 10 минути и ги обелете, без да ги късате. Отстранете семките през отвора на дръжката.",
+            "4": "Наредете чушките в коша върху хартия за печене, напръскайте ги с олиото и печете на 190 °C по 5–6 минути от страна, до златисто."
+          }
+        }
+      ],
       "tags": ["high_protein", "family"]
     },
     {
@@ -205,6 +223,7 @@
       "name": "Зеленчуков гювеч със сирене и яйце",
       "meal_types": ["lunch", "dinner"], "protein": "dairy", "cuisine": "bulgarian",
       "prep_min": 20, "cook_min": 60, "batch_servings": 3, "keeps_days": 2,
+      "equipment": ["oven"],
       "ingredients": [
         { "id": "potato", "min_g": 100, "max_g": 150 },
         { "id": "eggplant", "g": 80 },
@@ -235,6 +254,7 @@
       "name": "Мусака с леща",
       "meal_types": ["lunch", "dinner"], "protein": "legumes", "cuisine": "bulgarian",
       "prep_min": 25, "cook_min": 55, "batch_servings": 4, "keeps_days": 3,
+      "equipment": ["stovetop", "oven"],
       "ingredients": [
         { "id": "potato", "min_g": 150, "max_g": 250 },
         { "id": "lentils_brown", "min_g": 50, "max_g": 80 },
@@ -263,6 +283,7 @@
       "name": "Спанак с ориз и сирене",
       "meal_types": ["lunch", "dinner"], "protein": "dairy", "cuisine": "bulgarian",
       "prep_min": 10, "cook_min": 30, "batch_servings": 3, "keeps_days": 3,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "spinach_frozen", "min_g": 200, "max_g": 300 },
         { "id": "rice_white", "min_g": 50, "max_g": 80 },
@@ -287,6 +308,7 @@
       "name": "Боб на фурна",
       "meal_types": ["lunch", "dinner"], "protein": "legumes", "cuisine": "bulgarian",
       "prep_min": 15, "cook_min": 100, "batch_servings": 4, "keeps_days": 4,
+      "equipment": ["stovetop", "oven"],
       "ingredients": [
         { "id": "beans_white_dry", "min_g": 80, "max_g": 130 },
         { "id": "onion", "g": 60 },
@@ -313,6 +335,7 @@
       "name": "Макарони на фурна със сирене и яйца",
       "meal_types": ["lunch", "dinner"], "protein": "dairy", "cuisine": "bulgarian",
       "prep_min": 10, "cook_min": 35, "batch_servings": 4, "keeps_days": 3,
+      "equipment": ["stovetop", "oven"],
       "ingredients": [
         { "id": "pasta", "min_g": 70, "max_g": 110 },
         { "id": "feta_cheese", "min_g": 50, "max_g": 80 },
@@ -333,6 +356,7 @@
       "name": "Мусака с тиквички",
       "meal_types": ["lunch", "dinner"], "protein": "dairy", "cuisine": "bulgarian",
       "prep_min": 20, "cook_min": 45, "batch_servings": 4, "keeps_days": 3,
+      "equipment": ["oven"],
       "ingredients": [
         { "id": "zucchini", "min_g": 200, "max_g": 300 },
         { "id": "potato", "min_g": 80, "max_g": 120 },
@@ -358,6 +382,7 @@
       "name": "Паста болонезе с леща",
       "meal_types": ["lunch", "dinner"], "protein": "legumes", "cuisine": "international",
       "prep_min": 10, "cook_min": 35, "batch_servings": 3, "keeps_days": 3,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "pasta", "min_g": 70, "max_g": 110 },
         { "id": "lentils_brown", "min_g": 40, "max_g": 70 },
@@ -384,6 +409,7 @@
       "name": "Чили с боб (без месо)",
       "meal_types": ["lunch", "dinner"], "protein": "legumes", "cuisine": "international",
       "prep_min": 10, "cook_min": 30, "batch_servings": 3, "keeps_days": 4,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "beans_canned", "min_g": 150, "max_g": 300 },
         { "id": "corn_canned", "g": 60 },
@@ -412,6 +438,7 @@
       "name": "Фалафел на фурна с йогуртов сос",
       "meal_types": ["lunch", "dinner"], "protein": "legumes", "cuisine": "international",
       "prep_min": 25, "cook_min": 25, "batch_servings": 3, "keeps_days": 3,
+      "equipment": ["oven", "blender"],
       "ingredients": [
         { "id": "chickpeas_dry", "min_g": 70, "max_g": 110 },
         { "id": "onion", "g": 30 },
@@ -434,6 +461,16 @@
         "Печете на 200 °C 20–25 минути, като ги обърнете по средата.",
         "За соса разбъркайте гръцкия йогурт с малко настъргана краставица, копър и щипка сол. Сервирайте фалафела със соса и салата от домати и краставици."
       ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": ["airfryer", "blender"],
+          "steps": {
+            "3": "Оформете малки топчета, леко ги сплескайте, наредете ги в коша на air fryer-а и ги намажете със зехтина.",
+            "4": "Печете на 190 °C 12–15 минути, като ги обърнете по средата."
+          }
+        }
+      ],
       "tags": ["meal_prep", "fiber", "mediterranean"]
     },
     {
@@ -441,6 +478,7 @@
       "name": "Тофу къри с тиква и ориз",
       "meal_types": ["lunch", "dinner"], "protein": "tofu", "cuisine": "international",
       "prep_min": 15, "cook_min": 25, "batch_servings": 2, "keeps_days": 3,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "tofu", "min_g": 120, "max_g": 200 },
         { "id": "pumpkin", "g": 150 },
@@ -468,6 +506,7 @@
       "name": "Ризото с гъби и пармезан",
       "meal_types": ["lunch", "dinner"], "protein": "dairy", "cuisine": "international",
       "prep_min": 10, "cook_min": 30,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "rice_white", "min_g": 70, "max_g": 100 },
         { "id": "mushrooms", "min_g": 120, "max_g": 200 },
@@ -493,6 +532,7 @@
       "name": "Пица върху тортила с моцарела и зеленчуци",
       "meal_types": ["lunch", "dinner"], "protein": "dairy", "cuisine": "international",
       "prep_min": 10, "cook_min": 10,
+      "equipment": ["oven"],
       "ingredients": [
         { "id": "tortilla", "min_g": 60, "max_g": 120, "step_g": 60 },
         { "id": "mozzarella", "min_g": 60, "max_g": 120 },
@@ -508,6 +548,17 @@
         "Наредете тортилите в тава с хартия за печене и ги намажете с доматите, смесени с ригана.",
         "Наредете нарязаните гъби, чушка и моцарелата и покапете със зехтина.",
         "Печете 8–10 минути, докато краищата станат хрупкави, а сиренето се разтопи. Сервирайте със зелена салата."
+      ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": ["airfryer"],
+          "steps": {
+            "1": "Загрейте air fryer-а на 190 °C.",
+            "2": "Намажете тортилите с доматите, смесени с ригана.",
+            "4": "Печете ги една по една в коша 5–6 минути, докато краищата станат хрупкави, а сиренето се разтопи. Сервирайте със зелена салата."
+          }
+        }
       ],
       "tags": ["quick", "family"]
     }

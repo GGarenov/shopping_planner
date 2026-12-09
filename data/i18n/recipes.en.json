@@ -131,7 +131,14 @@
       "Cut the potatoes into slices or quarters and the onion into large chunks.",
       "Toss the potatoes, onion, drumsticks, olive oil, garlic and spices in a baking dish.",
       "Roast for 45–50 minutes, turning once halfway, until the drumsticks are golden."
-    ]
+    ],
+    "alternatives": {
+      "airfryer": {
+        "1": "Preheat the air fryer to 190 °C.",
+        "3": "Toss the potatoes, onion, drumsticks, olive oil, garlic and spices in a bowl.",
+        "4": "Cook in the basket in a single layer for 25–30 minutes, shaking and turning halfway, until the drumsticks are golden."
+      }
+    }
   },
   "pileshko_kari_oriz": {
     "name": "Chicken curry with rice",
@@ -179,7 +186,12 @@
       "Pour twice the volume of boiling salted water over the bulgur, cover and leave for 15 minutes.",
       "Season the turkey with salt, black pepper and garlic and pan-fry it in the remaining olive oil for 4–5 minutes on each side.",
       "Let the meat rest for 3 minutes, slice it and serve with the bulgur and vegetables."
-    ]
+    ],
+    "alternatives": {
+      "airfryer": {
+        "1": "Cut the courgettes, peppers and onion into large pieces, toss with half the olive oil, oregano and salt, and cook in the air fryer at 190 °C for 15–18 minutes, shaking the basket halfway."
+      }
+    }
   },
   "svinsko_file_sladki_kartofi": {
     "name": "Pork tenderloin with sweet potatoes",
@@ -189,7 +201,13 @@
       "Sear the meat in a hot pan with the remaining olive oil for 2 minutes on each side, then transfer it to the oven for 12–15 minutes.",
       "Boil the green beans in salted water for 5–6 minutes.",
       "Let the meat rest for 5 minutes, slice it into medallions and serve."
-    ]
+    ],
+    "alternatives": {
+      "airfryer": {
+        "1": "Cut the sweet potatoes into cubes, toss with half the olive oil and salt and cook in the air fryer at 190 °C for 15–18 minutes, shaking the basket halfway. Take them out.",
+        "3": "Brush the meat with the rest of the olive oil and cook it in the air fryer at 190 °C for 15–18 minutes, turning it halfway."
+      }
+    }
   },
   "svinsko_gabi_oriz": {
     "name": "Pork with mushrooms and rice",
@@ -218,7 +236,12 @@
       "Season the chops with garlic, paprika, black pepper and the remaining salt.",
       "Cook the chops in a hot grill pan for 4–5 minutes on each side.",
       "Serve with the roasted vegetables."
-    ]
+    ],
+    "alternatives": {
+      "airfryer": {
+        "1": "Cut the potatoes, courgettes and peppers, toss with the olive oil, oregano and half the salt, and cook in the air fryer at 190 °C for 20–25 minutes, shaking the basket every 8–10 minutes."
+      }
+    }
   },
   "svinsko_sas_zele": {
     "name": "Pork with sauerkraut",
@@ -238,7 +261,12 @@
       "Season with salt and black pepper and cook in a very hot pan for 3–4 minutes on each side (for medium).",
       "Let the meat rest for 5 minutes before slicing.",
       "Make a salad with the lettuce, tomatoes and cucumber, dressed with the remaining olive oil and lemon juice."
-    ]
+    ],
+    "alternatives": {
+      "airfryer": {
+        "1": "Slice the potatoes, toss with half the olive oil and salt and cook in the air fryer at 190 °C for 18–20 minutes, shaking the basket halfway."
+      }
+    }
   },
   "teleshko_v_gyuvech_zelenchutsi": {
     "name": "Beef and vegetable gyuvech (clay-pot stew)",
@@ -287,7 +315,14 @@
       "Mix the mince with the grated onion, egg, oats, parsley, cumin, black pepper and the remaining salt. Knead well and leave for 10 minutes.",
       "Shape into patties with wet hands and arrange them on top of the potatoes.",
       "Bake for 35–40 minutes, turning the meatballs halfway."
-    ]
+    ],
+    "alternatives": {
+      "airfryer": {
+        "1": "Preheat the air fryer to 190 °C. Slice the potatoes and toss with the oil and half the salt.",
+        "3": "Shape the meatballs with wet hands. Cook the potatoes in the basket for 10 minutes, then lay the meatballs on top.",
+        "4": "Cook for 12–15 more minutes, turning the meatballs halfway."
+      }
+    }
   },
   "palneni_chushki_kayma_oriz": {
     "name": "Peppers stuffed with mince and rice",
@@ -306,7 +341,14 @@
       "Add the broccoli and the salmon, seasoned with salt, black pepper and lemon juice, to the dish.",
       "Roast for another 12–15 minutes, until the fish flakes easily with a fork.",
       "Sprinkle with dill and serve with a lemon wedge."
-    ]
+    ],
+    "alternatives": {
+      "airfryer": {
+        "1": "Preheat the air fryer to 190 °C. Cut the potatoes into cubes, toss with the olive oil and a little salt and cook for 12 minutes.",
+        "2": "Add the broccoli and the salmon, seasoned with salt, black pepper and lemon juice, to the basket.",
+        "3": "Cook for 8–10 more minutes, until the fish flakes easily with a fork."
+      }
+    }
   },
   "byala_riba_na_furna_zelenchutsi": {
     "name": "Baked white fish with vegetables",
@@ -315,7 +357,14 @@
       "Cut up the zucchini, peppers, tomatoes and onion and spread them in the dish.",
       "Place the fish fillets, seasoned with salt, garlic and lemon juice, on top and drizzle with the remaining olive oil.",
       "Bake for 18–20 minutes. Sprinkle with parsley before serving."
-    ]
+    ],
+    "alternatives": {
+      "airfryer": {
+        "1": "Preheat the air fryer to 180 °C. Thinly slice the potatoes (if using) and cook them with half the olive oil for 10 minutes.",
+        "2": "Cut the courgettes, peppers, tomatoes and onion and add them to the basket.",
+        "4": "Cook for 10–12 minutes. Sprinkle with parsley before serving."
+      }
+    }
   },
   "skumriya_na_furna_kartofi": {
     "name": "Baked mackerel with potatoes",
@@ -324,7 +373,13 @@
       "Clean the mackerel, salt it inside and out, sprinkle with paprika and put a lemon slice and parsley in the cavity.",
       "Place the fish on top of the potatoes and bake for another 18–20 minutes.",
       "Make a salad of finely shredded cabbage with vinegar and a pinch of salt and serve alongside."
-    ]
+    ],
+    "alternatives": {
+      "airfryer": {
+        "1": "Preheat the air fryer to 190 °C. Slice the potatoes and cut the onion into rings, toss with the oil and half the salt, and cook for 12 minutes.",
+        "3": "Lay the fish on the potatoes and cook for 12–15 more minutes, turning it carefully halfway."
+      }
+    }
   },
   "pastarva_limon_kartofi": {
     "name": "Trout with lemon and potatoes",
@@ -405,7 +460,12 @@
       "Chop the lettuce, cucumber, tomatoes and avocado.",
       "Arrange the salad, top with the salmon in pieces and sprinkle with the pumpkin seeds.",
       "Drizzle with lemon juice and olive oil."
-    ]
+    ],
+    "alternatives": {
+      "airfryer": {
+        "1": "Salt the salmon and cook it in the air fryer at 190 °C for 8–10 minutes."
+      }
+    }
   },
   "salata_teleshko_rukola": {
     "name": "Beef and rocket salad",
@@ -621,7 +681,14 @@
       "Mash the bananas with a fork and mix with the oats, peanut butter, cinnamon and chopped chocolate.",
       "Spoon cookies onto baking paper (about 3 per serving).",
       "Bake for 13–15 minutes, until golden at the edges."
-    ]
+    ],
+    "alternatives": {
+      "airfryer": {
+        "1": "Preheat the air fryer to 170 °C.",
+        "3": "Spoon the cookies onto baking paper in the basket (about 3 per serving).",
+        "4": "Cook for 8–10 minutes, until golden at the edges."
+      }
+    }
   },
   "morkoven_keks_ovesen": {
     "name": "Carrot oat cake",
@@ -640,7 +707,14 @@
       "Core the apples without cutting all the way through.",
       "Fill them with crushed walnuts, honey and cinnamon and arrange in a baking dish with a little water in the bottom.",
       "Bake for 25–30 minutes, until soft. Serve warm, with Greek yogurt if you like."
-    ]
+    ],
+    "alternatives": {
+      "airfryer": {
+        "1": "Preheat the air fryer to 170 °C.",
+        "3": "Fill them with crushed walnuts, honey and cinnamon and put them in a small air fryer dish with a little water in the bottom.",
+        "4": "Cook for 15–20 minutes, until soft. Serve warm, with Greek yoghurt if you like."
+      }
+    }
   },
   "chia_puding_gorski_plodove": {
     "name": "Chia pudding with berries",
@@ -731,7 +805,15 @@
       "Cover and bake for 12–15 minutes, until the sirene starts to melt.",
       "Crack the eggs on top and bake uncovered for another 5–6 minutes, until the whites set.",
       "Sprinkle with parsley and serve warm with bread."
-    ]
+    ],
+    "alternatives": {
+      "airfryer": {
+        "1": "Preheat the air fryer to 180 °C.",
+        "2": "Butter a small clay pot or ovenproof bowl that fits the air fryer and layer the crumbled cheese, chopped tomatoes and peppers.",
+        "3": "Cover with foil and cook for 8–10 minutes, until the cheese starts to melt.",
+        "4": "Crack the eggs on top and cook uncovered for 4–5 more minutes, until the whites are set."
+      }
+    }
   },
   "kartofi_s_yaitsa": {
     "name": "Pan-fried potatoes with eggs",
@@ -777,7 +859,13 @@
       "Beat the eggs with the salt, add the vegetables and the kashkaval and stir.",
       "Fill the cups 3/4 full and bake for 18–20 minutes, until set.",
       "Once cool, they keep in the fridge for up to 3 days; warm them for 30 seconds in the microwave."
-    ]
+    ],
+    "alternatives": {
+      "airfryer": {
+        "1": "Preheat the air fryer to 160 °C and grease silicone muffin cups with the oil.",
+        "4": "Fill the cups three-quarters full, put them in the basket and cook for 12–15 minutes, until set."
+      }
+    }
   },
   "palachinki_banan_yaitsa": {
     "name": "Banana and egg pancakes",
@@ -896,7 +984,14 @@
       "Shape into meatballs, place them on a baking tray lined with paper and brush with the olive oil.",
       "Bake for 20–25 minutes, turning them halfway.",
       "Serve with yogurt and a salad."
-    ]
+    ],
+    "alternatives": {
+      "airfryer": {
+        "1": "Preheat the air fryer to 190 °C.",
+        "3": "Shape into patties, lay them in the air fryer basket on baking paper and brush with the olive oil.",
+        "4": "Cook for 12–15 minutes, turning them halfway."
+      }
+    }
   },
   "pileshki_drobcheta_luk_oriz": {
     "name": "Chicken livers with onion and rice",
@@ -914,7 +1009,15 @@
       "Slice the chicken breasts horizontally into thinner steaks, salt them and place them in a dish greased with the olive oil.",
       "Top with tomato slices, sprinkle with the oregano and bake for 15 minutes.",
       "Sprinkle with the grated kashkaval and bake for another 8–10 minutes. If you like, bake sliced potatoes alongside."
-    ]
+    ],
+    "alternatives": {
+      "airfryer": {
+        "1": "Preheat the air fryer to 180 °C.",
+        "2": "Slice the chicken breasts horizontally into thinner steaks, season with salt and brush with the olive oil.",
+        "3": "Lay them in the basket, top with tomato slices, sprinkle with the oregano and cook for 10–12 minutes.",
+        "4": "Sprinkle with the grated cheese and cook for 3–4 more minutes, until it melts."
+      }
+    }
   },
   "pileshko_brokoli_soev_sos_oriz": {
     "name": "Chicken with broccoli in soy sauce with rice",
@@ -943,7 +1046,13 @@
       "Cut the chicken into strips, dip them in the beaten egg and roll them in the oat mixture.",
       "Place them on a tray lined with paper, spray with the oil and bake for 15–18 minutes, turning them halfway.",
       "For the dip, mix the yogurt with the garlic and dill. Serve with a salad."
-    ]
+    ],
+    "alternatives": {
+      "airfryer": {
+        "1": "Preheat the air fryer to 190 °C.",
+        "4": "Lay the strips in the basket in a single layer, spray with the oil and cook for 10–12 minutes, turning them halfway."
+      }
+    }
   },
   "pileshki_butcheta_kiselo_mlyako_bulgur": {
     "name": "Yogurt-marinated chicken legs with bulgur",
@@ -952,7 +1061,12 @@
       "Bake the chicken at 200 °C for 35–40 minutes, until browned.",
       "Meanwhile, cook the bulgur in the olive oil for 2 minutes, add the chopped tomato and twice its volume of hot water and cook for 12–15 minutes.",
       "Serve the chicken on the bulgur."
-    ]
+    ],
+    "alternatives": {
+      "airfryer": {
+        "2": "Cook the chicken in the air fryer at 190 °C for 22–25 minutes, turning it halfway, until golden."
+      }
+    }
   },
   "svinska_kavarma_gyuvech": {
     "name": "Pork kavarma in a clay pot",
@@ -970,7 +1084,15 @@
       "Slice the potatoes, toss them with half the oil, salt and paprika and spread them in a baking tray.",
       "Lay the skewers on the potatoes, brush them with the rest of the oil and sprinkle with black pepper.",
       "Bake at 220 °C for 30–35 minutes, turning the skewers halfway. Serve with a salad."
-    ]
+    ],
+    "alternatives": {
+      "airfryer": {
+        "1": "Cut the meat, pepper and onion into large pieces and thread them in turn onto short skewers that fit the basket.",
+        "2": "Slice the potatoes and toss with half the oil, salt and paprika.",
+        "3": "Brush the skewers with the rest of the oil and sprinkle with black pepper.",
+        "4": "Cook the potatoes in the air fryer at 190 °C for 10 minutes, put the skewers on top and cook for 12–15 more minutes, turning them halfway. Serve with a salad."
+      }
+    }
   },
   "svinsko_s_praz": {
     "name": "Pork with leeks",
@@ -1025,7 +1147,13 @@
       "Cut the vegetables into pieces, toss them with half the olive oil, the garlic, oregano and salt and roast for 25 minutes.",
       "Cut the tenderloin into medallions, salt them and sprinkle with black pepper.",
       "Sear them in the rest of the olive oil for 3–4 minutes on each side and serve with the vegetables."
-    ]
+    ],
+    "alternatives": {
+      "airfryer": {
+        "1": "Preheat the air fryer to 190 °C.",
+        "2": "Cut the vegetables into pieces, toss with half the olive oil, the garlic, oregano and salt, and cook for 15–18 minutes, shaking the basket halfway."
+      }
+    }
   },
   "svinsko_pyure_zadusheni_zelenchutsi": {
     "name": "Braised pork with mashed potatoes",
@@ -1079,7 +1207,13 @@
       "Shape long kebapche and place them on a tray lined with baking paper together with the whole peppers (and, if you like, sliced potatoes).",
       "Bake at 220 °C for 20–25 minutes, turning the kebapche halfway.",
       "Peel the peppers, cut them up and season them with the olive oil, vinegar and garlic."
-    ]
+    ],
+    "alternatives": {
+      "airfryer": {
+        "2": "Shape long kebapcheta and lay them in the air fryer basket with the whole peppers (and sliced potatoes if you like).",
+        "3": "Cook at 200 °C for 12–15 minutes, turning the kebapcheta halfway."
+      }
+    }
   },
   "teleshko_stir_fry_brokoli_oriz": {
     "name": "Beef stir-fry with broccoli and rice",
@@ -1125,7 +1259,12 @@
       "Shape the mince into a 2 cm thick patty, salt it and fry it for 4–5 minutes on each side. Put the kashkaval on top for the last minute.",
       "Put the patty in large lettuce leaves with tomato slices and mustard.",
       "Serve with the sweet potatoes."
-    ]
+    ],
+    "alternatives": {
+      "airfryer": {
+        "1": "Cut the sweet potatoes into fries, toss with the olive oil, paprika and a little salt and cook in the air fryer at 200 °C for 15–18 minutes, shaking the basket halfway."
+      }
+    }
   },
   "zele_kayma_furna": {
     "name": "Baked cabbage with mince",
@@ -1143,7 +1282,14 @@
       "Place the fish in a baking dish, salt it and pour over the lemon juice.",
       "Cover with the sliced tomatoes, onion and olives, sprinkle with the oregano and drizzle with the olive oil.",
       "Bake for 20–25 minutes, until the fish flakes easily. Serve with boiled potatoes."
-    ]
+    ],
+    "alternatives": {
+      "airfryer": {
+        "1": "Preheat the air fryer to 180 °C.",
+        "2": "Put the fish in a dish that fits the air fryer, season with salt and pour over the lemon juice.",
+        "4": "Cook for 12–15 minutes, until the fish flakes easily. Serve with boiled potatoes."
+      }
+    }
   },
   "syomga_medeno_gorchichen_sos_sladki_kartofi": {
     "name": "Salmon with honey-mustard sauce and sweet potatoes",
@@ -1152,7 +1298,13 @@
       "Mix the mustard, honey and lemon juice.",
       "Put the salmon next to the potatoes, brush it with the sauce and bake for 12–15 more minutes.",
       "Serve with a fresh spinach salad."
-    ]
+    ],
+    "alternatives": {
+      "airfryer": {
+        "1": "Preheat the air fryer to 190 °C. Cut the sweet potatoes into cubes, toss with the olive oil and a little salt and cook for 10 minutes.",
+        "3": "Put the salmon next to the potatoes, brush with the sauce and cook for 8–10 more minutes."
+      }
+    }
   },
   "pastarva_bademi_zelenchutsi": {
     "name": "Trout with almonds and steamed vegetables",
@@ -1170,7 +1322,12 @@
       "Shape into patties, place them on a tray lined with paper, brush with the oil and bake at 200 °C for 20 minutes.",
       "Boil the potatoes and mash them with the milk and butter.",
       "Serve the fish cakes with the mashed potatoes."
-    ]
+    ],
+    "alternatives": {
+      "airfryer": {
+        "2": "Shape into patties, brush with the oil and cook in the air fryer at 190 °C for 10–12 minutes, turning them halfway."
+      }
+    }
   },
   "skaridi_saganaki_oriz": {
     "name": "Shrimp saganaki with tomatoes and feta",
@@ -1278,7 +1435,12 @@
       "Roast the peppers at 220 °C for 15 minutes, peel them and cut them into strips.",
       "Sear the meat over high heat for 3–4 minutes on each side, rest it for 5 minutes and slice it thinly.",
       "Mix the bulgur, peppers and lettuce with the olive oil, vinegar and garlic, and top with the meat and, if you like, crumbled sirene."
-    ]
+    ],
+    "alternatives": {
+      "airfryer": {
+        "2": "Roast the peppers in the air fryer at 200 °C for 10–12 minutes, peel them and cut into strips."
+      }
+    }
   },
   "salata_yaitsa_kartofi_sirene": {
     "name": "Egg, potato and feta salad",
@@ -1321,7 +1483,12 @@
       "Cook the rinsed quinoa in twice its volume of salted water for 12–15 minutes.",
       "Mix the quinoa, pumpkin and spinach with the rest of the olive oil, the lemon juice and, if you like, honey.",
       "Sprinkle with the crumbled sirene and the pumpkin seeds."
-    ]
+    ],
+    "alternatives": {
+      "airfryer": {
+        "1": "Cut the pumpkin into cubes, toss with half the olive oil and cook in the air fryer at 190 °C for 15–18 minutes, shaking the basket halfway."
+      }
+    }
   },
   "ovcharska_salata_pileshko": {
     "name": "Shepherd's salad with chicken",
@@ -1369,7 +1536,13 @@
       "Beat the rest of the eggs in a plate. Roll each pepper first in the flour, then in the egg.",
       "Place the peppers on a tray lined with baking paper, spray them with the oil and bake at 200 °C for 8–10 minutes on each side, until golden.",
       "Serve with a tomato salad."
-    ]
+    ],
+    "alternatives": {
+      "airfryer": {
+        "1": "Roast the peppers in the air fryer at 200 °C for 10–12 minutes, put them in a covered bowl for 10 minutes and peel them without tearing. Remove the seeds through the stem opening.",
+        "4": "Lay the peppers in the basket on baking paper, spray with the oil and cook at 190 °C for 5–6 minutes a side, until golden."
+      }
+    }
   },
   "zelenchukov_gyuvech_sirene_yaitse": {
     "name": "Vegetable gyuvech with feta and egg",
@@ -1458,7 +1631,13 @@
       "Shape small balls, flatten them slightly, place them on a tray lined with baking paper and brush with the olive oil.",
       "Bake at 200 °C for 20–25 minutes, turning them halfway.",
       "For the sauce, mix the Greek yogurt with a little grated cucumber, dill and a pinch of salt. Serve the falafel with the sauce and a tomato and cucumber salad."
-    ]
+    ],
+    "alternatives": {
+      "airfryer": {
+        "3": "Shape small balls, flatten them slightly, lay them in the air fryer basket and brush with the olive oil.",
+        "4": "Cook at 190 °C for 12–15 minutes, turning them halfway."
+      }
+    }
   },
   "tofu_kari_tikva_oriz": {
     "name": "Tofu and pumpkin curry with rice",
@@ -1487,7 +1666,14 @@
       "Place the tortillas on a tray lined with baking paper and spread them with the tomatoes mixed with the oregano.",
       "Top with the sliced mushrooms, pepper and mozzarella and drizzle with the olive oil.",
       "Bake for 8–10 minutes, until the edges are crisp and the cheese melts. Serve with a green salad."
-    ]
+    ],
+    "alternatives": {
+      "airfryer": {
+        "1": "Preheat the air fryer to 190 °C.",
+        "2": "Spread the tortillas with the tomatoes mixed with the oregano.",
+        "4": "Cook them one at a time in the basket for 5–6 minutes, until the edges are crisp and the cheese has melted. Serve with a green salad."
+      }
+    }
   },
   "pileshka_supa_avgolemono": {
     "name": "Chicken soup with rice and lemon",
@@ -1551,7 +1737,14 @@
       "Place the pieces on a tray lined with baking paper, sprinkle with cinnamon and pour 2–3 tablespoons of water into the tray.",
       "Bake for 35–40 minutes, until the pumpkin is soft and slightly caramelised at the edges.",
       "Serve warm or cold, drizzled with honey and sprinkled with crushed walnuts, and if you like with a spoonful of Greek yogurt."
-    ]
+    ],
+    "alternatives": {
+      "airfryer": {
+        "1": "Preheat the air fryer to 180 °C.",
+        "3": "Lay the pieces in the basket on baking paper and sprinkle with cinnamon.",
+        "4": "Cook for 18–22 minutes, until the pumpkin is soft and slightly caramelised at the edges."
+      }
+    }
   },
   "tikveni_mafini_ovesni": {
     "name": "Pumpkin oat muffins",
@@ -1561,7 +1754,14 @@
       "Grind the oats into flour in a blender.",
       "Mix the pumpkin purée, eggs, yogurt and honey, then add the oat flour, baking powder, cinnamon and chopped walnuts.",
       "Divide into the cups and bake for 22–25 minutes, until a skewer comes out dry."
-    ]
+    ],
+    "alternatives": {
+      "airfryer": {
+        "1": "Preheat the air fryer to 160 °C and grease 6 silicone muffin cups with the oil.",
+        "2": "Cook the pumpkin in cubes in the air fryer at 180 °C for 15 minutes and mash it (you can also use roast pumpkin from the day before).",
+        "5": "Fill the cups, put them in the basket and cook for 15–18 minutes, until a skewer comes out clean."
+      }
+    }
   },
   "energiyni_topcheta_furmi_kakao": {
     "name": "Date, oat and cocoa energy balls",
@@ -1599,7 +1799,13 @@
       "Mix the cottage cheese with half the honey and the cinnamon and fill the pears.",
       "Bake for 20–25 minutes, until the pears are soft.",
       "Drizzle with the rest of the honey and sprinkle with crushed walnuts."
-    ]
+    ],
+    "alternatives": {
+      "airfryer": {
+        "1": "Preheat the air fryer to 170 °C.",
+        "4": "Put the pears in the basket and cook for 12–15 minutes, until soft."
+      }
+    }
   },
   "parfe_grutski_yogurt_gorski_plodove": {
     "name": "Greek yogurt parfait with berries and oats",
@@ -1636,6 +1842,237 @@
       "Add the oats, the baking powder and, if you like, the chopped chocolate and stir.",
       "Shape 12 small cookies (2 per serving) and flatten them with a fork.",
       "Bake for 10–12 minutes and let them cool on the tray before moving them."
+    ],
+    "alternatives": {
+      "airfryer": {
+        "1": "Preheat the air fryer to 170 °C and line the basket with baking paper.",
+        "5": "Cook for 7–9 minutes and let them cool in the basket before moving them."
+      }
+    }
+  },
+  "pileshki_butcheta_limon_chesan_kartofi_airfryer": {
+    "name": "Lemon garlic chicken thighs with roast potatoes",
+    "steps": [
+      "Cut the potatoes into quarters and toss with half the olive oil, the paprika and a little salt.",
+      "Season the thighs with the crushed garlic, lemon juice, oregano, the rest of the olive oil, the salt and black pepper.",
+      "Preheat the air fryer to 190 °C and cook the potatoes for 10 minutes.",
+      "Lay the thighs on the potatoes and cook for 20–25 more minutes, turning them halfway, until the skin is crisp."
+    ]
+  },
+  "pileshki_krilca_yogurtov_dip_airfryer": {
+    "name": "Paprika chicken wings with a yoghurt dip",
+    "steps": [
+      "Pat the wings dry with kitchen paper and toss with the olive oil, paprika, salt and black pepper.",
+      "Lay them in the air fryer basket in a single layer and cook at 200 °C for 22–25 minutes, shaking the basket every 8 minutes, until crisp.",
+      "For the dip, mix the Greek yoghurt with the crushed garlic, chopped dill and a pinch of salt.",
+      "Serve the wings with the dip and the cucumber and carrot cut into sticks."
+    ]
+  },
+  "pileshko_file_tikvichki_chushki_airfryer": {
+    "name": "Chicken breast with roast courgettes and peppers",
+    "steps": [
+      "Cut the courgettes into half-moons and the peppers into strips, and toss with half the olive oil, the oregano and a little salt.",
+      "Slice the chicken breast horizontally into two thinner steaks and brush with the rest of the olive oil, the garlic, paprika, black pepper and salt.",
+      "Preheat the air fryer to 190 °C, cook the vegetables for 8 minutes, shake the basket and lay the chicken on top.",
+      "Cook for 12–14 more minutes, turning the meat halfway, until cooked through."
+    ]
+  },
+  "pileshki_shishcheta_ovcharska_salata_airfryer": {
+    "name": "Yoghurt chicken skewers with a shepherd's salad",
+    "steps": [
+      "Cut the chicken into cubes and mix with the yoghurt, crushed garlic, lemon juice, paprika and half the salt. Leave in the fridge for at least 20 minutes.",
+      "Thread the meat onto short skewers that fit the basket.",
+      "Cook in the air fryer at 200 °C for 12–15 minutes, turning them halfway.",
+      "Meanwhile chop the tomatoes, cucumber and pepper, toss with the olive oil, vinegar and the rest of the salt, and sprinkle with the grated cheese. Serve with the skewers."
+    ]
+  },
+  "pileshki_kyufteta_izvara_airfryer": {
+    "name": "Chicken and cottage cheese meatballs with a green salad",
+    "steps": [
+      "Mix the minced chicken with the cottage cheese, egg, oats, finely chopped onion, garlic, dill, salt and black pepper. Leave for 10 minutes to firm up.",
+      "With wet hands, shape small meatballs and brush them lightly with some of the olive oil.",
+      "Cook in the air fryer at 190 °C for 12–14 minutes, turning them halfway.",
+      "Serve with a salad of the lettuce and cucumber dressed with the rest of the olive oil and the lemon juice."
+    ]
+  },
+  "pueshko_sladki_kartofi_brokoli_airfryer": {
+    "name": "Turkey breast with roast sweet potatoes and broccoli",
+    "steps": [
+      "Cut the sweet potatoes into cubes and the broccoli into florets, and toss with half the olive oil and a little salt.",
+      "Preheat the air fryer to 190 °C and cook the sweet potatoes for 10 minutes.",
+      "Brush the turkey with the rest of the olive oil, the garlic, paprika, black pepper and salt. Add it to the basket with the broccoli and cook for 12–15 more minutes, turning the meat halfway.",
+      "Let the meat rest for 3 minutes, slice it and serve with the vegetables."
+    ]
+  },
+  "svinski_vratni_parzholi_zelka_airfryer": {
+    "name": "Pork neck steaks with a cabbage salad",
+    "steps": [
+      "Season the steaks with the garlic, paprika, black pepper and half the salt and brush them lightly with some of the olive oil.",
+      "Cook in the air fryer at 200 °C for 14–18 minutes depending on thickness, turning them halfway.",
+      "Finely slice the cabbage, grate the carrot, add the rest of the salt and squeeze with your hands. Add the rest of the olive oil and the vinegar.",
+      "Serve the steaks with the cabbage salad."
+    ]
+  },
+  "svinski_hapki_pecheni_zelenchutsi_airfryer": {
+    "name": "Paprika pork bites with roast vegetables",
+    "steps": [
+      "Cut the meat into bite-size pieces and mix with half the olive oil, the paprika, savory and half the salt.",
+      "Cut the potatoes into small cubes and the pepper, onion and courgette into large pieces, and toss with the rest of the olive oil and salt.",
+      "Preheat the air fryer to 190 °C and cook the potatoes for 10 minutes.",
+      "Add the meat and vegetables and cook for 15 more minutes, shaking the basket every 5 minutes. Sprinkle with black pepper."
+    ]
+  },
+  "kyufteta_shopska_salata_airfryer": {
+    "name": "Meatballs with a shopska salad",
+    "steps": [
+      "Knead the mince with half the finely chopped onion, the oats, cumin, savory, black pepper and half the salt. Leave for 15 minutes.",
+      "Shape into patties and cook in the air fryer at 200 °C for 12–14 minutes, turning them halfway.",
+      "For the salad, chop the tomatoes, cucumber, pepper and the rest of the onion and dress with the oil, vinegar and the rest of the salt. Grate the white cheese on top.",
+      "Sprinkle with parsley and serve the meatballs with the salad."
+    ]
+  },
+  "burger_bez_hlyab_kartofki_airfryer": {
+    "name": "Bunless beef burger with fries",
+    "steps": [
+      "Cut the potatoes into fries, soak them in cold water for 10 minutes and dry them well.",
+      "Toss the fries with the olive oil, paprika and half the salt and cook in the air fryer at 200 °C for 15–18 minutes, shaking the basket. Take them out.",
+      "Shape the mince into a patty about 2 cm thick, salt it and sprinkle with black pepper. Cook at 200 °C for 8–10 minutes, turning it halfway. Put the cheese on top for the last minute.",
+      "Serve the patty on lettuce leaves with tomato slices and mustard, with the fries."
+    ]
+  },
+  "chushki_palneni_kayma_kashkaval_airfryer": {
+    "name": "Peppers stuffed with mince and cheese",
+    "steps": [
+      "Cut the peppers in half lengthways and remove the seeds.",
+      "Mix the mince with the finely chopped onion, the tomatoes, paprika, savory and salt and fill the peppers.",
+      "Brush the outside of the peppers with the olive oil, put them in the basket and cook in the air fryer at 180 °C for 15–18 minutes.",
+      "Sprinkle with the grated cheese and cook for 3–4 more minutes, until it melts."
+    ]
+  },
+  "teleshki_stek_gabi_salata_airfryer": {
+    "name": "Beef steak with roast mushrooms and salad",
+    "steps": [
+      "Take the steak out of the fridge 20 minutes early, pat it dry, brush with a little olive oil and season with salt and black pepper.",
+      "Halve the mushrooms and toss with some of the olive oil, the garlic and a pinch of salt.",
+      "Preheat the air fryer to 200 °C and cook the steak for 10–12 minutes for medium, turning it halfway. Put the mushrooms next to it for the last 8 minutes.",
+      "Let the steak rest for 5 minutes and slice it. Serve with the mushrooms, sprinkled with parsley, and a salad of the lettuce and tomatoes with the rest of the olive oil and the lemon juice."
+    ]
+  },
+  "syomga_limon_tikvichki_airfryer": {
+    "name": "Lemon salmon with roast courgettes",
+    "steps": [
+      "Cut the courgettes into thick rounds and toss with half the olive oil and a little salt.",
+      "Season the salmon with salt, black pepper, the crushed garlic and half the lemon juice and brush with the rest of the olive oil.",
+      "Preheat the air fryer to 190 °C and cook the courgettes for 5 minutes. Lay the salmon next to them skin side down and cook for 8–10 more minutes.",
+      "Pour over the rest of the lemon juice and sprinkle with dill."
+    ]
+  },
+  "byala_riba_ovesena_panirovka_kartofki_airfryer": {
+    "name": "Oat-crusted white fish with fries",
+    "steps": [
+      "Cut the potatoes into fries, toss with half the olive oil and a little salt and cook in the air fryer at 200 °C for 15 minutes, shaking the basket. Take them out.",
+      "Crush the oats finely with your hands or with a rolling pin in a bag and mix with the paprika and a pinch of salt. Beat the egg in a plate.",
+      "Cut the fish into pieces, season with salt and black pepper, dip them in the egg and coat in the oat mix. Spray with the rest of the olive oil.",
+      "Cook the fish at 190 °C for 10–12 minutes, turning it carefully halfway. Put the fries back in for the last 3 minutes. Serve with lemon and, if you like, yoghurt mixed with the dill."
+    ]
+  },
+  "pastarva_kartofi_kopar_airfryer": {
+    "name": "Trout with potatoes and dill",
+    "steps": [
+      "Thinly slice the potatoes and toss with half the olive oil and a little salt.",
+      "Clean the trout, salt it inside and out, put a lemon slice, garlic and some of the dill in the belly and brush with the rest of the olive oil.",
+      "Preheat the air fryer to 190 °C and cook the potatoes for 10 minutes.",
+      "Lay the fish on the potatoes and cook for 12–15 more minutes, turning it carefully halfway. Sprinkle with the rest of the dill, black pepper and lemon juice."
+    ]
+  },
+  "skaridi_chesan_zelena_salata_airfryer": {
+    "name": "Garlic prawns with a green salad",
+    "steps": [
+      "Thaw and pat dry the prawns. Toss them with half the olive oil, the sliced garlic, paprika and a pinch of salt.",
+      "Cook them in the air fryer at 200 °C for 6–8 minutes, shaking the basket halfway, until pink.",
+      "Chop the lettuce, cucumber and tomatoes and toss with the rest of the olive oil, the lemon juice and salt.",
+      "Put the prawns on the salad and sprinkle with parsley."
+    ]
+  },
+  "salata_hrupkavo_pile_yogurtov_dresing_airfryer": {
+    "name": "Crispy chicken salad with a yoghurt dressing",
+    "steps": [
+      "Cut the chicken into strips and salt them. Dip them in the beaten egg and coat in the hand-crushed oats mixed with the paprika.",
+      "Spray with the olive oil and cook in the air fryer at 190 °C for 10–12 minutes, turning them halfway.",
+      "For the dressing, mix the Greek yoghurt with the crushed garlic, lemon juice and a pinch of salt.",
+      "Chop the lettuce, cucumber and tomatoes, add the corn, put the crispy chicken on top and pour over the dressing."
+    ]
+  },
+  "topla_salata_patladzhan_tikvichki_sirene_airfryer": {
+    "name": "Warm salad of roast aubergine, courgette, white cheese and eggs",
+    "steps": [
+      "Cut the aubergine and courgettes into cubes and the pepper into strips, and toss with half the olive oil, the garlic and salt.",
+      "Put the eggs in the air fryer basket and cook at 140 °C for 14–15 minutes. Put them in cold water, peel and slice them.",
+      "Turn up to 200 °C and cook the vegetables for 15–18 minutes, shaking the basket every 5 minutes.",
+      "Toss the warm vegetables with the chopped tomato, the rest of the olive oil, the vinegar and parsley. Sprinkle with the crumbled white cheese and lay the eggs on top."
+    ]
+  },
+  "yaitsa_domati_sirene_kupichka_airfryer": {
+    "name": "Baked eggs with tomato and white cheese",
+    "steps": [
+      "Grease a small ovenproof bowl that fits the air fryer with the olive oil and put the chopped tomato in the bottom.",
+      "Crack the eggs on top and sprinkle with the crumbled white cheese and black pepper.",
+      "Cook at 170 °C for 8–10 minutes, until the whites are set and the yolks still soft.",
+      "Sprinkle with parsley and serve with a slice of bread."
+    ]
+  },
+  "tost_yaitse_kashkaval_airfryer": {
+    "name": "Egg-in-toast with cheese",
+    "steps": [
+      "Press the middle of each slice with the back of a spoon to make a nest.",
+      "Put the slices in the basket, crack an egg into each nest and sprinkle with black pepper.",
+      "Cook at 180 °C for 5 minutes, sprinkle with the grated cheese and cook for 2–3 more minutes.",
+      "Serve with tomato slices."
+    ]
+  },
+  "mini_fritata_spanak_kashkaval_airfryer": {
+    "name": "Mini spinach and cheese frittata",
+    "steps": [
+      "Finely chop the spinach and onion and grate the cheese.",
+      "Beat the eggs with the milk, salt and black pepper and add the spinach, onion and cheese.",
+      "Grease a small ovenproof bowl or 2–3 silicone moulds with the olive oil and pour in the mix.",
+      "Cook in the air fryer at 160 °C for 10–12 minutes, until set in the middle too."
+    ]
+  },
+  "pechena_ovesena_kasha_banan_airfryer": {
+    "name": "Baked banana oats with yoghurt",
+    "steps": [
+      "Mash the banana with a fork and mix with the egg, milk, cinnamon and baking powder.",
+      "Add the oats, stir and pour into a small ovenproof bowl.",
+      "Cook in the air fryer at 170 °C for 12–15 minutes, until set and lightly golden on top.",
+      "Serve warm with the yoghurt and a little honey if you like."
+    ]
+  },
+  "proteinovi_mafini_izvara_gorski_plodove_airfryer": {
+    "name": "Protein cottage cheese muffins with berries",
+    "steps": [
+      "Mix the cottage cheese, eggs, sweetener and vanilla with a fork until smooth.",
+      "Add the oats, protein powder and baking powder and stir. Gently fold in the berries.",
+      "Fill silicone muffin cups three-quarters full and put them in the basket.",
+      "Cook in the air fryer at 160 °C for 15–18 minutes, until a skewer comes out clean. Let them cool."
+    ]
+  },
+  "mini_cheesecake_izvara_airfryer": {
+    "name": "Mini cottage cheese cheesecakes",
+    "steps": [
+      "Work the oats into the soft butter and press into 4 silicone moulds or small bowls as a base.",
+      "Mash the cottage cheese well with a fork or press it through a sieve, then mix with the yoghurt, egg, honey, vanilla and lemon juice into a smooth cream.",
+      "Spread the cream over the bases and cook in the air fryer at 150 °C for 15–18 minutes, until the edges are set and the middle still wobbles slightly.",
+      "Let them cool, then chill for at least 2 hours. Serve with berries."
+    ]
+  },
+  "pechen_banan_fastacheno_maslo_yogurt_airfryer": {
+    "name": "Baked banana with peanut butter and Greek yoghurt",
+    "steps": [
+      "Cut the banana in half lengthways without peeling it.",
+      "Sprinkle the cut sides with cinnamon and cook in the air fryer at 180 °C for 6–8 minutes, until soft and caramelised.",
+      "Put the Greek yoghurt in a bowl and spoon the banana onto it.",
+      "Add the peanut butter and drizzle with a little honey if you like."
     ]
   }
 }

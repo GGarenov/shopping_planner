@@ -6,6 +6,7 @@
       "name": "Овесена каша с банан и кисело мляко",
       "meal_types": ["breakfast"], "protein": "dairy", "cuisine": "fitness",
       "prep_min": 3, "cook_min": 5,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "oats_rolled", "min_g": 40, "max_g": 90 },
         { "id": "yogurt_whole", "min_g": 100, "max_g": 250 },
@@ -25,6 +26,7 @@
       "name": "Овесена каша с ябълка, канела и орехи",
       "meal_types": ["breakfast"], "protein": "dairy", "cuisine": "fitness",
       "prep_min": 5, "cook_min": 6,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "oats_rolled", "min_g": 40, "max_g": 90 },
         { "id": "milk_low_fat", "min_g": 150, "max_g": 250 },
@@ -46,6 +48,7 @@
       "name": "Овесена каша с гръцки йогурт и мед",
       "meal_types": ["breakfast"], "protein": "dairy", "cuisine": "fitness",
       "prep_min": 5, "cook_min": 0,
+      "equipment": [],
       "ingredients": [
         { "id": "oats_rolled", "min_g": 40, "max_g": 80 },
         { "id": "greek_yogurt", "min_g": 100, "max_g": 200 },
@@ -66,6 +69,7 @@
       "name": "Извара с мед и горски плодове",
       "meal_types": ["breakfast", "snack"], "protein": "dairy", "cuisine": "fitness",
       "prep_min": 3, "cook_min": 0,
+      "equipment": [],
       "ingredients": [
         { "id": "cottage_cheese_lowfat", "min_g": 150, "max_g": 300 },
         { "id": "berries_frozen", "min_g": 80, "max_g": 150 },
@@ -82,6 +86,7 @@
       "name": "Скир с ягоди и бадеми",
       "meal_types": ["breakfast", "snack"], "protein": "dairy", "cuisine": "fitness",
       "prep_min": 3, "cook_min": 0,
+      "equipment": [],
       "ingredients": [
         { "id": "skyr", "min_g": 150, "max_g": 300 },
         { "id": "strawberries", "min_g": 100, "max_g": 200 },
@@ -98,6 +103,7 @@
       "name": "Мишмаш",
       "meal_types": ["breakfast", "dinner"], "protein": "eggs", "cuisine": "bulgarian",
       "prep_min": 8, "cook_min": 12,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "egg", "min_g": 120, "max_g": 240, "step_g": 60 },
         { "id": "pepper_sweet", "min_g": 80, "max_g": 150 },
@@ -123,6 +129,7 @@
       "name": "Яйца по панагюрски (лека версия)",
       "meal_types": ["breakfast"], "protein": "eggs", "cuisine": "bulgarian",
       "prep_min": 5, "cook_min": 10,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "egg", "min_g": 120, "max_g": 180, "step_g": 60 },
         { "id": "yogurt_whole", "min_g": 100, "max_g": 200 },
@@ -147,6 +154,7 @@
       "name": "Омлет със спанак и сирене",
       "meal_types": ["breakfast", "dinner"], "protein": "eggs", "cuisine": "international",
       "prep_min": 5, "cook_min": 8,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "egg", "min_g": 120, "max_g": 240, "step_g": 60 },
         { "id": "spinach_fresh", "min_g": 50, "max_g": 120 },
@@ -168,6 +176,7 @@
       "name": "Пълнозърнест тост с яйце и авокадо",
       "meal_types": ["breakfast"], "protein": "eggs", "cuisine": "international",
       "prep_min": 5, "cook_min": 5,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "bread_wholewheat", "min_g": 35, "max_g": 105, "step_g": 35 },
         { "id": "egg", "min_g": 60, "max_g": 180, "step_g": 60 },
@@ -190,6 +199,7 @@
       "name": "Филия с извара, домат и краставица",
       "meal_types": ["breakfast", "snack"], "protein": "dairy", "cuisine": "bulgarian",
       "prep_min": 5, "cook_min": 0,
+      "equipment": [],
       "ingredients": [
         { "id": "bread_wholewheat", "min_g": 35, "max_g": 105, "step_g": 35 },
         { "id": "cottage_cheese_lowfat", "min_g": 100, "max_g": 200 },
@@ -210,6 +220,7 @@
       "name": "Протеинови палачинки с извара",
       "meal_types": ["breakfast"], "protein": "dairy", "cuisine": "fitness",
       "prep_min": 5, "cook_min": 12,
+      "equipment": ["stovetop", "blender"],
       "ingredients": [
         { "id": "oats_rolled", "min_g": 30, "max_g": 60 },
         { "id": "egg", "min_g": 60, "max_g": 120, "step_g": 60 },
@@ -234,6 +245,7 @@
       "name": "Шакшука",
       "meal_types": ["breakfast", "dinner"], "protein": "eggs", "cuisine": "international",
       "prep_min": 8, "cook_min": 20,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "egg", "min_g": 120, "max_g": 180, "step_g": 60 },
         { "id": "tomatoes_canned", "min_g": 150, "max_g": 250 },
@@ -262,6 +274,7 @@
       "name": "Бъркани яйца с домати и сирене",
       "meal_types": ["breakfast"], "protein": "eggs", "cuisine": "bulgarian",
       "prep_min": 5, "cook_min": 6,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "egg", "min_g": 120, "max_g": 240, "step_g": 60 },
         { "id": "tomato", "min_g": 80, "max_g": 150 },
@@ -284,6 +297,7 @@
       "name": "Бъркани яйца с гъби и кашкавал",
       "meal_types": ["breakfast"], "protein": "eggs", "cuisine": "bulgarian",
       "prep_min": 5, "cook_min": 8,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "egg", "min_g": 120, "max_g": 240, "step_g": 60 },
         { "id": "mushrooms", "min_g": 60, "max_g": 120 },
@@ -307,6 +321,7 @@
       "name": "Пържени филийки със сирене",
       "meal_types": ["breakfast"], "protein": "eggs", "cuisine": "bulgarian",
       "prep_min": 5, "cook_min": 8,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "bread_white", "min_g": 70, "max_g": 140, "step_g": 35 },
         { "id": "egg", "min_g": 60, "max_g": 120, "step_g": 60 },
@@ -329,6 +344,7 @@
       "name": "Яйца на очи със спанак и сирене",
       "meal_types": ["breakfast"], "protein": "eggs", "cuisine": "bulgarian",
       "prep_min": 3, "cook_min": 7,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "egg", "min_g": 120, "max_g": 180, "step_g": 60 },
         { "id": "spinach_fresh", "min_g": 80, "max_g": 150 },
@@ -351,6 +367,7 @@
       "name": "Омлет с печени чушки и кашкавал",
       "meal_types": ["breakfast", "dinner"], "protein": "eggs", "cuisine": "bulgarian",
       "prep_min": 5, "cook_min": 8,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "egg", "min_g": 120, "max_g": 240, "step_g": 60 },
         { "id": "pepper_sweet", "min_g": 60, "max_g": 120 },
@@ -373,6 +390,7 @@
       "name": "Сирене по шопски",
       "meal_types": ["breakfast", "dinner"], "protein": "dairy", "cuisine": "bulgarian",
       "prep_min": 10, "cook_min": 20,
+      "equipment": ["oven"],
       "ingredients": [
         { "id": "feta_cheese", "min_g": 60, "max_g": 120 },
         { "id": "tomato", "min_g": 80, "max_g": 150 },
@@ -389,6 +407,18 @@
         "Счупете отгоре яйцата и печете непокрито още 5–6 минути, докато белтъкът се стегне.",
         "Поръсете с магданоз и сервирайте топло с хляб."
       ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": ["airfryer"],
+          "steps": {
+            "1": "Загрейте air fryer-а на 180 °C.",
+            "2": "Намажете малко гювече или огнеупорна купа, която се събира в air fryer-а, с маслото и наредете на пластове натрошеното сирене, нарязаните домати и чушки.",
+            "3": "Покрийте с фолио и печете 8–10 минути, докато сиренето започне да се топи.",
+            "4": "Счупете отгоре яйцата и печете непокрито още 4–5 минути, докато белтъкът се стегне."
+          }
+        }
+      ],
       "tags": ["high_protein", "low_carb_friendly"]
     },
     {
@@ -396,6 +426,7 @@
       "name": "Картофи с яйца на тиган",
       "meal_types": ["breakfast", "dinner"], "protein": "eggs", "cuisine": "bulgarian",
       "prep_min": 10, "cook_min": 20,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "potato", "min_g": 150, "max_g": 300 },
         { "id": "egg", "min_g": 120, "max_g": 180, "step_g": 60 },
@@ -420,6 +451,7 @@
       "name": "Яйца с тиквички и сирене",
       "meal_types": ["breakfast", "dinner"], "protein": "eggs", "cuisine": "bulgarian",
       "prep_min": 5, "cook_min": 10,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "zucchini", "min_g": 120, "max_g": 250 },
         { "id": "egg", "min_g": 120, "max_g": 180, "step_g": 60 },
@@ -442,6 +474,7 @@
       "name": "Филия с лютеница, сирене и варено яйце",
       "meal_types": ["breakfast"], "protein": "eggs", "cuisine": "bulgarian",
       "prep_min": 5, "cook_min": 10,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "bread_wholewheat", "min_g": 35, "max_g": 105, "step_g": 35 },
         { "id": "lyutenitsa", "min_g": 20, "max_g": 50 },
@@ -461,6 +494,7 @@
       "name": "Тортила с яйца, спанак и сирене",
       "meal_types": ["breakfast"], "protein": "eggs", "cuisine": "international",
       "prep_min": 5, "cook_min": 6,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "tortilla", "min_g": 60, "max_g": 120, "step_g": 60 },
         { "id": "egg", "min_g": 120, "max_g": 180, "step_g": 60 },
@@ -482,6 +516,7 @@
       "name": "Яйчени мъфини със зеленчуци и кашкавал",
       "meal_types": ["breakfast", "snack"], "protein": "eggs", "cuisine": "fitness",
       "prep_min": 10, "cook_min": 20, "batch_servings": 3, "keeps_days": 3,
+      "equipment": ["oven"],
       "ingredients": [
         { "id": "egg", "min_g": 120, "max_g": 180, "step_g": 60 },
         { "id": "pepper_sweet", "min_g": 40, "max_g": 80 },
@@ -498,6 +533,16 @@
         "Разпределете сместа във формичките до 3/4 и печете 18–20 минути, докато се стегнат.",
         "Изстинали, се пазят в хладилника до 3 дни; затоплете ги за 30 секунди в микровълновата."
       ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": ["airfryer"],
+          "steps": {
+            "1": "Загрейте air fryer-а на 160 °C и намажете силиконови формички за мъфини с олиото.",
+            "4": "Разпределете сместа във формичките до 3/4, наредете ги в коша и печете 12–15 минути, докато се стегнат."
+          }
+        }
+      ],
       "tags": ["high_protein", "meal_prep", "low_carb_friendly"]
     },
     {
@@ -505,6 +550,7 @@
       "name": "Палачинки от банан и яйца",
       "meal_types": ["breakfast"], "protein": "eggs", "cuisine": "fitness",
       "prep_min": 5, "cook_min": 10,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "banana", "min_g": 80, "max_g": 150 },
         { "id": "egg", "min_g": 120, "max_g": 180, "step_g": 60 },
@@ -527,6 +573,7 @@
       "name": "Попара със сирене",
       "meal_types": ["breakfast"], "protein": "dairy", "cuisine": "bulgarian",
       "prep_min": 3, "cook_min": 5,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "bread_white", "min_g": 70, "max_g": 140, "step_g": 35 },
         { "id": "milk_whole", "min_g": 200, "max_g": 300 },
@@ -546,6 +593,7 @@
       "name": "Баница със сирене и извара",
       "meal_types": ["breakfast"], "protein": "dairy", "cuisine": "bulgarian",
       "prep_min": 20, "cook_min": 35, "batch_servings": 6, "keeps_days": 3,
+      "equipment": ["oven"],
       "ingredients": [
         { "id": "filo_pastry", "min_g": 60, "max_g": 90 },
         { "id": "feta_cheese", "min_g": 40, "max_g": 70 },
@@ -569,6 +617,7 @@
       "name": "Тиганици с кисело мляко и мед",
       "meal_types": ["breakfast"], "protein": "dairy", "cuisine": "bulgarian",
       "prep_min": 10, "cook_min": 15, "batch_servings": 2, "keeps_days": 1,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "flour_wheat", "min_g": 50, "max_g": 90 },
         { "id": "yogurt_whole", "min_g": 80, "max_g": 150 },
@@ -591,6 +640,7 @@
       "name": "Домашно мюсли с кефир и ябълка",
       "meal_types": ["breakfast"], "protein": "dairy", "cuisine": "international",
       "prep_min": 5, "cook_min": 0,
+      "equipment": [],
       "ingredients": [
         { "id": "oats_rolled", "min_g": 40, "max_g": 80 },
         { "id": "kefir", "min_g": 200, "max_g": 350 },
@@ -611,6 +661,7 @@
       "name": "Тост с крема сирене, краставица и пушена сьомга",
       "meal_types": ["breakfast"], "protein": "fish", "cuisine": "international",
       "prep_min": 5, "cook_min": 3,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "bread_wholewheat", "min_g": 70, "max_g": 105, "step_g": 35 },
         { "id": "cream_cheese", "min_g": 20, "max_g": 40 },
@@ -632,6 +683,7 @@
       "name": "Протеинова овесена каша с фъстъчено масло",
       "meal_types": ["breakfast"], "protein": "dairy", "cuisine": "fitness",
       "prep_min": 3, "cook_min": 5,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "oats_rolled", "min_g": 40, "max_g": 80 },
         { "id": "milk_low_fat", "min_g": 150, "max_g": 250 },
@@ -651,6 +703,7 @@
       "name": "Тофу „бъркани яйца“ със спанак и домати",
       "meal_types": ["breakfast", "dinner"], "protein": "tofu", "cuisine": "international",
       "prep_min": 5, "cook_min": 8,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "tofu", "min_g": 120, "max_g": 220 },
         { "id": "spinach_fresh", "min_g": 50, "max_g": 100 },
@@ -676,6 +729,7 @@
       "name": "Домашен хумус с пълнозърнест хляб и зеленчуци",
       "meal_types": ["breakfast", "snack"], "protein": "legumes", "cuisine": "international",
       "prep_min": 10, "cook_min": 0,
+      "equipment": ["blender"],
       "ingredients": [
         { "id": "chickpeas_canned", "min_g": 80, "max_g": 150 },
         { "id": "tahini", "min_g": 10, "max_g": 20 },

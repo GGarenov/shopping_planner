@@ -5,12 +5,14 @@ import {
   DEFAULT_BREAKFAST,
   DEFAULT_SHOPPING,
   DEFAULT_MODE,
+  EQUIPMENT_OPTIONS,
   EXCLUDE_OPTIONS,
   MODE_OPTIONS,
   PANTRY_OPTIONS,
   SHOPPING_OPTIONS,
   type NutritionMode,
 } from "./options";
+import { EQUIPMENT } from "@/lib/recipes/equipment";
 
 /**
  * Validation messages below are translation keys of the "errors" namespace (messages/<locale>/errors.json).
@@ -31,6 +33,7 @@ export const ERROR_KEYS = [
   "kcalMax",
   "proteinRange",
   "kcalSpan",
+  "equipmentRequired",
   "invalidData",
   "invalidValues",
   "saveFailed",
@@ -61,6 +64,11 @@ export const profileInputSchema = z.object({
   /** Stored in profiles.options (no columns of their own). */
   breakfast_style: oneOf(BREAKFAST_OPTIONS).default(DEFAULT_BREAKFAST),
   shopping_style: oneOf(SHOPPING_OPTIONS).default(DEFAULT_SHOPPING),
+  /** Kitchen equipment, at least one (profiles.options.equipment). Missing = everything, as for older profiles. */
+  equipment: z
+    .array(oneOf(EQUIPMENT_OPTIONS))
+    .min(1, "equipmentRequired")
+    .default([...EQUIPMENT]),
   consent: z.literal(true, { error: "consentRequired" }),
 });
 
@@ -91,7 +99,13 @@ export interface ProfileRow {
   exclude_tags: string[];
   allergens: string[];
   pantry: string[];
-  options: { consent_at?: string; kcal_tolerance?: number; breakfast_style?: string; shopping_style?: string } & Record<string, unknown>;
+  options: {
+    consent_at?: string;
+    kcal_tolerance?: number;
+    breakfast_style?: string;
+    shopping_style?: string;
+    equipment?: string[];
+  } & Record<string, unknown>;
   targets_override: { kcal_min: number; kcal_max: number; protein_min: number } | null;
 }
 

@@ -2,11 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getLocale, getTranslations } from "next-intl/server";
-import { ingredientName, recipeName, recipeSteps } from "@/lib/i18n/content";
+import { ingredientName, recipeName, recipeSteps, recipeWaySteps } from "@/lib/i18n/content";
 import { num } from "@/lib/i18n/format";
 import { dayLongKey, slotKey } from "@/lib/planner/labels";
 import type { Recipe } from "@/lib/planner/plan";
 import { getPlan } from "@/lib/plans/load";
+import { BASE_WAY, recipeWays, stepsForWay } from "@/lib/recipes/equipment";
 import { recipePhoto } from "@/lib/recipes/images";
 import { requireCompleteProfile } from "@/lib/profile/load";
 import { createClient } from "@/lib/supabase/server";
@@ -23,13 +24,22 @@ interface RecipeData extends Recipe {
   total_min?: number;
 }
 
-export default async function MealPage({ params }: { params: Promise<{ id: string; day: string; slot: string }> }) {
+export default async function MealPage({
+  params,
+  searchParams,
+}: {
+  params: Promise<{ id: string; day: string; slot: string }>;
+  /** `way`: another way to cook it (e.g. "airfryer" or "base"), chosen with the switch above the steps. */
+  searchParams: Promise<{ way?: string }>;
+}) {
   const { id, day, slot } = await params;
+  const { way: wayParam } = await searchParams;
   await requireCompleteProfile();
-  const [t, tp, tc, locale] = await Promise.all([
+  const [t, tp, tc, to, locale] = await Promise.all([
     getTranslations("recipe"),
     getTranslations("plan"),
     getTranslations("common"),
+    getTranslations("options"),
     getLocale(),
   ]);
   const supabase = await createClient();
@@ -46,7 +56,14 @@ export default async function MealPage({ params }: { params: Promise<{ id: strin
   const photo = recipePhoto(meal.recipe_id);
   const time = recipe?.total_min ?? ((recipe?.prep_min ?? 0) + (recipe?.cook_min ?? 0) || null);
   const name = recipeName(meal.recipe_id, meal.recipe, locale);
-  const steps = recipe?.steps?.length ? recipeSteps(meal.recipe_id, recipe.steps, locale) : null;
+  // The way the planner chose for the user's equipment (meal.way), or the one picked with the switch.
+  const ways = recipe ? recipeWays(recipe) : [];
+  const way = ways.find((w) => w.id === wayParam) ?? ways.find((w) => w.id === (meal.way ?? BASE_WAY)) ?? ways[0];
+  const baseSteps = recipe?.steps?.length ? recipeSteps(meal.recipe_id, recipe.steps, locale) : null;
+  // English replacements only on top of English steps (recipeSteps falls back to Bulgarian when they are missing).
+  const stepsLocale = baseSteps && baseSteps !== recipe?.steps ? locale : "bg";
+  const steps = baseSteps && way ? stepsForWay(baseSteps, recipeWaySteps(meal.recipe_id, way.id, way.steps, stepsLocale)) : baseSteps;
+  const wayLabel = (equipment: string[]) => equipment.map((e) => to(`equipment.${e}`)).join(" + ");
   const grams = (n: number) => tc("grams", { n: num(n, locale) });
 
   return (
@@ -74,10 +91,16 @@ export default async function MealPage({ params }: { params: Promise<{ id: strin
           {/* eslint-disable-next-line @next/next/no-img-element -- pre-sized 800 px WebP from public/recipes */}
           <img src={photo.large} alt={name} width={800} height={800} className="aspect-square w-full rounded-3xl object-cover shadow-sm" />
           <figcaption className="text-right text-xs text-subtle">
-            {t("photoNote")} {photo.credit ? `${photo.credit}, ` : null}
-            <a href={photo.sourceUrl} target="_blank" rel="noopener noreferrer" className="underline">
-              {photo.site}
-            </a>
+            {photo.generated ? (
+              t("photoGenerated")
+            ) : (
+              <>
+                {t("photoNote")} {photo.credit ? `${photo.credit}, ` : null}
+                <a href={photo.sourceUrl} target="_blank" rel="noopener noreferrer" className="underline">
+                  {photo.site}
+                </a>
+              </>
+            )}
           </figcaption>
         </figure>
       )}
@@ -108,6 +131,24 @@ export default async function MealPage({ params }: { params: Promise<{ id: strin
       {steps ? (
         <section className="flex flex-col gap-2">
           <h2 className="text-lg font-semibold">{t("steps")}</h2>
+          {ways.length > 1 && (
+            <nav aria-label={t("ways")} className="flex flex-wrap gap-2">
+              {ways.map((w) => (
+                <Link
+                  key={w.id}
+                  href={`?way=${w.id}`}
+                  replace
+                  scroll={false}
+                  aria-current={w.id === way?.id ? "true" : undefined}
+                  className={`rounded-full border px-3 py-1.5 text-sm font-semibold ${
+                    w.id === way?.id ? "border-accent bg-accent-soft" : "border-border text-subtle"
+                  }`}
+                >
+                  {wayLabel(w.equipment)}
+                </Link>
+              ))}
+            </nav>
+          )}
           <ol className="flex flex-col gap-3">
             {steps.map((s, i) => (
               <li key={i} className="flex gap-3">

@@ -1,12 +1,13 @@
 {
   "_about": {
     "description": "Recipes for the planner, in Bulgarian. Built from data/recipes_src by scripts/build_recipes.mjs — edit the sources, not this file.",
-    "updated": "2026-12-03",
+    "updated": "2026-12-09",
     "amounts": "Grams per serving of raw, edible ingredient (peeled, without bone). min_g/max_g = range the solver may choose; g = fixed; min_g 0 = optional; step_g = whole pieces only (eggs 60 g each).",
     "batch_servings": "Smallest sensible batch to cook at once (e.g. a tray of brownies = 8). Leftovers keep for keeps_days.",
+    "equipment": "Kitchen equipment the recipe as written needs (stovetop, oven, airfryer, microwave, blender; [] = no cooking). alternatives: other ways to cook it, each with its full equipment list and replacement texts for some steps (keys are step numbers from 1).",
     "diets": "Derived: a diet fits if all required ingredients fit it. low_carb = 20 g carbs or less per serving at mid amounts.",
     "nutrition_per_serving": "Macros with every ingredient at its min and at its max amount (USDA or manual values from ingredients.json).",
-    "count": 180
+    "count": 205
   },
   "recipes": [
     {
@@ -19,6 +20,9 @@
       "cuisine": "fitness",
       "prep_min": 3,
       "cook_min": 5,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "oats_rolled",
@@ -94,6 +98,9 @@
       "cuisine": "fitness",
       "prep_min": 5,
       "cook_min": 6,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "oats_rolled",
@@ -181,6 +188,7 @@
       "cuisine": "fitness",
       "prep_min": 5,
       "cook_min": 0,
+      "equipment": [],
       "ingredients": [
         {
           "id": "oats_rolled",
@@ -268,6 +276,7 @@
       "cuisine": "fitness",
       "prep_min": 3,
       "cook_min": 0,
+      "equipment": [],
       "ingredients": [
         {
           "id": "cottage_cheese_lowfat",
@@ -338,6 +347,7 @@
       "cuisine": "fitness",
       "prep_min": 3,
       "cook_min": 0,
+      "equipment": [],
       "ingredients": [
         {
           "id": "skyr",
@@ -410,6 +420,9 @@
       "cuisine": "bulgarian",
       "prep_min": 8,
       "cook_min": 12,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "egg",
@@ -514,6 +527,9 @@
       "cuisine": "bulgarian",
       "prep_min": 5,
       "cook_min": 10,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "egg",
@@ -614,6 +630,9 @@
       "cuisine": "international",
       "prep_min": 5,
       "cook_min": 8,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "egg",
@@ -707,6 +726,9 @@
       "cuisine": "international",
       "prep_min": 5,
       "cook_min": 5,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "bread_wholewheat",
@@ -797,6 +819,7 @@
       "cuisine": "bulgarian",
       "prep_min": 5,
       "cook_min": 0,
+      "equipment": [],
       "ingredients": [
         {
           "id": "bread_wholewheat",
@@ -882,6 +905,10 @@
       "cuisine": "fitness",
       "prep_min": 5,
       "cook_min": 12,
+      "equipment": [
+        "stovetop",
+        "blender"
+      ],
       "ingredients": [
         {
           "id": "oats_rolled",
@@ -985,6 +1012,9 @@
       "cuisine": "international",
       "prep_min": 8,
       "cook_min": 20,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "egg",
@@ -1102,6 +1132,9 @@
       "cuisine": "bulgarian",
       "prep_min": 5,
       "cook_min": 6,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "egg",
@@ -1197,6 +1230,9 @@
       "cuisine": "bulgarian",
       "prep_min": 5,
       "cook_min": 8,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "egg",
@@ -1296,6 +1332,9 @@
       "cuisine": "bulgarian",
       "prep_min": 5,
       "cook_min": 8,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "bread_white",
@@ -1386,6 +1425,9 @@
       "cuisine": "bulgarian",
       "prep_min": 3,
       "cook_min": 7,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "egg",
@@ -1483,6 +1525,9 @@
       "cuisine": "bulgarian",
       "prep_min": 5,
       "cook_min": 8,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "egg",
@@ -1579,6 +1624,9 @@
       "cuisine": "bulgarian",
       "prep_min": 10,
       "cook_min": 20,
+      "equipment": [
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "feta_cheese",
@@ -1623,6 +1671,20 @@
         "Покрийте и печете 12–15 минути, докато сиренето започне да се топи.",
         "Счупете отгоре яйцата и печете непокрито още 5–6 минути, докато белтъкът се стегне.",
         "Поръсете с магданоз и сервирайте топло с хляб."
+      ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": [
+            "airfryer"
+          ],
+          "steps": {
+            "1": "Загрейте air fryer-а на 180 °C.",
+            "2": "Намажете малко гювече или огнеупорна купа, която се събира в air fryer-а, с маслото и наредете на пластове натрошеното сирене, нарязаните домати и чушки.",
+            "3": "Покрийте с фолио и печете 8–10 минути, докато сиренето започне да се топи.",
+            "4": "Счупете отгоре яйцата и печете непокрито още 4–5 минути, докато белтъкът се стегне."
+          }
+        }
       ],
       "tags": [
         "high_protein",
@@ -1676,6 +1738,9 @@
       "cuisine": "bulgarian",
       "prep_min": 10,
       "cook_min": 20,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "potato",
@@ -1771,6 +1836,9 @@
       "cuisine": "bulgarian",
       "prep_min": 5,
       "cook_min": 10,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "zucchini",
@@ -1868,6 +1936,9 @@
       "cuisine": "bulgarian",
       "prep_min": 5,
       "cook_min": 10,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "bread_wholewheat",
@@ -1952,6 +2023,9 @@
       "cuisine": "international",
       "prep_min": 5,
       "cook_min": 6,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "tortilla",
@@ -2043,6 +2117,9 @@
       "cook_min": 20,
       "batch_servings": 3,
       "keeps_days": 3,
+      "equipment": [
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "egg",
@@ -2084,6 +2161,18 @@
         "Разбийте яйцата със солта, добавете зеленчуците и кашкавала и разбъркайте.",
         "Разпределете сместа във формичките до 3/4 и печете 18–20 минути, докато се стегнат.",
         "Изстинали, се пазят в хладилника до 3 дни; затоплете ги за 30 секунди в микровълновата."
+      ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": [
+            "airfryer"
+          ],
+          "steps": {
+            "1": "Загрейте air fryer-а на 160 °C и намажете силиконови формички за мъфини с олиото.",
+            "4": "Разпределете сместа във формичките до 3/4, наредете ги в коша и печете 12–15 минути, докато се стегнат."
+          }
+        }
       ],
       "tags": [
         "high_protein",
@@ -2133,6 +2222,9 @@
       "cuisine": "fitness",
       "prep_min": 5,
       "cook_min": 10,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "banana",
@@ -2228,6 +2320,9 @@
       "cuisine": "bulgarian",
       "prep_min": 3,
       "cook_min": 5,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "bread_white",
@@ -2306,6 +2401,9 @@
       "cook_min": 35,
       "batch_servings": 6,
       "keeps_days": 3,
+      "equipment": [
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "filo_pastry",
@@ -2398,6 +2496,9 @@
       "cook_min": 15,
       "batch_servings": 2,
       "keeps_days": 1,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "flour_wheat",
@@ -2487,6 +2588,7 @@
       "cuisine": "international",
       "prep_min": 5,
       "cook_min": 0,
+      "equipment": [],
       "ingredients": [
         {
           "id": "oats_rolled",
@@ -2574,6 +2676,9 @@
       "cuisine": "international",
       "prep_min": 5,
       "cook_min": 3,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "bread_wholewheat",
@@ -2664,6 +2769,9 @@
       "cuisine": "fitness",
       "prep_min": 3,
       "cook_min": 5,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "oats_rolled",
@@ -2747,6 +2855,9 @@
       "cuisine": "international",
       "prep_min": 5,
       "cook_min": 8,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "tofu",
@@ -2851,6 +2962,9 @@
       "cuisine": "international",
       "prep_min": 10,
       "cook_min": 0,
+      "equipment": [
+        "blender"
+      ],
       "ingredients": [
         {
           "id": "chickpeas_canned",
@@ -2924,7 +3038,8 @@
         "sesame"
       ],
       "exclusion_tags": [
-        "gluten"
+        "gluten",
+        "legumes"
       ],
       "nutrition_per_serving": {
         "min": {
@@ -2956,6 +3071,9 @@
       "cook_min": 20,
       "batch_servings": 1,
       "keeps_days": 3,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "chicken_breast",
@@ -3047,6 +3165,10 @@
       "cook_min": 50,
       "batch_servings": 4,
       "keeps_days": 3,
+      "equipment": [
+        "stovetop",
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "chicken_thigh",
@@ -3135,6 +3257,9 @@
       "cook_min": 50,
       "batch_servings": 2,
       "keeps_days": 3,
+      "equipment": [
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "chicken_thigh",
@@ -3183,6 +3308,19 @@
         "Разбъркайте картофите, лука, бутчетата, зехтина, чесъна и подправките в тава.",
         "Печете 45–50 минути, като обърнете веднъж по средата, докато бутчетата се зачервят."
       ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": [
+            "airfryer"
+          ],
+          "steps": {
+            "1": "Загрейте air fryer-а на 190 °C.",
+            "3": "Разбъркайте картофите, лука, бутчетата, зехтина, чесъна и подправките в купа.",
+            "4": "Печете в коша на един пласт 25–30 минути, като разклатите и обърнете по средата, докато бутчетата се зачервят."
+          }
+        }
+      ],
       "tags": [
         "family",
         "one_pan",
@@ -3226,6 +3364,9 @@
       "cook_min": 25,
       "batch_servings": 2,
       "keeps_days": 3,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "chicken_breast",
@@ -3324,6 +3465,9 @@
       "prep_min": 20,
       "cook_min": 20,
       "keeps_days": 2,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "chicken_breast",
@@ -3434,6 +3578,9 @@
       "prep_min": 10,
       "cook_min": 20,
       "keeps_days": 2,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "pasta",
@@ -3500,6 +3647,7 @@
       "exclusion_tags": [
         "dairy",
         "gluten",
+        "pasta",
         "poultry"
       ],
       "nutrition_per_serving": {
@@ -3530,6 +3678,9 @@
       "cuisine": "international",
       "prep_min": 10,
       "cook_min": 12,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "tortilla",
@@ -3637,6 +3788,10 @@
       "prep_min": 15,
       "cook_min": 30,
       "keeps_days": 3,
+      "equipment": [
+        "stovetop",
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "turkey_breast",
@@ -3690,6 +3845,18 @@
         "Овкусете пуешкото филе със сол, черен пипер и чесън и го изпечете на тиган с останалия зехтин по 4–5 минути от всяка страна.",
         "Оставете месото да почине 3 минути, нарежете го и сервирайте с булгура и зеленчуците."
       ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": [
+            "stovetop",
+            "airfryer"
+          ],
+          "steps": {
+            "1": "Нарежете тиквичките, чушките и лука на едри парчета, разбъркайте ги с половината зехтин, риган и сол и ги печете в air fryer на 190 °C 15–18 минути, като разклатите коша по средата."
+          }
+        }
+      ],
       "tags": [
         "high_protein",
         "meal_prep",
@@ -3737,6 +3904,9 @@
       "cook_min": 45,
       "batch_servings": 4,
       "keeps_days": 3,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "chicken_thigh",
@@ -3826,6 +3996,10 @@
       "cook_min": 60,
       "batch_servings": 4,
       "keeps_days": 3,
+      "equipment": [
+        "stovetop",
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "chicken_thigh",
@@ -3907,6 +4081,9 @@
       "cuisine": "international",
       "prep_min": 15,
       "cook_min": 30,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "chicken_breast",
@@ -4002,6 +4179,9 @@
       "cook_min": 25,
       "batch_servings": 3,
       "keeps_days": 3,
+      "equipment": [
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "minced_chicken",
@@ -4060,6 +4240,19 @@
         "Печете 20–25 минути, като ги обърнете по средата.",
         "Сервирайте с кисело мляко и салата."
       ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": [
+            "airfryer"
+          ],
+          "steps": {
+            "1": "Загрейте air fryer-а на 190 °C.",
+            "3": "Оформете кюфтета, наредете ги в коша на air fryer-а върху хартия за печене и ги намажете със зехтина.",
+            "4": "Печете 12–15 минути, като ги обърнете по средата."
+          }
+        }
+      ],
       "tags": [
         "high_protein",
         "meal_prep",
@@ -4109,6 +4302,9 @@
       "cuisine": "bulgarian",
       "prep_min": 10,
       "cook_min": 25,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "chicken_liver",
@@ -4194,6 +4390,9 @@
       "cuisine": "international",
       "prep_min": 10,
       "cook_min": 25,
+      "equipment": [
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "chicken_breast",
@@ -4233,6 +4432,20 @@
         "Срежете пилешките гърди хоризонтално на по-тънки пържоли, посолете ги и ги наредете в тава, намазана със зехтина.",
         "Наредете отгоре резени домат, поръсете с ригана и печете 15 минути.",
         "Поръсете с настъргания кашкавал и печете още 8–10 минути. По желание печете до тях картофи на резени."
+      ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": [
+            "airfryer"
+          ],
+          "steps": {
+            "1": "Загрейте air fryer-а на 180 °C.",
+            "2": "Срежете пилешките гърди хоризонтално на по-тънки пържоли, посолете ги и ги намажете със зехтина.",
+            "3": "Наредете ги в коша, сложете отгоре резени домат, поръсете с ригана и печете 10–12 минути.",
+            "4": "Поръсете с настъргания кашкавал и печете още 3–4 минути, докато се разтопи."
+          }
+        }
       ],
       "tags": [
         "high_protein",
@@ -4279,6 +4492,9 @@
       "cuisine": "international",
       "prep_min": 10,
       "cook_min": 20,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "chicken_breast",
@@ -4369,6 +4585,9 @@
       "cuisine": "international",
       "prep_min": 10,
       "cook_min": 15,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "chicken_breast",
@@ -4462,6 +4681,10 @@
       "cuisine": "fitness",
       "prep_min": 15,
       "cook_min": 20,
+      "equipment": [
+        "oven",
+        "blender"
+      ],
       "ingredients": [
         {
           "id": "chicken_breast",
@@ -4515,6 +4738,19 @@
         "Наредете в тава с хартия, напръскайте с олиото и печете 15–18 минути, като ги обърнете по средата.",
         "За дипа разбъркайте йогурта с чесъна и копъра. Сервирайте със салата."
       ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": [
+            "airfryer",
+            "blender"
+          ],
+          "steps": {
+            "1": "Загрейте air fryer-а на 190 °C.",
+            "4": "Наредете стрипсовете в коша на един пласт, напръскайте ги с олиото и печете 10–12 минути, като ги обърнете по средата."
+          }
+        }
+      ],
       "tags": [
         "high_protein",
         "family"
@@ -4566,6 +4802,10 @@
       "cook_min": 45,
       "batch_servings": 2,
       "keeps_days": 3,
+      "equipment": [
+        "stovetop",
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "chicken_thigh",
@@ -4616,6 +4856,18 @@
         "Междувременно задушете булгура 2 минути в зехтина, добавете нарязания домат и двойно количество гореща вода и гответе 12–15 минути.",
         "Сервирайте пилето върху булгура."
       ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": [
+            "stovetop",
+            "airfryer"
+          ],
+          "steps": {
+            "2": "Печете пилето в air fryer на 190 °C 22–25 минути, като го обърнете по средата, докато се зачерви."
+          }
+        }
+      ],
       "tags": [
         "high_protein",
         "meal_prep",
@@ -4663,6 +4915,10 @@
       "prep_min": 10,
       "cook_min": 35,
       "keeps_days": 3,
+      "equipment": [
+        "stovetop",
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "pork_tenderloin",
@@ -4712,6 +4968,19 @@
         "Сварете зеления боб 5–6 минути в подсолена вода.",
         "Оставете месото да почине 5 минути, нарежете го на медальони и сервирайте."
       ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": [
+            "stovetop",
+            "airfryer"
+          ],
+          "steps": {
+            "1": "Нарежете сладките картофи на кубчета, разбъркайте ги с половината зехтин и сол и ги печете в air fryer на 190 °C 15–18 минути, като разклатите коша по средата. Извадете ги.",
+            "3": "Намажете месото с останалия зехтин и го печете в air fryer на 190 °C 15–18 минути, като го обърнете по средата."
+          }
+        }
+      ],
       "tags": [
         "high_protein",
         "meal_prep"
@@ -4758,6 +5027,9 @@
       "cook_min": 30,
       "batch_servings": 2,
       "keeps_days": 3,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "pork_tenderloin",
@@ -4855,6 +5127,9 @@
       "cuisine": "international",
       "prep_min": 15,
       "cook_min": 15,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "pork_tenderloin",
@@ -4962,6 +5237,10 @@
       "cuisine": "bulgarian",
       "prep_min": 10,
       "cook_min": 40,
+      "equipment": [
+        "stovetop",
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "pork_shoulder",
@@ -5016,6 +5295,18 @@
         "Изпечете пържолите на сгорещен грил тиган по 4–5 минути от всяка страна.",
         "Сервирайте с печените зеленчуци."
       ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": [
+            "stovetop",
+            "airfryer"
+          ],
+          "steps": {
+            "1": "Нарежете картофите, тиквичките и чушките, разбъркайте ги със зехтина, ригана и половината сол и ги печете в air fryer на 190 °C 20–25 минути, като разклащате коша на всеки 8–10 минути."
+          }
+        }
+      ],
       "tags": [
         "high_protein"
       ],
@@ -5060,6 +5351,9 @@
       "cook_min": 90,
       "batch_servings": 4,
       "keeps_days": 4,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "pork_shoulder",
@@ -5141,6 +5435,10 @@
       "cook_min": 45,
       "batch_servings": 2,
       "keeps_days": 2,
+      "equipment": [
+        "stovetop",
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "pork_shoulder",
@@ -5245,6 +5543,9 @@
       "cuisine": "bulgarian",
       "prep_min": 20,
       "cook_min": 35,
+      "equipment": [
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "pork_shoulder",
@@ -5293,6 +5594,20 @@
         "Наредете шишовете върху картофите, намажете ги с останалото олио и поръсете с черен пипер.",
         "Печете на 220 °C 30–35 минути, като обърнете шишовете по средата. Сервирайте със салата."
       ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": [
+            "airfryer"
+          ],
+          "steps": {
+            "1": "Нарежете месото, чушката и лука на едри парчета и ги нанижете последователно на къси шишове, които се събират в коша.",
+            "2": "Нарежете картофите на резени и ги разбъркайте с половината олио, сол и червен пипер.",
+            "3": "Намажете шишовете с останалото олио и поръсете с черен пипер.",
+            "4": "Печете картофите в air fryer на 190 °C 10 минути, сложете шишовете отгоре и печете още 12–15 минути, като ги обърнете по средата. Сервирайте със салата."
+          }
+        }
+      ],
       "tags": [
         "family",
         "high_protein"
@@ -5338,6 +5653,9 @@
       "cook_min": 50,
       "batch_servings": 4,
       "keeps_days": 3,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "pork_shoulder",
@@ -5430,6 +5748,9 @@
       "cook_min": 70,
       "batch_servings": 4,
       "keeps_days": 3,
+      "equipment": [
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "pork_shoulder",
@@ -5521,6 +5842,10 @@
       "cook_min": 40,
       "batch_servings": 3,
       "keeps_days": 3,
+      "equipment": [
+        "stovetop",
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "pork_shoulder",
@@ -5604,6 +5929,9 @@
       "cuisine": "international",
       "prep_min": 10,
       "cook_min": 25,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "pork_tenderloin",
@@ -5700,6 +6028,9 @@
       "cuisine": "international",
       "prep_min": 15,
       "cook_min": 20,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "pork_tenderloin",
@@ -5798,6 +6129,10 @@
       "cuisine": "international",
       "prep_min": 15,
       "cook_min": 30,
+      "equipment": [
+        "stovetop",
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "pork_tenderloin",
@@ -5844,6 +6179,19 @@
         "Нарежете филето на медальони, посолете и поръсете с черен пипер.",
         "Запечете ги в останалия зехтин по 3–4 минути от страна и ги сервирайте със зеленчуците."
       ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": [
+            "stovetop",
+            "airfryer"
+          ],
+          "steps": {
+            "1": "Загрейте air fryer-а на 190 °C.",
+            "2": "Нарежете зеленчуците на парчета, разбъркайте ги с половината зехтин, чесъна, ригана и солта и ги печете 15–18 минути, като разклатите коша по средата."
+          }
+        }
+      ],
       "tags": [
         "high_protein",
         "low_carb_friendly"
@@ -5889,6 +6237,9 @@
       "cook_min": 60,
       "batch_servings": 3,
       "keeps_days": 3,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "pork_shoulder",
@@ -5986,6 +6337,10 @@
       "cook_min": 100,
       "batch_servings": 4,
       "keeps_days": 4,
+      "equipment": [
+        "stovetop",
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "pork_shoulder",
@@ -6043,6 +6398,7 @@
       "diets": [],
       "allergens": [],
       "exclusion_tags": [
+        "legumes",
         "pork",
         "red_meat"
       ],
@@ -6074,6 +6430,10 @@
       "cuisine": "international",
       "prep_min": 10,
       "cook_min": 35,
+      "equipment": [
+        "stovetop",
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "beef_steak",
@@ -6129,6 +6489,18 @@
         "Оставете месото да почине 5 минути, преди да го нарежете.",
         "Направете салата от марулята, доматите и краставицата с останалия зехтин и лимонов сок."
       ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": [
+            "stovetop",
+            "airfryer"
+          ],
+          "steps": {
+            "1": "Нарежете картофите на резенки, разбъркайте ги с половината зехтин и сол и ги печете в air fryer на 190 °C 18–20 минути, като разклатите коша по средата."
+          }
+        }
+      ],
       "tags": [
         "high_protein"
       ],
@@ -6172,6 +6544,10 @@
       "cook_min": 120,
       "batch_servings": 4,
       "keeps_days": 3,
+      "equipment": [
+        "stovetop",
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "beef_steak",
@@ -6274,6 +6650,9 @@
       "cook_min": 35,
       "batch_servings": 4,
       "keeps_days": 3,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "pasta",
@@ -6348,6 +6727,7 @@
       ],
       "exclusion_tags": [
         "gluten",
+        "pasta",
         "red_meat"
       ],
       "nutrition_per_serving": {
@@ -6380,6 +6760,9 @@
       "cook_min": 35,
       "batch_servings": 4,
       "keeps_days": 4,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "minced_beef",
@@ -6455,6 +6838,7 @@
       "diets": [],
       "allergens": [],
       "exclusion_tags": [
+        "legumes",
         "red_meat"
       ],
       "nutrition_per_serving": {
@@ -6487,6 +6871,10 @@
       "cook_min": 60,
       "batch_servings": 6,
       "keeps_days": 3,
+      "equipment": [
+        "stovetop",
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "minced_mixed",
@@ -6589,6 +6977,9 @@
       "cook_min": 40,
       "batch_servings": 4,
       "keeps_days": 3,
+      "equipment": [
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "minced_mixed",
@@ -6641,6 +7032,19 @@
         "Оформете кюфтета с мокри ръце и ги наредете върху картофите.",
         "Печете 35–40 минути, като обърнете кюфтетата по средата."
       ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": [
+            "airfryer"
+          ],
+          "steps": {
+            "1": "Загрейте air fryer-а на 190 °C. Нарежете картофите на резени и ги разбъркайте с олиото и половината сол.",
+            "3": "Оформете кюфтета с мокри ръце. Печете картофите в коша 10 минути, после наредете кюфтетата отгоре.",
+            "4": "Печете още 12–15 минути, като обърнете кюфтетата по средата."
+          }
+        }
+      ],
       "tags": [
         "family",
         "meal_prep"
@@ -6689,6 +7093,10 @@
       "cook_min": 60,
       "batch_servings": 4,
       "keeps_days": 3,
+      "equipment": [
+        "stovetop",
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "pepper_sweet",
@@ -6789,6 +7197,9 @@
       "cook_min": 120,
       "batch_servings": 4,
       "keeps_days": 3,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "beef_steak",
@@ -6874,6 +7285,9 @@
       "cook_min": 100,
       "batch_servings": 4,
       "keeps_days": 3,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "beef_steak",
@@ -6963,6 +7377,9 @@
       "cook_min": 90,
       "batch_servings": 3,
       "keeps_days": 3,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "beef_steak",
@@ -7056,6 +7473,9 @@
       "cuisine": "bulgarian",
       "prep_min": 15,
       "cook_min": 25,
+      "equipment": [
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "minced_mixed",
@@ -7103,6 +7523,18 @@
         "Печете на 220 °C 20–25 минути, като обърнете кебапчетата по средата.",
         "Обелете чушките, нарежете ги и ги овкусете със зехтина, оцета и чесъна."
       ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": [
+            "airfryer"
+          ],
+          "steps": {
+            "2": "Оформете продълговати кебапчета и ги наредете в коша на air fryer-а заедно с целите чушки (и по желание картофи на резени).",
+            "3": "Печете на 200 °C 12–15 минути, като обърнете кебапчетата по средата."
+          }
+        }
+      ],
       "tags": [
         "family",
         "high_protein"
@@ -7148,6 +7580,9 @@
       "cuisine": "international",
       "prep_min": 15,
       "cook_min": 15,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "beef_steak",
@@ -7240,6 +7675,10 @@
       "cook_min": 40,
       "batch_servings": 3,
       "keeps_days": 2,
+      "equipment": [
+        "stovetop",
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "zucchini",
@@ -7342,6 +7781,10 @@
       "cook_min": 35,
       "batch_servings": 4,
       "keeps_days": 3,
+      "equipment": [
+        "stovetop",
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "pasta",
@@ -7400,6 +7843,7 @@
       "exclusion_tags": [
         "dairy",
         "gluten",
+        "pasta",
         "pork",
         "red_meat"
       ],
@@ -7433,6 +7877,9 @@
       "cook_min": 35,
       "batch_servings": 4,
       "keeps_days": 3,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "minced_mixed",
@@ -7533,6 +7980,10 @@
       "cuisine": "fitness",
       "prep_min": 15,
       "cook_min": 30,
+      "equipment": [
+        "stovetop",
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "minced_beef",
@@ -7579,6 +8030,18 @@
         "Оформете от каймата кюфте с дебелина 2 см, посолете го и го изпечете на тиган по 4–5 минути от страна. В последната минута сложете отгоре кашкавала.",
         "Сложете кюфтето в големи листа маруля с резени домат и горчица.",
         "Сервирайте със сладките картофи."
+      ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": [
+            "stovetop",
+            "airfryer"
+          ],
+          "steps": {
+            "1": "Нарежете сладките картофи на пръчици, разбъркайте ги със зехтина, червения пипер и малко сол и ги печете в air fryer на 200 °C 15–18 минути, като разклатите коша по средата."
+          }
+        }
       ],
       "tags": [
         "high_protein",
@@ -7629,6 +8092,10 @@
       "cook_min": 50,
       "batch_servings": 4,
       "keeps_days": 3,
+      "equipment": [
+        "stovetop",
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "cabbage",
@@ -7719,6 +8186,9 @@
       "prep_min": 10,
       "cook_min": 30,
       "keeps_days": 2,
+      "equipment": [
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "salmon",
@@ -7761,6 +8231,19 @@
         "Добавете в тавата броколите и сьомгата, овкусена със сол, черен пипер и лимонов сок.",
         "Печете още 12–15 минути, докато рибата лесно се разделя с вилица.",
         "Поръсете с копър и сервирайте с резен лимон."
+      ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": [
+            "airfryer"
+          ],
+          "steps": {
+            "1": "Загрейте air fryer-а на 190 °C. Нарежете картофите на кубчета, разбъркайте ги със зехтина и малко сол и ги печете 12 минути.",
+            "2": "Добавете в коша броколите и сьомгата, овкусена със сол, черен пипер и лимонов сок.",
+            "3": "Печете още 8–10 минути, докато рибата лесно се разделя с вилица."
+          }
+        }
       ],
       "tags": [
         "high_protein",
@@ -7810,6 +8293,9 @@
       "prep_min": 15,
       "cook_min": 30,
       "keeps_days": 2,
+      "equipment": [
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "white_fish",
@@ -7868,6 +8354,19 @@
         "Сложете отгоре филетата риба, овкусени със сол, чесън и лимонов сок, и полейте с останалия зехтин.",
         "Печете 18–20 минути. Поръсете с магданоз преди сервиране."
       ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": [
+            "airfryer"
+          ],
+          "steps": {
+            "1": "Загрейте air fryer-а на 180 °C. Нарежете картофите (ако използвате) на тънки резени и ги печете 10 минути с половината зехтин.",
+            "2": "Нарежете тиквичките, чушките, доматите и лука и ги добавете в коша.",
+            "4": "Печете 10–12 минути. Поръсете с магданоз преди сервиране."
+          }
+        }
+      ],
       "tags": [
         "high_protein",
         "one_pan",
@@ -7915,6 +8414,9 @@
       "cuisine": "bulgarian",
       "prep_min": 15,
       "cook_min": 40,
+      "equipment": [
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "mackerel",
@@ -7968,6 +8470,18 @@
         "Наредете рибата върху картофите и печете още 18–20 минути.",
         "Направете салата от ситно нарязаното зеле с оцет и щипка сол и сервирайте заедно."
       ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": [
+            "airfryer"
+          ],
+          "steps": {
+            "1": "Загрейте air fryer-а на 190 °C. Нарежете картофите на резени, а лука – на кръгчета, разбъркайте с олиото и половината сол и ги печете 12 минути.",
+            "3": "Наредете рибата върху картофите и печете още 12–15 минути, като я обърнете внимателно по средата."
+          }
+        }
+      ],
       "tags": [
         "omega3"
       ],
@@ -8014,6 +8528,9 @@
       "cuisine": "bulgarian",
       "prep_min": 10,
       "cook_min": 30,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "trout",
@@ -8107,6 +8624,9 @@
       "cuisine": "international",
       "prep_min": 10,
       "cook_min": 15,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "pasta",
@@ -8171,6 +8691,7 @@
       ],
       "exclusion_tags": [
         "gluten",
+        "pasta",
         "seafood"
       ],
       "nutrition_per_serving": {
@@ -8202,6 +8723,9 @@
       "prep_min": 15,
       "cook_min": 15,
       "keeps_days": 1,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "rice_white",
@@ -8297,6 +8821,10 @@
       "cuisine": "international",
       "prep_min": 10,
       "cook_min": 25,
+      "equipment": [
+        "stovetop",
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "white_fish",
@@ -8344,6 +8872,20 @@
         "Наредете рибата в тава, посолете и полейте с лимоновия сок.",
         "Покрийте с нарязаните домати, лук и маслини, поръсете с ригана и полейте със зехтина.",
         "Печете 20–25 минути, докато рибата се разделя лесно. Сервирайте с варени картофи."
+      ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": [
+            "stovetop",
+            "airfryer"
+          ],
+          "steps": {
+            "1": "Загрейте air fryer-а на 180 °C.",
+            "2": "Наредете рибата в съд, който се събира в air fryer-а, посолете и полейте с лимоновия сок.",
+            "4": "Печете 12–15 минути, докато рибата се разделя лесно. Сервирайте с варени картофи."
+          }
+        }
       ],
       "tags": [
         "high_protein",
@@ -8393,6 +8935,9 @@
       "cuisine": "international",
       "prep_min": 10,
       "cook_min": 30,
+      "equipment": [
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "salmon",
@@ -8436,6 +8981,18 @@
         "Разбъркайте горчицата, меда и лимоновия сок.",
         "Сложете сьомгата при картофите, намажете я със соса и печете още 12–15 минути.",
         "Сервирайте със салата от пресен спанак."
+      ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": [
+            "airfryer"
+          ],
+          "steps": {
+            "1": "Загрейте air fryer-а на 190 °C. Нарежете сладките картофи на кубчета, разбъркайте ги със зехтина и малко сол и ги печете 10 минути.",
+            "3": "Сложете сьомгата при картофите, намажете я със соса и печете още 8–10 минути."
+          }
+        }
       ],
       "tags": [
         "high_protein",
@@ -8484,6 +9041,9 @@
       "cuisine": "international",
       "prep_min": 10,
       "cook_min": 20,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "trout",
@@ -8575,6 +9135,10 @@
       "cuisine": "bulgarian",
       "prep_min": 20,
       "cook_min": 30,
+      "equipment": [
+        "stovetop",
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "white_fish",
@@ -8629,6 +9193,18 @@
         "Сварете картофите и ги намачкайте с млякото и маслото.",
         "Сервирайте кюфтетата с пюрето."
       ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": [
+            "stovetop",
+            "airfryer"
+          ],
+          "steps": {
+            "2": "Оформете кюфтета, намажете ги с олиото и ги печете в air fryer на 190 °C 10–12 минути, като ги обърнете по средата."
+          }
+        }
+      ],
       "tags": [
         "high_protein",
         "family"
@@ -8681,6 +9257,9 @@
       "cuisine": "international",
       "prep_min": 10,
       "cook_min": 20,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "shrimp",
@@ -8777,6 +9356,9 @@
       "cuisine": "international",
       "prep_min": 5,
       "cook_min": 15,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "pasta",
@@ -8844,7 +9426,8 @@
       ],
       "exclusion_tags": [
         "fish",
-        "gluten"
+        "gluten",
+        "pasta"
       ],
       "nutrition_per_serving": {
         "min": {
@@ -8874,6 +9457,10 @@
       "cuisine": "bulgarian",
       "prep_min": 15,
       "cook_min": 35,
+      "equipment": [
+        "stovetop",
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "white_fish",
@@ -8980,6 +9567,9 @@
       "cuisine": "international",
       "prep_min": 10,
       "cook_min": 25,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "shrimp",
@@ -9081,6 +9671,9 @@
       "cuisine": "international",
       "prep_min": 15,
       "cook_min": 12,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "white_fish",
@@ -9183,6 +9776,9 @@
       "cuisine": "international",
       "prep_min": 10,
       "cook_min": 20,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "salmon",
@@ -9276,6 +9872,7 @@
       "cuisine": "international",
       "prep_min": 10,
       "cook_min": 0,
+      "equipment": [],
       "ingredients": [
         {
           "id": "tuna_canned_water",
@@ -9347,7 +9944,8 @@
         "fish"
       ],
       "exclusion_tags": [
-        "fish"
+        "fish",
+        "legumes"
       ],
       "nutrition_per_serving": {
         "min": {
@@ -9378,6 +9976,9 @@
       "prep_min": 10,
       "cook_min": 20,
       "keeps_days": 2,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "tuna_canned_water",
@@ -9485,6 +10086,9 @@
       "cuisine": "international",
       "prep_min": 15,
       "cook_min": 12,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "chicken_breast",
@@ -9591,6 +10195,9 @@
       "cuisine": "international",
       "prep_min": 10,
       "cook_min": 12,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "chicken_breast",
@@ -9695,6 +10302,9 @@
       "prep_min": 15,
       "cook_min": 15,
       "keeps_days": 2,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "quinoa",
@@ -9787,6 +10397,9 @@
       "cuisine": "international",
       "prep_min": 10,
       "cook_min": 15,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "salmon",
@@ -9837,6 +10450,23 @@
         "Наредете салатата, сложете отгоре сьомгата на парчета и поръсете с тиквените семки.",
         "Полейте с лимонов сок и зехтин."
       ],
+      "alternatives": [
+        {
+          "id": "oven",
+          "equipment": [
+            "oven"
+          ]
+        },
+        {
+          "id": "airfryer",
+          "equipment": [
+            "airfryer"
+          ],
+          "steps": {
+            "1": "Посолете сьомгата и я изпечете в air fryer на 190 °C 8–10 минути."
+          }
+        }
+      ],
       "tags": [
         "high_protein",
         "omega3",
@@ -9886,6 +10516,9 @@
       "cuisine": "international",
       "prep_min": 10,
       "cook_min": 10,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "beef_steak",
@@ -9983,6 +10616,9 @@
       "cuisine": "international",
       "prep_min": 10,
       "cook_min": 12,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "turkey_breast",
@@ -10079,6 +10715,7 @@
       "prep_min": 10,
       "cook_min": 0,
       "keeps_days": 2,
+      "equipment": [],
       "ingredients": [
         {
           "id": "chickpeas_canned",
@@ -10153,7 +10790,9 @@
         "pescatarian"
       ],
       "allergens": [],
-      "exclusion_tags": [],
+      "exclusion_tags": [
+        "legumes"
+      ],
       "nutrition_per_serving": {
         "min": {
           "kcal": 298.8,
@@ -10184,6 +10823,9 @@
       "cook_min": 15,
       "batch_servings": 2,
       "keeps_days": 2,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "quinoa",
@@ -10248,7 +10890,8 @@
         "milk"
       ],
       "exclusion_tags": [
-        "dairy"
+        "dairy",
+        "legumes"
       ],
       "nutrition_per_serving": {
         "min": {
@@ -10280,6 +10923,9 @@
       "cook_min": 10,
       "batch_servings": 2,
       "keeps_days": 2,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "bulgur",
@@ -10352,7 +10998,8 @@
         "milk"
       ],
       "exclusion_tags": [
-        "gluten"
+        "gluten",
+        "legumes"
       ],
       "nutrition_per_serving": {
         "min": {
@@ -10382,6 +11029,9 @@
       "cuisine": "bulgarian",
       "prep_min": 10,
       "cook_min": 10,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "beans_canned",
@@ -10450,7 +11100,8 @@
         "sulphites"
       ],
       "exclusion_tags": [
-        "eggs"
+        "eggs",
+        "legumes"
       ],
       "nutrition_per_serving": {
         "min": {
@@ -10480,6 +11131,9 @@
       "cuisine": "international",
       "prep_min": 10,
       "cook_min": 20,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "smoked_salmon",
@@ -10577,6 +11231,9 @@
       "cuisine": "bulgarian",
       "prep_min": 10,
       "cook_min": 20,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "chicken_breast",
@@ -10664,6 +11321,10 @@
       "cuisine": "international",
       "prep_min": 15,
       "cook_min": 20,
+      "equipment": [
+        "stovetop",
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "beef_steak",
@@ -10710,6 +11371,18 @@
         "Изпечете чушките във фурна на 220 °C 15 минути, обелете ги и ги нарежете на ивици.",
         "Запечете месото на силен огън по 3–4 минути от страна, оставете го 5 минути и го нарежете на тънки ивици.",
         "Разбъркайте булгура, чушките и марулята със зехтина, оцета и чесъна, наредете отгоре месото и по желание натрошено сирене."
+      ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": [
+            "stovetop",
+            "airfryer"
+          ],
+          "steps": {
+            "2": "Изпечете чушките в air fryer на 200 °C 10–12 минути, обелете ги и ги нарежете на ивици."
+          }
+        }
       ],
       "tags": [
         "high_protein"
@@ -10759,6 +11432,9 @@
       "cuisine": "bulgarian",
       "prep_min": 10,
       "cook_min": 20,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "egg",
@@ -10854,6 +11530,7 @@
       "cuisine": "international",
       "prep_min": 10,
       "cook_min": 0,
+      "equipment": [],
       "ingredients": [
         {
           "id": "tuna_canned_water",
@@ -10918,7 +11595,8 @@
         "fish"
       ],
       "exclusion_tags": [
-        "fish"
+        "fish",
+        "legumes"
       ],
       "nutrition_per_serving": {
         "min": {
@@ -10948,6 +11626,9 @@
       "cuisine": "international",
       "prep_min": 10,
       "cook_min": 5,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "shrimp",
@@ -11040,6 +11721,9 @@
       "cook_min": 25,
       "batch_servings": 2,
       "keeps_days": 2,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "lentils_brown",
@@ -11103,7 +11787,8 @@
         "sulphites"
       ],
       "exclusion_tags": [
-        "dairy"
+        "dairy",
+        "legumes"
       ],
       "nutrition_per_serving": {
         "min": {
@@ -11133,6 +11818,10 @@
       "cuisine": "international",
       "prep_min": 10,
       "cook_min": 30,
+      "equipment": [
+        "stovetop",
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "pumpkin",
@@ -11180,6 +11869,18 @@
         "Сварете измитата киноа в двойно количество подсолена вода 12–15 минути.",
         "Разбъркайте киноата, тиквата и спанака с останалия зехтин, лимоновия сок и по желание мед.",
         "Поръсете с натрошеното сирене и тиквените семки."
+      ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": [
+            "stovetop",
+            "airfryer"
+          ],
+          "steps": {
+            "1": "Нарежете тиквата на кубчета, разбъркайте я с половината зехтин и я печете в air fryer на 190 °C 15–18 минути, като разклатите коша по средата."
+          }
+        }
       ],
       "tags": [
         "fiber",
@@ -11229,6 +11930,9 @@
       "cuisine": "bulgarian",
       "prep_min": 15,
       "cook_min": 20,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "chicken_breast",
@@ -11334,6 +12038,7 @@
       "cuisine": "international",
       "prep_min": 10,
       "cook_min": 0,
+      "equipment": [],
       "ingredients": [
         {
           "id": "feta_cheese",
@@ -11399,7 +12104,8 @@
         "milk"
       ],
       "exclusion_tags": [
-        "dairy"
+        "dairy",
+        "legumes"
       ],
       "nutrition_per_serving": {
         "min": {
@@ -11431,6 +12137,10 @@
       "cook_min": 25,
       "batch_servings": 4,
       "keeps_days": 3,
+      "equipment": [
+        "stovetop",
+        "blender"
+      ],
       "ingredients": [
         {
           "id": "lentils_red",
@@ -11502,7 +12212,9 @@
       "allergens_optional": [
         "gluten"
       ],
-      "exclusion_tags": [],
+      "exclusion_tags": [
+        "legumes"
+      ],
       "nutrition_per_serving": {
         "min": {
           "kcal": 281.7,
@@ -11533,6 +12245,9 @@
       "cook_min": 20,
       "batch_servings": 2,
       "keeps_days": 3,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "chickpeas_canned",
@@ -11601,7 +12316,9 @@
         "pescatarian"
       ],
       "allergens": [],
-      "exclusion_tags": [],
+      "exclusion_tags": [
+        "legumes"
+      ],
       "nutrition_per_serving": {
         "min": {
           "kcal": 327,
@@ -11630,6 +12347,9 @@
       "cuisine": "international",
       "prep_min": 15,
       "cook_min": 15,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "tofu",
@@ -11728,6 +12448,9 @@
       "cuisine": "international",
       "prep_min": 10,
       "cook_min": 20,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "buckwheat",
@@ -11823,6 +12546,10 @@
       "cook_min": 20,
       "batch_servings": 2,
       "keeps_days": 2,
+      "equipment": [
+        "stovetop",
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "egg",
@@ -11924,6 +12651,9 @@
       "cook_min": 90,
       "batch_servings": 4,
       "keeps_days": 4,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "beans_white_dry",
@@ -11999,7 +12729,9 @@
       "allergens_optional": [
         "gluten"
       ],
-      "exclusion_tags": [],
+      "exclusion_tags": [
+        "legumes"
+      ],
       "nutrition_per_serving": {
         "min": {
           "kcal": 403.2,
@@ -12030,6 +12762,9 @@
       "cook_min": 45,
       "batch_servings": 4,
       "keeps_days": 4,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "lentils_brown",
@@ -12108,7 +12843,9 @@
         "gluten",
         "milk"
       ],
-      "exclusion_tags": [],
+      "exclusion_tags": [
+        "legumes"
+      ],
       "nutrition_per_serving": {
         "min": {
           "kcal": 379.1,
@@ -12137,6 +12874,9 @@
       "cuisine": "bulgarian",
       "prep_min": 25,
       "cook_min": 30,
+      "equipment": [
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "pepper_sweet",
@@ -12179,6 +12919,18 @@
         "Разбийте останалите яйца в чиния. Овалайте всяка чушка първо в брашното, после в яйцето.",
         "Наредете чушките в тава с хартия за печене, напръскайте ги с олиото и печете на 200 °C по 8–10 минути от страна, до златисто.",
         "Сервирайте с доматена салата."
+      ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": [
+            "airfryer"
+          ],
+          "steps": {
+            "1": "Изпечете чушките в air fryer на 200 °C 10–12 минути, сложете ги в купа под капак за 10 минути и ги обелете, без да ги късате. Отстранете семките през отвора на дръжката.",
+            "4": "Наредете чушките в коша върху хартия за печене, напръскайте ги с олиото и печете на 190 °C по 5–6 минути от страна, до златисто."
+          }
+        }
       ],
       "tags": [
         "high_protein",
@@ -12233,6 +12985,9 @@
       "cook_min": 60,
       "batch_servings": 3,
       "keeps_days": 2,
+      "equipment": [
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "potato",
@@ -12349,6 +13104,10 @@
       "cook_min": 55,
       "batch_servings": 4,
       "keeps_days": 3,
+      "equipment": [
+        "stovetop",
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "potato",
@@ -12428,7 +13187,8 @@
       "exclusion_tags": [
         "dairy",
         "eggs",
-        "gluten"
+        "gluten",
+        "legumes"
       ],
       "nutrition_per_serving": {
         "min": {
@@ -12460,6 +13220,9 @@
       "cook_min": 30,
       "batch_servings": 3,
       "keeps_days": 3,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "spinach_frozen",
@@ -12555,6 +13318,10 @@
       "cook_min": 100,
       "batch_servings": 4,
       "keeps_days": 4,
+      "equipment": [
+        "stovetop",
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "beans_white_dry",
@@ -12626,7 +13393,9 @@
       "allergens_optional": [
         "gluten"
       ],
-      "exclusion_tags": [],
+      "exclusion_tags": [
+        "legumes"
+      ],
       "nutrition_per_serving": {
         "min": {
           "kcal": 420.9,
@@ -12657,6 +13426,10 @@
       "cook_min": 35,
       "batch_servings": 4,
       "keeps_days": 3,
+      "equipment": [
+        "stovetop",
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "pasta",
@@ -12709,7 +13482,8 @@
       "exclusion_tags": [
         "dairy",
         "eggs",
-        "gluten"
+        "gluten",
+        "pasta"
       ],
       "nutrition_per_serving": {
         "min": {
@@ -12741,6 +13515,9 @@
       "cook_min": 45,
       "batch_servings": 4,
       "keeps_days": 3,
+      "equipment": [
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "zucchini",
@@ -12846,6 +13623,9 @@
       "cook_min": 35,
       "batch_servings": 3,
       "keeps_days": 3,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "pasta",
@@ -12919,7 +13699,9 @@
         "milk"
       ],
       "exclusion_tags": [
-        "gluten"
+        "gluten",
+        "legumes",
+        "pasta"
       ],
       "nutrition_per_serving": {
         "min": {
@@ -12951,6 +13733,9 @@
       "cook_min": 30,
       "batch_servings": 3,
       "keeps_days": 4,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "beans_canned",
@@ -13029,7 +13814,9 @@
       "allergens_optional": [
         "milk"
       ],
-      "exclusion_tags": [],
+      "exclusion_tags": [
+        "legumes"
+      ],
       "nutrition_per_serving": {
         "min": {
           "kcal": 370.4,
@@ -13060,6 +13847,10 @@
       "cook_min": 25,
       "batch_servings": 3,
       "keeps_days": 3,
+      "equipment": [
+        "oven",
+        "blender"
+      ],
       "ingredients": [
         {
           "id": "chickpeas_dry",
@@ -13125,6 +13916,19 @@
         "Печете на 200 °C 20–25 минути, като ги обърнете по средата.",
         "За соса разбъркайте гръцкия йогурт с малко настъргана краставица, копър и щипка сол. Сервирайте фалафела със соса и салата от домати и краставици."
       ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": [
+            "airfryer",
+            "blender"
+          ],
+          "steps": {
+            "3": "Оформете малки топчета, леко ги сплескайте, наредете ги в коша на air fryer-а и ги намажете със зехтина.",
+            "4": "Печете на 190 °C 12–15 минути, като ги обърнете по средата."
+          }
+        }
+      ],
       "tags": [
         "meal_prep",
         "fiber",
@@ -13145,7 +13949,8 @@
         "milk"
       ],
       "exclusion_tags": [
-        "gluten"
+        "gluten",
+        "legumes"
       ],
       "nutrition_per_serving": {
         "min": {
@@ -13177,6 +13982,9 @@
       "cook_min": 25,
       "batch_servings": 2,
       "keeps_days": 3,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "tofu",
@@ -13277,6 +14085,9 @@
       "cuisine": "international",
       "prep_min": 10,
       "cook_min": 30,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "rice_white",
@@ -13371,6 +14182,9 @@
       "cuisine": "international",
       "prep_min": 10,
       "cook_min": 10,
+      "equipment": [
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "tortilla",
@@ -13415,6 +14229,19 @@
         "Наредете тортилите в тава с хартия за печене и ги намажете с доматите, смесени с ригана.",
         "Наредете нарязаните гъби, чушка и моцарелата и покапете със зехтина.",
         "Печете 8–10 минути, докато краищата станат хрупкави, а сиренето се разтопи. Сервирайте със зелена салата."
+      ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": [
+            "airfryer"
+          ],
+          "steps": {
+            "1": "Загрейте air fryer-а на 190 °C.",
+            "2": "Намажете тортилите с доматите, смесени с ригана.",
+            "4": "Печете ги една по една в коша 5–6 минути, докато краищата станат хрупкави, а сиренето се разтопи. Сервирайте със зелена салата."
+          }
+        }
       ],
       "tags": [
         "quick",
@@ -13464,6 +14291,7 @@
       "cuisine": "bulgarian",
       "prep_min": 10,
       "cook_min": 0,
+      "equipment": [],
       "ingredients": [
         {
           "id": "tomato",
@@ -13561,6 +14389,7 @@
       "cuisine": "bulgarian",
       "prep_min": 10,
       "cook_min": 0,
+      "equipment": [],
       "ingredients": [
         {
           "id": "greek_yogurt",
@@ -13651,6 +14480,7 @@
       "cuisine": "bulgarian",
       "prep_min": 10,
       "cook_min": 0,
+      "equipment": [],
       "ingredients": [
         {
           "id": "yogurt_whole",
@@ -13744,6 +14574,9 @@
       "cook_min": 40,
       "batch_servings": 4,
       "keeps_days": 3,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "chicken_breast",
@@ -13810,6 +14643,7 @@
         "dairy",
         "eggs",
         "gluten",
+        "pasta",
         "poultry"
       ],
       "nutrition_per_serving": {
@@ -13842,6 +14676,9 @@
       "cook_min": 40,
       "batch_servings": 4,
       "keeps_days": 3,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "chicken_breast",
@@ -13930,6 +14767,9 @@
       "cook_min": 35,
       "batch_servings": 4,
       "keeps_days": 3,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "minced_mixed",
@@ -14035,6 +14875,9 @@
       "cook_min": 35,
       "batch_servings": 4,
       "keeps_days": 2,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "white_fish",
@@ -14144,6 +14987,9 @@
       "cook_min": 100,
       "batch_servings": 4,
       "keeps_days": 3,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "beef_steak",
@@ -14240,6 +15086,10 @@
       "cook_min": 30,
       "batch_servings": 3,
       "keeps_days": 3,
+      "equipment": [
+        "stovetop",
+        "blender"
+      ],
       "ingredients": [
         {
           "id": "pumpkin",
@@ -14310,7 +15160,9 @@
       "allergens_optional": [
         "milk"
       ],
-      "exclusion_tags": [],
+      "exclusion_tags": [
+        "legumes"
+      ],
       "nutrition_per_serving": {
         "min": {
           "kcal": 361.2,
@@ -14341,6 +15193,10 @@
       "cook_min": 30,
       "batch_servings": 3,
       "keeps_days": 3,
+      "equipment": [
+        "stovetop",
+        "blender"
+      ],
       "ingredients": [
         {
           "id": "broccoli_fresh",
@@ -14432,6 +15288,9 @@
       "cook_min": 0,
       "batch_servings": 4,
       "keeps_days": 4,
+      "equipment": [
+        "blender"
+      ],
       "ingredients": [
         {
           "id": "chickpeas_canned",
@@ -14494,7 +15353,9 @@
       "allergens": [
         "sesame"
       ],
-      "exclusion_tags": [],
+      "exclusion_tags": [
+        "legumes"
+      ],
       "nutrition_per_serving": {
         "min": {
           "kcal": 256.3,
@@ -14523,6 +15384,7 @@
       "cuisine": "fitness",
       "prep_min": 5,
       "cook_min": 0,
+      "equipment": [],
       "ingredients": [
         {
           "id": "cottage_cheese_lowfat",
@@ -14597,6 +15459,7 @@
       "cuisine": "bulgarian",
       "prep_min": 2,
       "cook_min": 0,
+      "equipment": [],
       "ingredients": [
         {
           "id": "yogurt_whole",
@@ -14667,6 +15530,7 @@
       "cuisine": "fitness",
       "prep_min": 2,
       "cook_min": 0,
+      "equipment": [],
       "ingredients": [
         {
           "id": "apple",
@@ -14728,6 +15592,7 @@
       "cuisine": "fitness",
       "prep_min": 3,
       "cook_min": 0,
+      "equipment": [],
       "ingredients": [
         {
           "id": "rice_cakes",
@@ -14807,6 +15672,9 @@
       "prep_min": 2,
       "cook_min": 9,
       "keeps_days": 3,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "egg",
@@ -14878,6 +15746,7 @@
       "cuisine": "international",
       "prep_min": 10,
       "cook_min": 0,
+      "equipment": [],
       "ingredients": [
         {
           "id": "apple",
@@ -14969,6 +15838,7 @@
       "cuisine": "fitness",
       "prep_min": 8,
       "cook_min": 0,
+      "equipment": [],
       "ingredients": [
         {
           "id": "carrot",
@@ -15058,6 +15928,10 @@
       "batch_servings": 8,
       "keeps_days": 4,
       "treat": true,
+      "equipment": [
+        "oven",
+        "blender"
+      ],
       "ingredients": [
         {
           "id": "cottage_cheese_lowfat",
@@ -15166,6 +16040,10 @@
       "batch_servings": 8,
       "keeps_days": 4,
       "treat": true,
+      "equipment": [
+        "oven",
+        "blender"
+      ],
       "ingredients": [
         {
           "id": "beans_canned",
@@ -15235,7 +16113,8 @@
       ],
       "exclusion_tags": [
         "eggs",
-        "gluten"
+        "gluten",
+        "legumes"
       ],
       "nutrition_per_serving": {
         "min": {
@@ -15268,6 +16147,10 @@
       "batch_servings": 8,
       "keeps_days": 4,
       "treat": true,
+      "equipment": [
+        "oven",
+        "blender"
+      ],
       "ingredients": [
         {
           "id": "zucchini",
@@ -15366,6 +16249,10 @@
       "batch_servings": 2,
       "keeps_days": 2,
       "treat": true,
+      "equipment": [
+        "stovetop",
+        "blender"
+      ],
       "ingredients": [
         {
           "id": "cottage_cheese_lowfat",
@@ -15460,6 +16347,10 @@
       "prep_min": 3,
       "cook_min": 2,
       "treat": true,
+      "equipment": [
+        "microwave",
+        "blender"
+      ],
       "ingredients": [
         {
           "id": "egg",
@@ -15560,6 +16451,9 @@
       "batch_servings": 4,
       "keeps_days": 4,
       "treat": true,
+      "equipment": [
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "banana",
@@ -15591,6 +16485,19 @@
         "Намачкайте бананите с вилица и ги смесете с овесените ядки, фъстъченото масло, канелата и нарязания шоколад.",
         "Оформете бисквитки с лъжица върху хартия за печене (около 3 на порция).",
         "Печете 13–15 минути, докато се зачервят по краищата."
+      ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": [
+            "airfryer"
+          ],
+          "steps": {
+            "1": "Загрейте air fryer-а на 170 °C.",
+            "3": "Оформете бисквитки с лъжица върху хартия за печене в коша (около 3 на порция).",
+            "4": "Печете 8–10 минути, докато се зачервят по краищата."
+          }
+        }
       ],
       "tags": [
         "sweet",
@@ -15644,6 +16551,10 @@
       "batch_servings": 8,
       "keeps_days": 4,
       "treat": true,
+      "equipment": [
+        "oven",
+        "blender"
+      ],
       "ingredients": [
         {
           "id": "carrot",
@@ -15755,6 +16666,9 @@
       "batch_servings": 2,
       "keeps_days": 2,
       "treat": true,
+      "equipment": [
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "apple",
@@ -15787,6 +16701,19 @@
         "Издълбайте сърцевината на ябълките, без да ги пробивате докрай.",
         "Напълнете ги с натрошени орехи, мед и канела и ги наредете в тава с малко вода на дъното.",
         "Печете 25–30 минути, докато омекнат. Сервирайте топли, по желание с гръцки йогурт."
+      ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": [
+            "airfryer"
+          ],
+          "steps": {
+            "1": "Загрейте air fryer-а на 170 °C.",
+            "3": "Напълнете ги с натрошени орехи, мед и канела и ги наредете в малък съд за air fryer с малко вода на дъното.",
+            "4": "Печете 15–20 минути, докато омекнат. Сервирайте топли, по желание с гръцки йогурт."
+          }
+        }
       ],
       "tags": [
         "sweet",
@@ -15839,6 +16766,7 @@
       "cook_min": 0,
       "keeps_days": 3,
       "treat": true,
+      "equipment": [],
       "ingredients": [
         {
           "id": "chia_seeds",
@@ -15919,6 +16847,9 @@
       "prep_min": 5,
       "cook_min": 0,
       "treat": true,
+      "equipment": [
+        "blender"
+      ],
       "ingredients": [
         {
           "id": "banana",
@@ -16000,6 +16931,7 @@
       "batch_servings": 4,
       "keeps_days": 14,
       "treat": true,
+      "equipment": [],
       "ingredients": [
         {
           "id": "greek_yogurt",
@@ -16075,6 +17007,9 @@
       "prep_min": 10,
       "cook_min": 3,
       "treat": true,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "strawberries",
@@ -16092,6 +17027,14 @@
         "Разтопете шоколада на водна баня или в микровълнова на кратки интервали по 20 секунди.",
         "Потопете ягодите до половината в шоколада и ги наредете върху хартия за печене.",
         "Оставете в хладилника 15 минути, докато шоколадът се стегне."
+      ],
+      "alternatives": [
+        {
+          "id": "microwave",
+          "equipment": [
+            "microwave"
+          ]
+        }
       ],
       "tags": [
         "sweet",
@@ -16140,6 +17083,9 @@
       "batch_servings": 4,
       "keeps_days": 3,
       "treat": true,
+      "equipment": [
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "pumpkin",
@@ -16173,6 +17119,19 @@
         "Наредете парчетата в тава с хартия за печене, поръсете с канела и налейте 2–3 супени лъжици вода на дъното.",
         "Печете 35–40 минути, докато тиквата омекне и леко се карамелизира по краищата.",
         "Сервирайте топла или студена, полята с мед и поръсена с натрошени орехи, по желание с лъжица гръцки йогурт."
+      ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": [
+            "airfryer"
+          ],
+          "steps": {
+            "1": "Загрейте air fryer-а на 180 °C.",
+            "3": "Наредете парчетата в коша върху хартия за печене и ги поръсете с канела.",
+            "4": "Печете 18–22 минути, докато тиквата омекне и леко се карамелизира по краищата."
+          }
+        }
       ],
       "tags": [
         "sweet",
@@ -16225,6 +17184,10 @@
       "batch_servings": 6,
       "keeps_days": 4,
       "treat": true,
+      "equipment": [
+        "oven",
+        "blender"
+      ],
       "ingredients": [
         {
           "id": "pumpkin",
@@ -16273,6 +17236,20 @@
         "Смелете овесените ядки на брашно в блендер.",
         "Разбъркайте тиквеното пюре, яйцата, киселото мляко и меда, добавете овесеното брашно, бакпулвера, канелата и нарязаните орехи.",
         "Разпределете във формичките и печете 22–25 минути, докато клечка излезе суха."
+      ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": [
+            "airfryer",
+            "blender"
+          ],
+          "steps": {
+            "1": "Загрейте air fryer-а на 160 °C и намажете 6 силиконови формички за мъфини с олиото.",
+            "2": "Изпечете тиквата на кубчета в air fryer-а на 180 °C 15 минути и я намачкайте на пюре (можете да ползвате и печена тиква от предния ден).",
+            "5": "Разпределете във формичките, наредете ги в коша и печете 15–18 минути, докато клечка излезе суха."
+          }
+        }
       ],
       "tags": [
         "sweet",
@@ -16330,6 +17307,9 @@
       "batch_servings": 6,
       "keeps_days": 7,
       "treat": true,
+      "equipment": [
+        "blender"
+      ],
       "ingredients": [
         {
           "id": "dates",
@@ -16416,6 +17396,9 @@
       "prep_min": 10,
       "cook_min": 0,
       "treat": true,
+      "equipment": [
+        "blender"
+      ],
       "ingredients": [
         {
           "id": "avocado",
@@ -16502,6 +17485,9 @@
       "batch_servings": 4,
       "keeps_days": 3,
       "treat": true,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "rice_white",
@@ -16579,6 +17565,9 @@
       "prep_min": 10,
       "cook_min": 25,
       "treat": true,
+      "equipment": [
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "pear",
@@ -16611,6 +17600,18 @@
         "Разбъркайте изварата с половината мед и канелата и напълнете крушите.",
         "Печете 20–25 минути, докато крушите омекнат.",
         "Полейте с останалия мед и поръсете с натрошени орехи."
+      ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": [
+            "airfryer"
+          ],
+          "steps": {
+            "1": "Загрейте air fryer-а на 170 °C.",
+            "4": "Наредете крушите в коша и ги печете 12–15 минути, докато омекнат."
+          }
+        }
       ],
       "tags": [
         "sweet",
@@ -16663,6 +17664,9 @@
       "prep_min": 7,
       "cook_min": 3,
       "treat": true,
+      "equipment": [
+        "stovetop"
+      ],
       "ingredients": [
         {
           "id": "greek_yogurt",
@@ -16751,6 +17755,10 @@
       "batch_servings": 8,
       "keeps_days": 5,
       "treat": true,
+      "equipment": [
+        "oven",
+        "blender"
+      ],
       "ingredients": [
         {
           "id": "banana",
@@ -16852,6 +17860,7 @@
       "prep_min": 5,
       "cook_min": 0,
       "treat": true,
+      "equipment": [],
       "ingredients": [
         {
           "id": "skyr",
@@ -16940,6 +17949,9 @@
       "batch_servings": 6,
       "keeps_days": 7,
       "treat": true,
+      "equipment": [
+        "oven"
+      ],
       "ingredients": [
         {
           "id": "peanut_butter",
@@ -16982,6 +17994,18 @@
         "Оформете 12 малки бисквити (по 2 на порция) и ги сплескайте с вилица.",
         "Печете 10–12 минути и ги оставете да изстинат върху тавата, преди да ги местите."
       ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": [
+            "airfryer"
+          ],
+          "steps": {
+            "1": "Загрейте air fryer-а на 170 °C и постелете коша с хартия за печене.",
+            "5": "Печете 7–9 минути и ги оставете да изстинат в коша, преди да ги местите."
+          }
+        }
+      ],
       "tags": [
         "sweet",
         "meal_prep",
@@ -17016,6 +18040,2545 @@
           "fat_g": 15.2,
           "carbs_g": 35.3,
           "fiber_g": 5
+        }
+      }
+    },
+    {
+      "id": "pileshki_butcheta_limon_chesan_kartofi_airfryer",
+      "name": "Пилешки бутчета с лимон и чесън и печени картофи",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "protein": "chicken",
+      "cuisine": "international",
+      "prep_min": 10,
+      "cook_min": 35,
+      "batch_servings": 2,
+      "keeps_days": 3,
+      "equipment": [
+        "airfryer"
+      ],
+      "ingredients": [
+        {
+          "id": "chicken_thigh",
+          "min_g": 150,
+          "max_g": 250
+        },
+        {
+          "id": "potato",
+          "min_g": 150,
+          "max_g": 300
+        },
+        {
+          "id": "olive_oil",
+          "min_g": 5,
+          "max_g": 10
+        },
+        {
+          "id": "lemon",
+          "g": 15
+        },
+        {
+          "id": "garlic",
+          "g": 5
+        },
+        {
+          "id": "oregano",
+          "g": 1
+        },
+        {
+          "id": "paprika",
+          "g": 1
+        },
+        {
+          "id": "salt",
+          "g": 1.5
+        },
+        {
+          "id": "black_pepper",
+          "g": 0.5
+        }
+      ],
+      "steps": [
+        "Нарежете картофите на четвъртинки и ги разбъркайте с половината зехтин, червения пипер и малко сол.",
+        "Овкусете бутчетата със смачкания чесън, лимоновия сок, ригана, останалия зехтин, солта и черния пипер.",
+        "Загрейте air fryer-а на 190 °C и печете картофите 10 минути.",
+        "Наредете бутчетата върху картофите и печете още 20–25 минути, като ги обърнете по средата, докато кожичката стане хрупкава."
+      ],
+      "tags": [
+        "high_protein",
+        "meal_prep",
+        "family"
+      ],
+      "section": "airfryer",
+      "treat": false,
+      "total_min": 45,
+      "diets": [],
+      "allergens": [],
+      "exclusion_tags": [
+        "poultry"
+      ],
+      "nutrition_per_serving": {
+        "min": {
+          "kcal": 394.2,
+          "protein_g": 31.7,
+          "fat_g": 17.3,
+          "carbs_g": 30.8,
+          "fiber_g": 4.6
+        },
+        "max": {
+          "kcal": 697.9,
+          "protein_g": 53.4,
+          "fat_g": 30.3,
+          "carbs_g": 57.1,
+          "fiber_g": 7.7
+        }
+      }
+    },
+    {
+      "id": "pileshki_krilca_yogurtov_dip_airfryer",
+      "name": "Пилешки крилца с червен пипер и йогуртов дип",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "protein": "chicken",
+      "cuisine": "international",
+      "prep_min": 10,
+      "cook_min": 25,
+      "equipment": [
+        "airfryer"
+      ],
+      "ingredients": [
+        {
+          "id": "chicken_wings",
+          "min_g": 150,
+          "max_g": 300
+        },
+        {
+          "id": "greek_yogurt",
+          "min_g": 50,
+          "max_g": 100
+        },
+        {
+          "id": "cucumber",
+          "min_g": 80,
+          "max_g": 150
+        },
+        {
+          "id": "carrot",
+          "min_g": 50,
+          "max_g": 100
+        },
+        {
+          "id": "olive_oil",
+          "g": 5
+        },
+        {
+          "id": "garlic",
+          "g": 3
+        },
+        {
+          "id": "dill",
+          "g": 3
+        },
+        {
+          "id": "paprika",
+          "g": 2
+        },
+        {
+          "id": "salt",
+          "g": 1.5
+        },
+        {
+          "id": "black_pepper",
+          "g": 0.5
+        }
+      ],
+      "steps": [
+        "Подсушете крилцата с кухненска хартия и ги разбъркайте със зехтина, червения пипер, солта и черния пипер.",
+        "Наредете ги в коша на air fryer-а на един пласт и печете на 200 °C 22–25 минути, като разклащате коша на всеки 8 минути, докато станат хрупкави.",
+        "За дипа разбъркайте гръцкия йогурт със смачкания чесън, нарязания копър и щипка сол.",
+        "Сервирайте крилцата с дипа и с краставицата и моркова, нарязани на пръчици."
+      ],
+      "tags": [
+        "high_protein",
+        "low_carb_friendly",
+        "family"
+      ],
+      "section": "airfryer",
+      "batch_servings": 1,
+      "keeps_days": 1,
+      "treat": false,
+      "total_min": 35,
+      "diets": [
+        "low_carb"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "exclusion_tags": [
+        "dairy",
+        "poultry"
+      ],
+      "nutrition_per_serving": {
+        "min": {
+          "kcal": 424.4,
+          "protein_g": 32.4,
+          "fat_g": 27.3,
+          "carbs_g": 12.3,
+          "fiber_g": 2.8
+        },
+        "max": {
+          "kcal": 790.4,
+          "protein_g": 64.1,
+          "fat_g": 49.3,
+          "carbs_g": 21.6,
+          "fiber_g": 4.5
+        }
+      }
+    },
+    {
+      "id": "pileshko_file_tikvichki_chushki_airfryer",
+      "name": "Пилешко филе с печени тиквички и чушки",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "protein": "chicken",
+      "cuisine": "fitness",
+      "prep_min": 10,
+      "cook_min": 22,
+      "equipment": [
+        "airfryer"
+      ],
+      "ingredients": [
+        {
+          "id": "chicken_breast",
+          "min_g": 150,
+          "max_g": 250
+        },
+        {
+          "id": "zucchini",
+          "min_g": 150,
+          "max_g": 250
+        },
+        {
+          "id": "pepper_sweet",
+          "min_g": 80,
+          "max_g": 150
+        },
+        {
+          "id": "olive_oil",
+          "min_g": 5,
+          "max_g": 10
+        },
+        {
+          "id": "garlic",
+          "g": 3
+        },
+        {
+          "id": "oregano",
+          "g": 1
+        },
+        {
+          "id": "paprika",
+          "g": 1
+        },
+        {
+          "id": "salt",
+          "g": 1.5
+        },
+        {
+          "id": "black_pepper",
+          "g": 0.5
+        }
+      ],
+      "steps": [
+        "Нарежете тиквичките на полукръгчета, а чушките на ивици, и ги разбъркайте с половината зехтин, ригана и малко сол.",
+        "Срежете пилешкото филе хоризонтално на две по-тънки пържоли и го намажете с останалия зехтин, чесъна, червения и черния пипер и солта.",
+        "Загрейте air fryer-а на 190 °C, печете зеленчуците 8 минути, разклатете коша и наредете отгоре пилешкото.",
+        "Печете още 12–14 минути, като обърнете месото по средата, докато е изпечено отвътре."
+      ],
+      "tags": [
+        "high_protein",
+        "low_carb_friendly",
+        "quick",
+        "mediterranean"
+      ],
+      "section": "airfryer",
+      "batch_servings": 1,
+      "keeps_days": 1,
+      "treat": false,
+      "total_min": 32,
+      "diets": [
+        "low_carb"
+      ],
+      "allergens": [],
+      "exclusion_tags": [
+        "poultry"
+      ],
+      "nutrition_per_serving": {
+        "min": {
+          "kcal": 281.7,
+          "protein_g": 36.8,
+          "fat_g": 9.9,
+          "carbs_g": 12,
+          "fiber_g": 4.1
+        },
+        "max": {
+          "kcal": 481.1,
+          "protein_g": 61.2,
+          "fat_g": 18,
+          "carbs_g": 19.4,
+          "fiber_g": 6.6
+        }
+      }
+    },
+    {
+      "id": "pileshki_shishcheta_ovcharska_salata_airfryer",
+      "name": "Пилешки шишчета в кисело мляко с овчарска салата",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "protein": "chicken",
+      "cuisine": "bulgarian",
+      "prep_min": 15,
+      "cook_min": 15,
+      "equipment": [
+        "airfryer"
+      ],
+      "ingredients": [
+        {
+          "id": "chicken_breast",
+          "min_g": 150,
+          "max_g": 250
+        },
+        {
+          "id": "yogurt_low_fat",
+          "g": 50
+        },
+        {
+          "id": "tomato",
+          "min_g": 100,
+          "max_g": 150
+        },
+        {
+          "id": "cucumber",
+          "min_g": 80,
+          "max_g": 120
+        },
+        {
+          "id": "pepper_sweet",
+          "g": 50
+        },
+        {
+          "id": "kashkaval",
+          "min_g": 15,
+          "max_g": 30
+        },
+        {
+          "id": "olive_oil",
+          "min_g": 5,
+          "max_g": 10
+        },
+        {
+          "id": "vinegar",
+          "g": 5
+        },
+        {
+          "id": "lemon",
+          "g": 10
+        },
+        {
+          "id": "garlic",
+          "g": 3
+        },
+        {
+          "id": "paprika",
+          "g": 1
+        },
+        {
+          "id": "salt",
+          "g": 1.5
+        }
+      ],
+      "steps": [
+        "Нарежете пилешкото на кубчета и го разбъркайте с киселото мляко, смачкания чесън, лимоновия сок, червения пипер и половината сол. Оставете поне 20 минути в хладилника.",
+        "Нанижете месото на къси шишчета, които се събират в коша.",
+        "Печете в air fryer на 200 °C 12–15 минути, като ги обърнете по средата.",
+        "Междувременно нарежете доматите, краставицата и чушката, разбъркайте ги със зехтина, оцета и останалата сол и поръсете с настъргания кашкавал. Сервирайте с шишчетата."
+      ],
+      "tags": [
+        "high_protein",
+        "mediterranean"
+      ],
+      "section": "airfryer",
+      "batch_servings": 1,
+      "keeps_days": 1,
+      "treat": false,
+      "total_min": 30,
+      "diets": [
+        "low_carb"
+      ],
+      "allergens": [
+        "milk",
+        "sulphites"
+      ],
+      "exclusion_tags": [
+        "dairy",
+        "poultry"
+      ],
+      "nutrition_per_serving": {
+        "min": {
+          "kcal": 362.6,
+          "protein_g": 42.5,
+          "fat_g": 14.3,
+          "carbs_g": 16.2,
+          "fiber_g": 3.3
+        },
+        "max": {
+          "kcal": 594.4,
+          "protein_g": 69.6,
+          "fat_g": 26.1,
+          "carbs_g": 19.9,
+          "fiber_g": 4.1
+        }
+      }
+    },
+    {
+      "id": "pileshki_kyufteta_izvara_airfryer",
+      "name": "Пилешки кюфтенца с извара и зелена салата",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "protein": "chicken",
+      "cuisine": "fitness",
+      "prep_min": 15,
+      "cook_min": 14,
+      "batch_servings": 2,
+      "keeps_days": 3,
+      "equipment": [
+        "airfryer"
+      ],
+      "ingredients": [
+        {
+          "id": "minced_chicken",
+          "min_g": 150,
+          "max_g": 220
+        },
+        {
+          "id": "cottage_cheese_lowfat",
+          "min_g": 30,
+          "max_g": 50
+        },
+        {
+          "id": "egg",
+          "g": 30
+        },
+        {
+          "id": "oats_rolled",
+          "min_g": 10,
+          "max_g": 15
+        },
+        {
+          "id": "lettuce",
+          "min_g": 60,
+          "max_g": 100
+        },
+        {
+          "id": "cucumber",
+          "min_g": 80,
+          "max_g": 120
+        },
+        {
+          "id": "olive_oil",
+          "min_g": 5,
+          "max_g": 10
+        },
+        {
+          "id": "onion",
+          "g": 20
+        },
+        {
+          "id": "lemon",
+          "g": 10
+        },
+        {
+          "id": "garlic",
+          "g": 3
+        },
+        {
+          "id": "dill",
+          "g": 3
+        },
+        {
+          "id": "salt",
+          "g": 1.5
+        },
+        {
+          "id": "black_pepper",
+          "g": 0.5
+        }
+      ],
+      "steps": [
+        "Смесете каймата с изварата, яйцето, овесените ядки, ситно нарязания лук, чесъна, копъра, солта и черния пипер. Оставете 10 минути да стегне.",
+        "С мокри ръце оформете малки кюфтенца и ги намажете леко с част от зехтина.",
+        "Печете в air fryer на 190 °C 12–14 минути, като ги обърнете по средата.",
+        "Сервирайте със салата от марулята и краставицата с останалия зехтин и лимоновия сок."
+      ],
+      "tags": [
+        "high_protein",
+        "meal_prep",
+        "family"
+      ],
+      "section": "airfryer",
+      "treat": false,
+      "total_min": 29,
+      "diets": [
+        "low_carb"
+      ],
+      "allergens": [
+        "eggs",
+        "gluten",
+        "milk"
+      ],
+      "exclusion_tags": [
+        "dairy",
+        "eggs",
+        "gluten",
+        "poultry"
+      ],
+      "nutrition_per_serving": {
+        "min": {
+          "kcal": 400.4,
+          "protein_g": 37.1,
+          "fat_g": 21.3,
+          "carbs_g": 16.7,
+          "fiber_g": 3.1
+        },
+        "max": {
+          "kcal": 590.2,
+          "protein_g": 53.2,
+          "fat_g": 32.6,
+          "carbs_g": 23.3,
+          "fiber_g": 4.3
+        }
+      }
+    },
+    {
+      "id": "pueshko_sladki_kartofi_brokoli_airfryer",
+      "name": "Пуешко филе с печени сладки картофи и броколи",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "protein": "turkey",
+      "cuisine": "fitness",
+      "prep_min": 10,
+      "cook_min": 25,
+      "equipment": [
+        "airfryer"
+      ],
+      "ingredients": [
+        {
+          "id": "turkey_breast",
+          "min_g": 150,
+          "max_g": 250
+        },
+        {
+          "id": "sweet_potato",
+          "min_g": 150,
+          "max_g": 250
+        },
+        {
+          "id": "broccoli_fresh",
+          "min_g": 100,
+          "max_g": 200
+        },
+        {
+          "id": "olive_oil",
+          "min_g": 5,
+          "max_g": 10
+        },
+        {
+          "id": "garlic",
+          "g": 3
+        },
+        {
+          "id": "paprika",
+          "g": 1
+        },
+        {
+          "id": "salt",
+          "g": 1.5
+        },
+        {
+          "id": "black_pepper",
+          "g": 0.5
+        }
+      ],
+      "steps": [
+        "Нарежете сладките картофи на кубчета, а броколите на розички, и ги разбъркайте с половината зехтин и малко сол.",
+        "Загрейте air fryer-а на 190 °C и печете сладките картофи 10 минути.",
+        "Намажете пуешкото с останалия зехтин, чесъна, червения и черния пипер и солта. Добавете го в коша заедно с броколите и печете още 12–15 минути, като обърнете месото по средата.",
+        "Оставете месото да почине 3 минути, нарежете го и сервирайте със зеленчуците."
+      ],
+      "tags": [
+        "high_protein",
+        "meal_prep",
+        "fiber"
+      ],
+      "section": "airfryer",
+      "batch_servings": 1,
+      "keeps_days": 1,
+      "treat": false,
+      "total_min": 35,
+      "diets": [],
+      "allergens": [],
+      "exclusion_tags": [
+        "poultry"
+      ],
+      "nutrition_per_serving": {
+        "min": {
+          "kcal": 386.7,
+          "protein_g": 40.6,
+          "fat_g": 9.1,
+          "carbs_g": 38.7,
+          "fiber_g": 7.6
+        },
+        "max": {
+          "kcal": 664.9,
+          "protein_g": 68.3,
+          "fat_g": 16.9,
+          "carbs_g": 65.4,
+          "fiber_g": 13.2
+        }
+      }
+    },
+    {
+      "id": "svinski_vratni_parzholi_zelka_airfryer",
+      "name": "Свински вратни пържоли със зелева салата",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "protein": "pork",
+      "cuisine": "bulgarian",
+      "prep_min": 10,
+      "cook_min": 18,
+      "equipment": [
+        "airfryer"
+      ],
+      "ingredients": [
+        {
+          "id": "pork_shoulder",
+          "min_g": 150,
+          "max_g": 250
+        },
+        {
+          "id": "cabbage",
+          "min_g": 150,
+          "max_g": 250
+        },
+        {
+          "id": "carrot",
+          "g": 50
+        },
+        {
+          "id": "olive_oil",
+          "min_g": 5,
+          "max_g": 10
+        },
+        {
+          "id": "vinegar",
+          "g": 5
+        },
+        {
+          "id": "garlic",
+          "g": 3
+        },
+        {
+          "id": "paprika",
+          "g": 1
+        },
+        {
+          "id": "salt",
+          "g": 2
+        },
+        {
+          "id": "black_pepper",
+          "g": 0.5
+        }
+      ],
+      "steps": [
+        "Овкусете пържолите с чесъна, червения и черния пипер и половината сол и ги намажете леко с част от зехтина.",
+        "Печете в air fryer на 200 °C 14–18 минути според дебелината, като ги обърнете по средата.",
+        "Нарежете зелето на тънко, настържете моркова, посолете с останалата сол и омачкайте с ръце. Добавете останалия зехтин и оцета.",
+        "Сервирайте пържолите със зелевата салата."
+      ],
+      "tags": [
+        "high_protein",
+        "low_carb_friendly",
+        "family",
+        "budget"
+      ],
+      "section": "airfryer",
+      "batch_servings": 1,
+      "keeps_days": 1,
+      "treat": false,
+      "total_min": 28,
+      "diets": [
+        "low_carb"
+      ],
+      "allergens": [
+        "sulphites"
+      ],
+      "exclusion_tags": [
+        "pork",
+        "red_meat"
+      ],
+      "nutrition_per_serving": {
+        "min": {
+          "kcal": 465.8,
+          "protein_g": 28.5,
+          "fat_g": 32.4,
+          "carbs_g": 15.4,
+          "fiber_g": 5.7
+        },
+        "max": {
+          "kcal": 771,
+          "protein_g": 47,
+          "fat_g": 55.5,
+          "carbs_g": 21.2,
+          "fiber_g": 8.2
+        }
+      }
+    },
+    {
+      "id": "svinski_hapki_pecheni_zelenchutsi_airfryer",
+      "name": "Свински хапки с червен пипер и печени зеленчуци",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "protein": "pork",
+      "cuisine": "bulgarian",
+      "prep_min": 15,
+      "cook_min": 25,
+      "equipment": [
+        "airfryer"
+      ],
+      "ingredients": [
+        {
+          "id": "pork_tenderloin",
+          "min_g": 150,
+          "max_g": 250
+        },
+        {
+          "id": "potato",
+          "min_g": 100,
+          "max_g": 200
+        },
+        {
+          "id": "zucchini",
+          "min_g": 80,
+          "max_g": 150
+        },
+        {
+          "id": "pepper_sweet",
+          "g": 80
+        },
+        {
+          "id": "onion",
+          "g": 50
+        },
+        {
+          "id": "olive_oil",
+          "min_g": 5,
+          "max_g": 10
+        },
+        {
+          "id": "paprika",
+          "g": 2
+        },
+        {
+          "id": "savory_dried",
+          "g": 1
+        },
+        {
+          "id": "salt",
+          "g": 1.5
+        },
+        {
+          "id": "black_pepper",
+          "g": 0.5
+        }
+      ],
+      "steps": [
+        "Нарежете месото на хапки и го разбъркайте с половината зехтин, червения пипер, чубрицата и половината сол.",
+        "Нарежете картофите на малки кубчета, а чушката, лука и тиквичката на едри парчета, и ги разбъркайте с останалия зехтин и сол.",
+        "Загрейте air fryer-а на 190 °C и печете картофите 10 минути.",
+        "Добавете месото и зеленчуците и печете още 15 минути, като разклащате коша на всеки 5 минути. Поръсете с черен пипер."
+      ],
+      "tags": [
+        "high_protein",
+        "one_pan",
+        "family"
+      ],
+      "section": "airfryer",
+      "batch_servings": 1,
+      "keeps_days": 1,
+      "treat": false,
+      "total_min": 40,
+      "diets": [],
+      "allergens": [],
+      "exclusion_tags": [
+        "pork",
+        "red_meat"
+      ],
+      "nutrition_per_serving": {
+        "min": {
+          "kcal": 348.7,
+          "protein_g": 36.2,
+          "fat_g": 9.2,
+          "carbs_g": 31.6,
+          "fiber_g": 6.7
+        },
+        "max": {
+          "kcal": 590.8,
+          "protein_g": 60,
+          "fat_g": 16.7,
+          "carbs_g": 51.2,
+          "fiber_g": 9.5
+        }
+      }
+    },
+    {
+      "id": "kyufteta_shopska_salata_airfryer",
+      "name": "Кюфтета с шопска салата",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "protein": "mixed_meat",
+      "cuisine": "bulgarian",
+      "prep_min": 20,
+      "cook_min": 14,
+      "batch_servings": 2,
+      "keeps_days": 3,
+      "equipment": [
+        "airfryer"
+      ],
+      "ingredients": [
+        {
+          "id": "minced_mixed",
+          "min_g": 150,
+          "max_g": 220
+        },
+        {
+          "id": "oats_rolled",
+          "g": 10
+        },
+        {
+          "id": "tomato",
+          "min_g": 100,
+          "max_g": 150
+        },
+        {
+          "id": "cucumber",
+          "min_g": 80,
+          "max_g": 120
+        },
+        {
+          "id": "pepper_sweet",
+          "g": 50
+        },
+        {
+          "id": "feta_cheese",
+          "min_g": 30,
+          "max_g": 50
+        },
+        {
+          "id": "onion",
+          "g": 40
+        },
+        {
+          "id": "sunflower_oil",
+          "g": 5
+        },
+        {
+          "id": "vinegar",
+          "g": 5
+        },
+        {
+          "id": "parsley",
+          "g": 3
+        },
+        {
+          "id": "cumin",
+          "g": 1
+        },
+        {
+          "id": "savory_dried",
+          "g": 1
+        },
+        {
+          "id": "salt",
+          "g": 1.5
+        },
+        {
+          "id": "black_pepper",
+          "g": 0.5
+        }
+      ],
+      "steps": [
+        "Омесете каймата с половината ситно нарязан лук, овесените ядки, кимиона, чубрицата, черния пипер и половината сол. Оставете 15 минути.",
+        "Оформете кюфтета и ги печете в air fryer на 200 °C 12–14 минути, като ги обърнете по средата.",
+        "За салатата нарежете доматите, краставицата, чушката и останалия лук и ги подправете с олиото, оцета и останалата сол. Настържете отгоре сиренето.",
+        "Поръсете с магданоз и сервирайте кюфтетата със салатата."
+      ],
+      "tags": [
+        "high_protein",
+        "family"
+      ],
+      "section": "airfryer",
+      "treat": false,
+      "total_min": 34,
+      "diets": [],
+      "allergens": [
+        "gluten",
+        "milk",
+        "sulphites"
+      ],
+      "exclusion_tags": [
+        "dairy",
+        "gluten",
+        "pork",
+        "red_meat"
+      ],
+      "nutrition_per_serving": {
+        "min": {
+          "kcal": 626,
+          "protein_g": 34,
+          "fat_g": 44.7,
+          "carbs_g": 23,
+          "fiber_g": 5.2
+        },
+        "max": {
+          "kcal": 878.1,
+          "protein_g": 49.4,
+          "fat_g": 64,
+          "carbs_g": 27.2,
+          "fiber_g": 6
+        }
+      }
+    },
+    {
+      "id": "burger_bez_hlyab_kartofki_airfryer",
+      "name": "Телешки бургер без хляб с картофки",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "protein": "beef",
+      "cuisine": "international",
+      "prep_min": 20,
+      "cook_min": 28,
+      "equipment": [
+        "airfryer"
+      ],
+      "ingredients": [
+        {
+          "id": "minced_beef",
+          "min_g": 150,
+          "max_g": 220
+        },
+        {
+          "id": "potato",
+          "min_g": 150,
+          "max_g": 250
+        },
+        {
+          "id": "kashkaval",
+          "min_g": 20,
+          "max_g": 30
+        },
+        {
+          "id": "lettuce",
+          "g": 40
+        },
+        {
+          "id": "tomato",
+          "min_g": 60,
+          "max_g": 100
+        },
+        {
+          "id": "olive_oil",
+          "min_g": 5,
+          "max_g": 10
+        },
+        {
+          "id": "mustard",
+          "g": 5
+        },
+        {
+          "id": "paprika",
+          "g": 1
+        },
+        {
+          "id": "salt",
+          "g": 1.5
+        },
+        {
+          "id": "black_pepper",
+          "g": 0.5
+        }
+      ],
+      "steps": [
+        "Нарежете картофите на пръчици, накиснете ги за 10 минути в студена вода и ги подсушете добре.",
+        "Разбъркайте картофите със зехтина, червения пипер и половината сол и ги печете в air fryer на 200 °C 15–18 минути, като разклащате коша. Извадете ги.",
+        "Оформете от каймата кюфте с дебелина около 2 см, посолете го и поръсете с черен пипер. Печете на 200 °C 8–10 минути, като го обърнете по средата. В последната минута сложете отгоре кашкавала.",
+        "Сервирайте кюфтето върху листа маруля с резени домат и горчица, заедно с картофките."
+      ],
+      "tags": [
+        "high_protein",
+        "family"
+      ],
+      "section": "airfryer",
+      "batch_servings": 1,
+      "keeps_days": 1,
+      "treat": false,
+      "total_min": 48,
+      "diets": [],
+      "allergens": [
+        "milk",
+        "mustard"
+      ],
+      "exclusion_tags": [
+        "dairy",
+        "red_meat"
+      ],
+      "nutrition_per_serving": {
+        "min": {
+          "kcal": 575.9,
+          "protein_g": 37.3,
+          "fat_g": 33.4,
+          "carbs_g": 31.3,
+          "fiber_g": 5
+        },
+        "max": {
+          "kcal": 889.9,
+          "protein_g": 55.3,
+          "fat_g": 51.8,
+          "carbs_g": 50.6,
+          "fiber_g": 7.6
+        }
+      }
+    },
+    {
+      "id": "chushki_palneni_kayma_kashkaval_airfryer",
+      "name": "Чушки, пълнени с кайма и кашкавал",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "protein": "mixed_meat",
+      "cuisine": "bulgarian",
+      "prep_min": 15,
+      "cook_min": 22,
+      "equipment": [
+        "airfryer"
+      ],
+      "ingredients": [
+        {
+          "id": "pepper_sweet",
+          "min_g": 150,
+          "max_g": 250
+        },
+        {
+          "id": "minced_mixed",
+          "min_g": 120,
+          "max_g": 180
+        },
+        {
+          "id": "tomatoes_canned",
+          "min_g": 50,
+          "max_g": 80
+        },
+        {
+          "id": "kashkaval",
+          "min_g": 20,
+          "max_g": 40
+        },
+        {
+          "id": "onion",
+          "g": 30
+        },
+        {
+          "id": "olive_oil",
+          "g": 5
+        },
+        {
+          "id": "paprika",
+          "g": 1
+        },
+        {
+          "id": "savory_dried",
+          "g": 1
+        },
+        {
+          "id": "salt",
+          "g": 1.5
+        }
+      ],
+      "steps": [
+        "Разрежете чушките на половинки по дължина и почистете семките.",
+        "Смесете каймата със ситно нарязания лук, доматите, червения пипер, чубрицата и солта и напълнете чушките.",
+        "Намажете чушките отвън със зехтина, наредете ги в коша и печете в air fryer на 180 °C 15–18 минути.",
+        "Поръсете с настъргания кашкавал и печете още 3–4 минути, докато се разтопи."
+      ],
+      "tags": [
+        "high_protein",
+        "low_carb_friendly",
+        "family"
+      ],
+      "section": "airfryer",
+      "batch_servings": 1,
+      "keeps_days": 1,
+      "treat": false,
+      "total_min": 37,
+      "diets": [
+        "low_carb"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "exclusion_tags": [
+        "dairy",
+        "pork",
+        "red_meat"
+      ],
+      "nutrition_per_serving": {
+        "min": {
+          "kcal": 494.5,
+          "protein_g": 27.8,
+          "fat_g": 36.5,
+          "carbs_g": 15.2,
+          "fiber_g": 5.4
+        },
+        "max": {
+          "kcal": 753.3,
+          "protein_g": 44.3,
+          "fat_g": 55,
+          "carbs_g": 22.7,
+          "fiber_g": 8.1
+        }
+      }
+    },
+    {
+      "id": "teleshki_stek_gabi_salata_airfryer",
+      "name": "Телешки стек с печени гъби и салата",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "protein": "beef",
+      "cuisine": "international",
+      "prep_min": 25,
+      "cook_min": 12,
+      "equipment": [
+        "airfryer"
+      ],
+      "ingredients": [
+        {
+          "id": "beef_steak",
+          "min_g": 150,
+          "max_g": 250
+        },
+        {
+          "id": "mushrooms",
+          "min_g": 100,
+          "max_g": 200
+        },
+        {
+          "id": "lettuce",
+          "min_g": 50,
+          "max_g": 80
+        },
+        {
+          "id": "tomato",
+          "min_g": 80,
+          "max_g": 120
+        },
+        {
+          "id": "olive_oil",
+          "min_g": 5,
+          "max_g": 10
+        },
+        {
+          "id": "lemon",
+          "g": 10
+        },
+        {
+          "id": "garlic",
+          "g": 3
+        },
+        {
+          "id": "parsley",
+          "g": 3
+        },
+        {
+          "id": "salt",
+          "g": 1.5
+        },
+        {
+          "id": "black_pepper",
+          "g": 0.5
+        }
+      ],
+      "steps": [
+        "Извадете стека от хладилника 20 минути по-рано, подсушете го, намажете го с малко зехтин и го овкусете със сол и черен пипер.",
+        "Разрежете гъбите на половинки и ги разбъркайте с част от зехтина, чесъна и щипка сол.",
+        "Загрейте air fryer-а на 200 °C и печете стека 10–12 минути за средно изпечен, като го обърнете по средата. Сложете гъбите до него за последните 8 минути.",
+        "Оставете стека да почине 5 минути и го нарежете. Сервирайте с гъбите, поръсени с магданоз, и със салата от марулята и доматите с останалия зехтин и лимоновия сок."
+      ],
+      "tags": [
+        "high_protein",
+        "low_carb_friendly"
+      ],
+      "section": "airfryer",
+      "batch_servings": 1,
+      "keeps_days": 1,
+      "treat": false,
+      "total_min": 37,
+      "diets": [
+        "low_carb"
+      ],
+      "allergens": [],
+      "exclusion_tags": [
+        "red_meat"
+      ],
+      "nutrition_per_serving": {
+        "min": {
+          "kcal": 346.3,
+          "protein_g": 37.8,
+          "fat_g": 17.6,
+          "carbs_g": 10.3,
+          "fiber_g": 3.1
+        },
+        "max": {
+          "kcal": 589.9,
+          "protein_g": 63.5,
+          "fat_g": 30.9,
+          "carbs_g": 16,
+          "fiber_g": 5
+        }
+      }
+    },
+    {
+      "id": "syomga_limon_tikvichki_airfryer",
+      "name": "Сьомга с лимон и печени тиквички",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "protein": "fish",
+      "cuisine": "fitness",
+      "prep_min": 10,
+      "cook_min": 15,
+      "equipment": [
+        "airfryer"
+      ],
+      "ingredients": [
+        {
+          "id": "salmon",
+          "min_g": 120,
+          "max_g": 200
+        },
+        {
+          "id": "zucchini",
+          "min_g": 150,
+          "max_g": 250
+        },
+        {
+          "id": "olive_oil",
+          "min_g": 5,
+          "max_g": 10
+        },
+        {
+          "id": "lemon",
+          "g": 15
+        },
+        {
+          "id": "garlic",
+          "g": 3
+        },
+        {
+          "id": "dill",
+          "g": 3
+        },
+        {
+          "id": "salt",
+          "g": 1.5
+        },
+        {
+          "id": "black_pepper",
+          "g": 0.5
+        }
+      ],
+      "steps": [
+        "Нарежете тиквичките на дебели кръгчета и ги разбъркайте с половината зехтин и малко сол.",
+        "Овкусете сьомгата със сол, черен пипер, смачкания чесън и половината лимонов сок и я намажете с останалия зехтин.",
+        "Загрейте air fryer-а на 190 °C и печете тиквичките 5 минути. Наредете сьомгата до тях с кожата надолу и печете още 8–10 минути.",
+        "Полейте с останалия лимонов сок и поръсете с копър."
+      ],
+      "tags": [
+        "high_protein",
+        "omega3",
+        "quick",
+        "low_carb_friendly",
+        "mediterranean"
+      ],
+      "section": "airfryer",
+      "batch_servings": 1,
+      "keeps_days": 1,
+      "treat": false,
+      "total_min": 25,
+      "diets": [
+        "pescatarian",
+        "low_carb"
+      ],
+      "allergens": [
+        "fish"
+      ],
+      "exclusion_tags": [
+        "fish"
+      ],
+      "nutrition_per_serving": {
+        "min": {
+          "kcal": 330.7,
+          "protein_g": 26.8,
+          "fat_g": 21.7,
+          "carbs_g": 7.6,
+          "fiber_g": 2.2
+        },
+        "max": {
+          "kcal": 558.3,
+          "protein_g": 44.4,
+          "fat_g": 37.7,
+          "carbs_g": 10.7,
+          "fiber_g": 3.2
+        }
+      }
+    },
+    {
+      "id": "byala_riba_ovesena_panirovka_kartofki_airfryer",
+      "name": "Бяла риба в овесена панировка с картофки",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "protein": "fish",
+      "cuisine": "international",
+      "prep_min": 15,
+      "cook_min": 27,
+      "equipment": [
+        "airfryer"
+      ],
+      "ingredients": [
+        {
+          "id": "white_fish",
+          "min_g": 150,
+          "max_g": 250
+        },
+        {
+          "id": "potato",
+          "min_g": 150,
+          "max_g": 250
+        },
+        {
+          "id": "oats_rolled",
+          "min_g": 20,
+          "max_g": 30
+        },
+        {
+          "id": "egg",
+          "g": 30
+        },
+        {
+          "id": "greek_yogurt",
+          "min_g": 0,
+          "max_g": 50
+        },
+        {
+          "id": "olive_oil",
+          "min_g": 5,
+          "max_g": 10
+        },
+        {
+          "id": "lemon",
+          "g": 10
+        },
+        {
+          "id": "dill",
+          "g": 2
+        },
+        {
+          "id": "paprika",
+          "g": 1
+        },
+        {
+          "id": "salt",
+          "g": 1.5
+        },
+        {
+          "id": "black_pepper",
+          "g": 0.5
+        }
+      ],
+      "steps": [
+        "Нарежете картофите на пръчици, разбъркайте ги с половината зехтин и малко сол и ги печете в air fryer на 200 °C 15 минути, като разклащате коша. Извадете ги.",
+        "Натрошете овесените ядки на ситно с ръце или с точилка в торбичка и ги смесете с червения пипер и щипка сол. Разбийте яйцето в чиния.",
+        "Нарежете рибата на парчета, посолете и поръсете с черен пипер, потопете ги в яйцето и ги оваляйте в овесената смес. Напръскайте с останалия зехтин.",
+        "Печете рибата на 190 °C 10–12 минути, като я обърнете внимателно по средата. Върнете картофките за последните 3 минути. Сервирайте с лимон и по желание с йогурт, разбъркан с копъра."
+      ],
+      "tags": [
+        "high_protein",
+        "family"
+      ],
+      "section": "airfryer",
+      "batch_servings": 1,
+      "keeps_days": 1,
+      "treat": false,
+      "total_min": 42,
+      "diets": [
+        "pescatarian"
+      ],
+      "allergens": [
+        "eggs",
+        "fish",
+        "gluten"
+      ],
+      "allergens_optional": [
+        "milk"
+      ],
+      "exclusion_tags": [
+        "eggs",
+        "fish",
+        "gluten"
+      ],
+      "nutrition_per_serving": {
+        "min": {
+          "kcal": 411.2,
+          "protein_g": 37.3,
+          "fat_g": 10.6,
+          "carbs_g": 41.6,
+          "fiber_g": 6.1
+        },
+        "max": {
+          "kcal": 701.8,
+          "protein_g": 63.4,
+          "fat_g": 19.5,
+          "carbs_g": 67.7,
+          "fiber_g": 9.2
+        }
+      }
+    },
+    {
+      "id": "pastarva_kartofi_kopar_airfryer",
+      "name": "Пъстърва с картофи и копър",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "protein": "fish",
+      "cuisine": "bulgarian",
+      "prep_min": 10,
+      "cook_min": 25,
+      "equipment": [
+        "airfryer"
+      ],
+      "ingredients": [
+        {
+          "id": "trout",
+          "min_g": 150,
+          "max_g": 250
+        },
+        {
+          "id": "potato",
+          "min_g": 150,
+          "max_g": 250
+        },
+        {
+          "id": "olive_oil",
+          "min_g": 5,
+          "max_g": 10
+        },
+        {
+          "id": "lemon",
+          "g": 15
+        },
+        {
+          "id": "garlic",
+          "g": 3
+        },
+        {
+          "id": "dill",
+          "g": 3
+        },
+        {
+          "id": "salt",
+          "g": 1.5
+        },
+        {
+          "id": "black_pepper",
+          "g": 0.5
+        }
+      ],
+      "steps": [
+        "Нарежете картофите на тънки резени и ги разбъркайте с половината зехтин и малко сол.",
+        "Почистете пъстървата, посолете я отвътре и отвън, сложете в коремчето резен лимон, чесън и част от копъра и я намажете с останалия зехтин.",
+        "Загрейте air fryer-а на 190 °C и печете картофите 10 минути.",
+        "Сложете рибата върху картофите и печете още 12–15 минути, като я обърнете внимателно по средата. Поръсете с останалия копър, черен пипер и лимонов сок."
+      ],
+      "tags": [
+        "high_protein",
+        "omega3",
+        "mediterranean"
+      ],
+      "section": "airfryer",
+      "batch_servings": 1,
+      "keeps_days": 1,
+      "treat": false,
+      "total_min": 35,
+      "diets": [
+        "pescatarian"
+      ],
+      "allergens": [
+        "fish"
+      ],
+      "exclusion_tags": [
+        "fish"
+      ],
+      "nutrition_per_serving": {
+        "min": {
+          "kcal": 382.6,
+          "protein_g": 33.5,
+          "fat_g": 14.5,
+          "carbs_g": 29.2,
+          "fiber_g": 3.8
+        },
+        "max": {
+          "kcal": 644.8,
+          "protein_g": 55.5,
+          "fat_g": 25.8,
+          "carbs_g": 46.6,
+          "fiber_g": 5.9
+        }
+      }
+    },
+    {
+      "id": "skaridi_chesan_zelena_salata_airfryer",
+      "name": "Скариди с чесън и зелена салата",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "protein": "seafood",
+      "cuisine": "international",
+      "prep_min": 10,
+      "cook_min": 8,
+      "equipment": [
+        "airfryer"
+      ],
+      "ingredients": [
+        {
+          "id": "shrimp",
+          "min_g": 150,
+          "max_g": 250
+        },
+        {
+          "id": "lettuce",
+          "min_g": 60,
+          "max_g": 100
+        },
+        {
+          "id": "tomato",
+          "min_g": 80,
+          "max_g": 120
+        },
+        {
+          "id": "cucumber",
+          "g": 80
+        },
+        {
+          "id": "olive_oil",
+          "min_g": 5,
+          "max_g": 10
+        },
+        {
+          "id": "lemon",
+          "g": 15
+        },
+        {
+          "id": "garlic",
+          "g": 5
+        },
+        {
+          "id": "parsley",
+          "g": 3
+        },
+        {
+          "id": "paprika",
+          "g": 1
+        },
+        {
+          "id": "salt",
+          "g": 1
+        }
+      ],
+      "steps": [
+        "Размразете и подсушете скаридите. Разбъркайте ги с половината зехтин, нарязания чесън, червения пипер и щипка сол.",
+        "Печете ги в air fryer на 200 °C 6–8 минути, като разклатите коша по средата, докато порозовеят.",
+        "Нарежете марулята, краставицата и доматите и ги разбъркайте с останалия зехтин, лимоновия сок и солта.",
+        "Сложете скаридите върху салатата и поръсете с магданоз."
+      ],
+      "tags": [
+        "high_protein",
+        "quick",
+        "low_carb_friendly",
+        "mediterranean"
+      ],
+      "section": "airfryer",
+      "batch_servings": 1,
+      "keeps_days": 1,
+      "treat": false,
+      "total_min": 18,
+      "diets": [
+        "pescatarian",
+        "low_carb"
+      ],
+      "allergens": [
+        "crustaceans"
+      ],
+      "exclusion_tags": [
+        "seafood"
+      ],
+      "nutrition_per_serving": {
+        "min": {
+          "kcal": 222.2,
+          "protein_g": 32.6,
+          "fat_g": 6.3,
+          "carbs_g": 11.6,
+          "fiber_g": 3.1
+        },
+        "max": {
+          "kcal": 364.2,
+          "protein_g": 53.4,
+          "fat_g": 12,
+          "carbs_g": 14.3,
+          "fiber_g": 4
+        }
+      }
+    },
+    {
+      "id": "salata_hrupkavo_pile_yogurtov_dresing_airfryer",
+      "name": "Салата с хрупкаво пиле и йогуртов дресинг",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "protein": "chicken",
+      "cuisine": "fitness",
+      "prep_min": 15,
+      "cook_min": 12,
+      "equipment": [
+        "airfryer"
+      ],
+      "ingredients": [
+        {
+          "id": "chicken_breast",
+          "min_g": 130,
+          "max_g": 200
+        },
+        {
+          "id": "oats_rolled",
+          "min_g": 15,
+          "max_g": 20
+        },
+        {
+          "id": "egg",
+          "g": 30
+        },
+        {
+          "id": "lettuce",
+          "min_g": 80,
+          "max_g": 120
+        },
+        {
+          "id": "cucumber",
+          "min_g": 80,
+          "max_g": 120
+        },
+        {
+          "id": "tomato",
+          "min_g": 80,
+          "max_g": 120
+        },
+        {
+          "id": "corn_canned",
+          "min_g": 0,
+          "max_g": 50
+        },
+        {
+          "id": "greek_yogurt",
+          "min_g": 40,
+          "max_g": 60
+        },
+        {
+          "id": "olive_oil",
+          "g": 5
+        },
+        {
+          "id": "lemon",
+          "g": 10
+        },
+        {
+          "id": "garlic",
+          "g": 2
+        },
+        {
+          "id": "paprika",
+          "g": 1
+        },
+        {
+          "id": "salt",
+          "g": 1.5
+        }
+      ],
+      "steps": [
+        "Нарежете пилешкото на ивици и ги посолете. Потопете ги в разбитото яйце и ги оваляйте в натрошените на ръка овесени ядки, смесени с червения пипер.",
+        "Напръскайте ги със зехтина и печете в air fryer на 190 °C 10–12 минути, като ги обърнете по средата.",
+        "За дресинга разбъркайте гръцкия йогурт със смачкания чесън, лимоновия сок и щипка сол.",
+        "Нарежете марулята, краставицата и доматите, добавете царевицата, сложете отгоре хрупкавото пиле и полейте с дресинга."
+      ],
+      "tags": [
+        "high_protein",
+        "quick"
+      ],
+      "section": "airfryer",
+      "batch_servings": 1,
+      "keeps_days": 1,
+      "treat": false,
+      "total_min": 27,
+      "diets": [],
+      "allergens": [
+        "eggs",
+        "gluten",
+        "milk"
+      ],
+      "exclusion_tags": [
+        "dairy",
+        "eggs",
+        "gluten",
+        "poultry"
+      ],
+      "nutrition_per_serving": {
+        "min": {
+          "kcal": 386.5,
+          "protein_g": 41.5,
+          "fat_g": 14.8,
+          "carbs_g": 22.3,
+          "fiber_g": 4.6
+        },
+        "max": {
+          "kcal": 561.7,
+          "protein_g": 62,
+          "fat_g": 18.8,
+          "carbs_g": 37.7,
+          "fiber_g": 7.3
+        }
+      }
+    },
+    {
+      "id": "topla_salata_patladzhan_tikvichki_sirene_airfryer",
+      "name": "Топла салата с печен патладжан, тиквички, сирене и яйца",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "protein": "dairy",
+      "cuisine": "bulgarian",
+      "prep_min": 15,
+      "cook_min": 33,
+      "equipment": [
+        "airfryer"
+      ],
+      "ingredients": [
+        {
+          "id": "eggplant",
+          "min_g": 150,
+          "max_g": 250
+        },
+        {
+          "id": "zucchini",
+          "min_g": 100,
+          "max_g": 200
+        },
+        {
+          "id": "pepper_sweet",
+          "g": 80
+        },
+        {
+          "id": "tomato",
+          "min_g": 80,
+          "max_g": 120
+        },
+        {
+          "id": "feta_cheese",
+          "min_g": 50,
+          "max_g": 80
+        },
+        {
+          "id": "egg",
+          "min_g": 60,
+          "max_g": 120,
+          "step_g": 60
+        },
+        {
+          "id": "olive_oil",
+          "min_g": 10,
+          "max_g": 15
+        },
+        {
+          "id": "vinegar",
+          "g": 5
+        },
+        {
+          "id": "garlic",
+          "g": 3
+        },
+        {
+          "id": "parsley",
+          "g": 3
+        },
+        {
+          "id": "salt",
+          "g": 1
+        }
+      ],
+      "steps": [
+        "Нарежете патладжана и тиквичките на кубчета, а чушката на ивици, и ги разбъркайте с половината зехтин, чесъна и солта.",
+        "Сложете яйцата в коша на air fryer-а и ги печете на 140 °C 14–15 минути. Извадете ги в студена вода, обелете ги и ги нарежете.",
+        "Увеличете на 200 °C и печете зеленчуците 15–18 минути, като разклащате коша на всеки 5 минути.",
+        "Разбъркайте топлите зеленчуци с нарязания домат, останалия зехтин, оцета и магданоза. Поръсете с натрошеното сирене и наредете яйцата отгоре."
+      ],
+      "tags": [
+        "mediterranean",
+        "fiber",
+        "low_carb_friendly"
+      ],
+      "section": "airfryer",
+      "batch_servings": 1,
+      "keeps_days": 1,
+      "treat": false,
+      "total_min": 48,
+      "diets": [
+        "vegetarian",
+        "pescatarian"
+      ],
+      "allergens": [
+        "eggs",
+        "milk",
+        "sulphites"
+      ],
+      "exclusion_tags": [
+        "dairy",
+        "eggs"
+      ],
+      "nutrition_per_serving": {
+        "min": {
+          "kcal": 403,
+          "protein_g": 19.1,
+          "fat_g": 27.5,
+          "carbs_g": 23.5,
+          "fiber_g": 8.3
+        },
+        "max": {
+          "kcal": 661.7,
+          "protein_g": 33.4,
+          "fat_g": 45.2,
+          "carbs_g": 35.6,
+          "fiber_g": 12.8
+        }
+      }
+    },
+    {
+      "id": "yaitsa_domati_sirene_kupichka_airfryer",
+      "name": "Яйца с домати и сирене в купичка",
+      "meal_types": [
+        "breakfast"
+      ],
+      "protein": "eggs",
+      "cuisine": "bulgarian",
+      "prep_min": 5,
+      "cook_min": 10,
+      "equipment": [
+        "airfryer"
+      ],
+      "ingredients": [
+        {
+          "id": "egg",
+          "min_g": 120,
+          "max_g": 180,
+          "step_g": 60
+        },
+        {
+          "id": "tomato",
+          "min_g": 80,
+          "max_g": 120
+        },
+        {
+          "id": "feta_cheese",
+          "min_g": 30,
+          "max_g": 50
+        },
+        {
+          "id": "olive_oil",
+          "g": 3
+        },
+        {
+          "id": "parsley",
+          "g": 2
+        },
+        {
+          "id": "black_pepper",
+          "g": 0.3
+        },
+        {
+          "id": "bread_wholewheat",
+          "min_g": 0,
+          "max_g": 70,
+          "step_g": 35,
+          "note": "за сервиране"
+        }
+      ],
+      "steps": [
+        "Намажете малка огнеупорна купичка, която се събира в air fryer-а, със зехтина и сложете на дъното нарязания домат.",
+        "Счупете отгоре яйцата и поръсете с натрошеното сирене и черен пипер.",
+        "Печете на 170 °C 8–10 минути, докато белтъците се стегнат, а жълтъците останат меки.",
+        "Поръсете с магданоз и сервирайте с филия хляб."
+      ],
+      "tags": [
+        "high_protein",
+        "quick"
+      ],
+      "section": "airfryer",
+      "batch_servings": 1,
+      "keeps_days": 1,
+      "treat": false,
+      "total_min": 15,
+      "diets": [
+        "vegetarian",
+        "pescatarian"
+      ],
+      "allergens": [
+        "eggs",
+        "milk"
+      ],
+      "allergens_optional": [
+        "gluten"
+      ],
+      "exclusion_tags": [
+        "dairy",
+        "eggs"
+      ],
+      "nutrition_per_serving": {
+        "min": {
+          "kcal": 293.5,
+          "protein_g": 20.1,
+          "fat_g": 21,
+          "carbs_g": 5.5,
+          "fiber_g": 1.1
+        },
+        "max": {
+          "kcal": 615.9,
+          "protein_g": 39.6,
+          "fat_g": 33.6,
+          "carbs_g": 38.1,
+          "fiber_g": 5.8
+        }
+      }
+    },
+    {
+      "id": "tost_yaitse_kashkaval_airfryer",
+      "name": "Тост с яйце и кашкавал",
+      "meal_types": [
+        "breakfast"
+      ],
+      "protein": "eggs",
+      "cuisine": "international",
+      "prep_min": 3,
+      "cook_min": 8,
+      "equipment": [
+        "airfryer"
+      ],
+      "ingredients": [
+        {
+          "id": "bread_wholewheat",
+          "min_g": 35,
+          "max_g": 70,
+          "step_g": 35
+        },
+        {
+          "id": "egg",
+          "min_g": 60,
+          "max_g": 120,
+          "step_g": 60
+        },
+        {
+          "id": "kashkaval",
+          "min_g": 20,
+          "max_g": 30
+        },
+        {
+          "id": "tomato",
+          "min_g": 0,
+          "max_g": 80
+        },
+        {
+          "id": "black_pepper",
+          "g": 0.3
+        }
+      ],
+      "steps": [
+        "С дъното на лъжица притиснете средата на всяка филия, така че да се образува гнездо.",
+        "Сложете филиите в коша, счупете във всяко гнездо по едно яйце и поръсете с черен пипер.",
+        "Печете на 180 °C 5 минути, поръсете с настъргания кашкавал и печете още 2–3 минути.",
+        "Сервирайте с резени домат."
+      ],
+      "tags": [
+        "quick"
+      ],
+      "section": "airfryer",
+      "batch_servings": 1,
+      "keeps_days": 1,
+      "treat": false,
+      "total_min": 11,
+      "diets": [
+        "vegetarian",
+        "pescatarian"
+      ],
+      "allergens": [
+        "eggs",
+        "gluten",
+        "milk"
+      ],
+      "exclusion_tags": [
+        "dairy",
+        "eggs",
+        "gluten"
+      ],
+      "nutrition_per_serving": {
+        "min": {
+          "kcal": 245,
+          "protein_g": 17,
+          "fat_g": 12.3,
+          "carbs_g": 16,
+          "fiber_g": 2.2
+        },
+        "max": {
+          "kcal": 468.5,
+          "protein_g": 32.2,
+          "fat_g": 22,
+          "carbs_g": 34.7,
+          "fiber_g": 5.2
+        }
+      }
+    },
+    {
+      "id": "mini_fritata_spanak_kashkaval_airfryer",
+      "name": "Мини фритата със спанак и кашкавал",
+      "meal_types": [
+        "breakfast"
+      ],
+      "protein": "eggs",
+      "cuisine": "fitness",
+      "prep_min": 5,
+      "cook_min": 12,
+      "equipment": [
+        "airfryer"
+      ],
+      "ingredients": [
+        {
+          "id": "egg",
+          "min_g": 120,
+          "max_g": 180,
+          "step_g": 60
+        },
+        {
+          "id": "spinach_fresh",
+          "min_g": 30,
+          "max_g": 60
+        },
+        {
+          "id": "kashkaval",
+          "min_g": 20,
+          "max_g": 30
+        },
+        {
+          "id": "milk_low_fat",
+          "g": 20
+        },
+        {
+          "id": "onion",
+          "min_g": 0,
+          "max_g": 20
+        },
+        {
+          "id": "olive_oil",
+          "g": 3
+        },
+        {
+          "id": "salt",
+          "g": 0.5
+        },
+        {
+          "id": "black_pepper",
+          "g": 0.3
+        }
+      ],
+      "steps": [
+        "Нарежете на ситно спанака и лука и настържете кашкавала.",
+        "Разбийте яйцата с млякото, солта и черния пипер и добавете спанака, лука и кашкавала.",
+        "Намажете малка огнеупорна купичка или 2–3 силиконови формички със зехтина и изсипете сместа.",
+        "Печете в air fryer на 160 °C 10–12 минути, докато се стегне и в средата."
+      ],
+      "tags": [
+        "high_protein",
+        "quick",
+        "low_carb_friendly"
+      ],
+      "section": "airfryer",
+      "batch_servings": 1,
+      "keeps_days": 1,
+      "treat": false,
+      "total_min": 17,
+      "diets": [
+        "vegetarian",
+        "pescatarian",
+        "low_carb"
+      ],
+      "allergens": [
+        "eggs",
+        "milk"
+      ],
+      "exclusion_tags": [
+        "dairy",
+        "eggs"
+      ],
+      "nutrition_per_serving": {
+        "min": {
+          "kcal": 286,
+          "protein_g": 21.7,
+          "fat_g": 20.2,
+          "carbs_g": 3.6,
+          "fiber_g": 0.7
+        },
+        "max": {
+          "kcal": 421.8,
+          "protein_g": 32.9,
+          "fat_g": 28.7,
+          "carbs_g": 7.2,
+          "fiber_g": 1.7
+        }
+      }
+    },
+    {
+      "id": "pechena_ovesena_kasha_banan_airfryer",
+      "name": "Печена овесена каша с банан и кисело мляко",
+      "meal_types": [
+        "breakfast"
+      ],
+      "protein": "dairy",
+      "cuisine": "fitness",
+      "prep_min": 5,
+      "cook_min": 15,
+      "equipment": [
+        "airfryer"
+      ],
+      "ingredients": [
+        {
+          "id": "oats_rolled",
+          "min_g": 40,
+          "max_g": 60
+        },
+        {
+          "id": "banana",
+          "min_g": 60,
+          "max_g": 100
+        },
+        {
+          "id": "egg",
+          "g": 60
+        },
+        {
+          "id": "milk_low_fat",
+          "min_g": 80,
+          "max_g": 120
+        },
+        {
+          "id": "yogurt_low_fat",
+          "min_g": 100,
+          "max_g": 150
+        },
+        {
+          "id": "honey",
+          "min_g": 0,
+          "max_g": 10
+        },
+        {
+          "id": "cinnamon",
+          "g": 1
+        },
+        {
+          "id": "baking_powder",
+          "g": 1
+        }
+      ],
+      "steps": [
+        "Намачкайте банана с вилица и го разбъркайте с яйцето, млякото, канелата и бакпулвера.",
+        "Добавете овесените ядки, разбъркайте и изсипете в малка огнеупорна купичка.",
+        "Печете в air fryer на 170 °C 12–15 минути, докато се стегне и леко се зачерви отгоре.",
+        "Сервирайте топла с киселото мляко и по желание малко мед."
+      ],
+      "tags": [
+        "sweet",
+        "fiber"
+      ],
+      "section": "airfryer",
+      "batch_servings": 1,
+      "keeps_days": 1,
+      "treat": false,
+      "total_min": 20,
+      "diets": [
+        "vegetarian",
+        "pescatarian"
+      ],
+      "allergens": [
+        "eggs",
+        "gluten",
+        "milk"
+      ],
+      "exclusion_tags": [
+        "dairy",
+        "eggs",
+        "gluten"
+      ],
+      "nutrition_per_serving": {
+        "min": {
+          "kcal": 400.8,
+          "protein_g": 22.9,
+          "fat_g": 11.7,
+          "carbs_g": 52.7,
+          "fiber_g": 6.3
+        },
+        "max": {
+          "kcal": 596.1,
+          "protein_g": 30.7,
+          "fat_g": 14.8,
+          "carbs_g": 88.8,
+          "fiber_g": 9.5
+        }
+      }
+    },
+    {
+      "id": "proteinovi_mafini_izvara_gorski_plodove_airfryer",
+      "name": "Протеинови мъфини с извара и горски плодове",
+      "meal_types": [
+        "dessert",
+        "snack"
+      ],
+      "protein": "dairy",
+      "cuisine": "fitness",
+      "prep_min": 10,
+      "cook_min": 18,
+      "batch_servings": 6,
+      "keeps_days": 3,
+      "treat": true,
+      "equipment": [
+        "airfryer"
+      ],
+      "ingredients": [
+        {
+          "id": "cottage_cheese_lowfat",
+          "min_g": 50,
+          "max_g": 80
+        },
+        {
+          "id": "egg",
+          "g": 30
+        },
+        {
+          "id": "oats_rolled",
+          "min_g": 15,
+          "max_g": 25
+        },
+        {
+          "id": "berries_frozen",
+          "min_g": 20,
+          "max_g": 40
+        },
+        {
+          "id": "whey_protein",
+          "min_g": 0,
+          "max_g": 15
+        },
+        {
+          "id": "sweetener",
+          "g": 5
+        },
+        {
+          "id": "baking_powder",
+          "g": 1
+        },
+        {
+          "id": "vanilla",
+          "g": 1
+        }
+      ],
+      "steps": [
+        "Разбъркайте изварата, яйцата, подсладителя и ванилията с вилица до гладко.",
+        "Добавете овесените ядки, протеина и бакпулвера и разбъркайте. Вмесете внимателно горските плодове.",
+        "Разпределете сместа в силиконови формички за мъфини до 3/4 и ги наредете в коша.",
+        "Печете в air fryer на 160 °C 15–18 минути, докато клечка излезе суха. Оставете ги да изстинат."
+      ],
+      "tags": [
+        "sweet",
+        "high_protein",
+        "meal_prep"
+      ],
+      "section": "airfryer",
+      "total_min": 28,
+      "diets": [
+        "vegetarian",
+        "pescatarian",
+        "low_carb"
+      ],
+      "allergens": [
+        "eggs",
+        "gluten",
+        "milk"
+      ],
+      "exclusion_tags": [
+        "dairy",
+        "eggs",
+        "gluten"
+      ],
+      "nutrition_per_serving": {
+        "min": {
+          "kcal": 150.9,
+          "protein_g": 12.6,
+          "fat_g": 4.5,
+          "carbs_g": 14.4,
+          "fiber_g": 2.1
+        },
+        "max": {
+          "kcal": 274.4,
+          "protein_g": 29.8,
+          "fat_g": 5.9,
+          "carbs_g": 25.2,
+          "fiber_g": 4.2
+        }
+      }
+    },
+    {
+      "id": "mini_cheesecake_izvara_airfryer",
+      "name": "Мини чийзкейк от извара",
+      "meal_types": [
+        "dessert",
+        "snack"
+      ],
+      "protein": "dairy",
+      "cuisine": "fitness",
+      "prep_min": 15,
+      "cook_min": 18,
+      "batch_servings": 4,
+      "keeps_days": 3,
+      "treat": true,
+      "equipment": [
+        "airfryer"
+      ],
+      "ingredients": [
+        {
+          "id": "cottage_cheese_lowfat",
+          "min_g": 80,
+          "max_g": 120
+        },
+        {
+          "id": "greek_yogurt",
+          "min_g": 30,
+          "max_g": 50
+        },
+        {
+          "id": "egg",
+          "g": 15
+        },
+        {
+          "id": "oats_rolled",
+          "g": 10
+        },
+        {
+          "id": "butter",
+          "g": 3
+        },
+        {
+          "id": "honey",
+          "min_g": 8,
+          "max_g": 12
+        },
+        {
+          "id": "lemon",
+          "g": 5
+        },
+        {
+          "id": "vanilla",
+          "g": 1
+        },
+        {
+          "id": "berries_frozen",
+          "min_g": 0,
+          "max_g": 30
+        }
+      ],
+      "steps": [
+        "Омачкайте овесените ядки с мекото масло и ги разпределете като основа в 4 силиконови формички или купички.",
+        "Разбийте добре изварата с вилица или я прекарайте през цедка, после я разбъркайте с йогурта, яйцето, меда, ванилията и лимоновия сок до гладък крем.",
+        "Разпределете крема върху основите и печете в air fryer на 150 °C 15–18 минути, докато краищата се стегнат, а средата леко трепти.",
+        "Оставете ги да изстинат и ги охладете поне 2 часа в хладилника. Сервирайте с горски плодове."
+      ],
+      "tags": [
+        "sweet",
+        "high_protein",
+        "meal_prep"
+      ],
+      "section": "airfryer",
+      "total_min": 33,
+      "diets": [
+        "vegetarian",
+        "pescatarian"
+      ],
+      "allergens": [
+        "eggs",
+        "gluten",
+        "milk"
+      ],
+      "exclusion_tags": [
+        "dairy",
+        "eggs",
+        "gluten"
+      ],
+      "nutrition_per_serving": {
+        "min": {
+          "kcal": 197.2,
+          "protein_g": 16.3,
+          "fat_g": 6.9,
+          "carbs_g": 17.3,
+          "fiber_g": 1.2
+        },
+        "max": {
+          "kcal": 272.9,
+          "protein_g": 23.2,
+          "fat_g": 8.5,
+          "carbs_g": 26.1,
+          "fiber_g": 2
+        }
+      }
+    },
+    {
+      "id": "pechen_banan_fastacheno_maslo_yogurt_airfryer",
+      "name": "Печен банан с фъстъчено масло и гръцки йогурт",
+      "meal_types": [
+        "snack"
+      ],
+      "protein": "dairy",
+      "cuisine": "fitness",
+      "prep_min": 3,
+      "cook_min": 8,
+      "equipment": [
+        "airfryer"
+      ],
+      "ingredients": [
+        {
+          "id": "banana",
+          "min_g": 100,
+          "max_g": 120
+        },
+        {
+          "id": "greek_yogurt",
+          "min_g": 100,
+          "max_g": 150
+        },
+        {
+          "id": "peanut_butter",
+          "min_g": 10,
+          "max_g": 15
+        },
+        {
+          "id": "honey",
+          "min_g": 0,
+          "max_g": 5
+        },
+        {
+          "id": "cinnamon",
+          "g": 0.5
+        }
+      ],
+      "steps": [
+        "Разрежете банана по дължина на две, без да го белите.",
+        "Поръсете разрязаните страни с канела и печете в air fryer на 180 °C 6–8 минути, докато омекне и се карамелизира.",
+        "Сложете гръцкия йогурт в купа и с лъжица извадете банана върху него.",
+        "Добавете фъстъченото масло и по желание полейте с малко мед."
+      ],
+      "tags": [
+        "sweet",
+        "quick",
+        "high_protein"
+      ],
+      "section": "airfryer",
+      "batch_servings": 1,
+      "keeps_days": 1,
+      "treat": false,
+      "total_min": 11,
+      "diets": [
+        "vegetarian",
+        "pescatarian"
+      ],
+      "allergens": [
+        "milk",
+        "peanuts"
+      ],
+      "exclusion_tags": [
+        "dairy"
+      ],
+      "nutrition_per_serving": {
+        "min": {
+          "kcal": 247,
+          "protein_g": 12.3,
+          "fat_g": 10.5,
+          "carbs_g": 29.5,
+          "fiber_g": 3.4
+        },
+        "max": {
+          "kcal": 358.4,
+          "protein_g": 18.2,
+          "fat_g": 15.6,
+          "carbs_g": 41.2,
+          "fiber_g": 4.1
         }
       }
     }

@@ -6,6 +6,7 @@
       "name": "Салата с риба тон, боб и царевица",
       "meal_types": ["lunch", "dinner"], "protein": "fish", "cuisine": "international",
       "prep_min": 10, "cook_min": 0,
+      "equipment": [],
       "ingredients": [
         { "id": "tuna_canned_water", "min_g": 100, "max_g": 180, "note": "отцедена" },
         { "id": "beans_canned", "min_g": 80, "max_g": 150, "note": "отцеден" },
@@ -30,6 +31,7 @@
       "name": "Салата с риба тон, яйце и картофи",
       "meal_types": ["lunch", "dinner"], "protein": "fish", "cuisine": "international",
       "prep_min": 10, "cook_min": 20, "keeps_days": 2,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "tuna_canned_water", "min_g": 100, "max_g": 150, "note": "отцедена" },
         { "id": "egg", "min_g": 60, "max_g": 120, "step_g": 60 },
@@ -55,6 +57,7 @@
       "name": "Цезар салата с пиле",
       "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "international",
       "prep_min": 15, "cook_min": 12,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "chicken_breast", "min_g": 120, "max_g": 220 },
         { "id": "lettuce", "min_g": 100, "max_g": 150, "note": "романа или айсберг" },
@@ -81,6 +84,7 @@
       "name": "Гръцка салата с пиле",
       "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "international",
       "prep_min": 10, "cook_min": 12,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "chicken_breast", "min_g": 120, "max_g": 220 },
         { "id": "tomato", "min_g": 100, "max_g": 200 },
@@ -106,6 +110,7 @@
       "name": "Салата с киноа и пиле",
       "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "fitness",
       "prep_min": 15, "cook_min": 15, "keeps_days": 2,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "quinoa", "min_g": 40, "max_g": 80 },
         { "id": "chicken_breast", "min_g": 100, "max_g": 200 },
@@ -130,6 +135,7 @@
       "name": "Салата със сьомга и авокадо",
       "meal_types": ["lunch", "dinner"], "protein": "fish", "cuisine": "international",
       "prep_min": 10, "cook_min": 15,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "salmon", "min_g": 120, "max_g": 200 },
         { "id": "avocado", "min_g": 50, "max_g": 100 },
@@ -147,6 +153,19 @@
         "Наредете салатата, сложете отгоре сьомгата на парчета и поръсете с тиквените семки.",
         "Полейте с лимонов сок и зехтин."
       ],
+      "alternatives": [
+        {
+          "id": "oven",
+          "equipment": ["oven"]
+        },
+        {
+          "id": "airfryer",
+          "equipment": ["airfryer"],
+          "steps": {
+            "1": "Посолете сьомгата и я изпечете в air fryer на 190 °C 8–10 минути."
+          }
+        }
+      ],
       "tags": ["high_protein", "omega3", "low_carb_friendly", "mediterranean"]
     },
     {
@@ -154,6 +173,7 @@
       "name": "Салата с телешко и рукола",
       "meal_types": ["lunch", "dinner"], "protein": "beef", "cuisine": "international",
       "prep_min": 10, "cook_min": 10,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "beef_steak", "min_g": 120, "max_g": 200 },
         { "id": "lettuce", "min_g": 50, "max_g": 100, "note": "рукола" },
@@ -177,6 +197,7 @@
       "name": "Салата с пуешко, ябълка и орехи",
       "meal_types": ["lunch", "dinner"], "protein": "turkey", "cuisine": "international",
       "prep_min": 10, "cook_min": 12,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "turkey_breast", "min_g": 120, "max_g": 200 },
         { "id": "lettuce", "min_g": 60, "max_g": 120 },
@@ -201,6 +222,7 @@
       "name": "Салата с нахут, краставица и домати",
       "meal_types": ["lunch", "dinner"], "protein": "legumes", "cuisine": "international",
       "prep_min": 10, "cook_min": 0, "keeps_days": 2,
+      "equipment": [],
       "ingredients": [
         { "id": "chickpeas_canned", "min_g": 150, "max_g": 260, "note": "отцеден" },
         { "id": "cucumber", "min_g": 80, "max_g": 150 },
@@ -226,6 +248,7 @@
       "name": "Салата с киноа, нахут и сирене",
       "meal_types": ["lunch", "dinner"], "protein": "legumes", "cuisine": "international",
       "prep_min": 10, "cook_min": 15, "batch_servings": 2, "keeps_days": 2,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "quinoa", "min_g": 50, "max_g": 80 },
         { "id": "chickpeas_canned", "min_g": 80, "max_g": 150 },
@@ -250,6 +273,7 @@
       "name": "Табуле с булгур и нахут",
       "meal_types": ["lunch", "dinner"], "protein": "legumes", "cuisine": "international",
       "prep_min": 15, "cook_min": 10, "batch_servings": 2, "keeps_days": 2,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "bulgur", "min_g": 50, "max_g": 80 },
         { "id": "chickpeas_canned", "min_g": 100, "max_g": 200 },
@@ -275,6 +299,7 @@
       "name": "Салата с боб, царевица и яйце",
       "meal_types": ["lunch", "dinner"], "protein": "legumes", "cuisine": "bulgarian",
       "prep_min": 10, "cook_min": 10,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "beans_canned", "min_g": 100, "max_g": 200 },
         { "id": "corn_canned", "min_g": 50, "max_g": 80 },
@@ -299,6 +324,7 @@
       "name": "Салата с пушена сьомга, картофи и копър",
       "meal_types": ["lunch", "dinner"], "protein": "fish", "cuisine": "international",
       "prep_min": 10, "cook_min": 20,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "smoked_salmon", "min_g": 70, "max_g": 120 },
         { "id": "potato", "min_g": 150, "max_g": 220 },
@@ -322,6 +348,7 @@
       "name": "Салата с пилешко, царевица и кисело мляко",
       "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "bulgarian",
       "prep_min": 10, "cook_min": 20,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "chicken_breast", "min_g": 120, "max_g": 200 },
         { "id": "corn_canned", "g": 60 },
@@ -345,6 +372,7 @@
       "name": "Топла салата с телешко, булгур и печени чушки",
       "meal_types": ["lunch", "dinner"], "protein": "beef", "cuisine": "international",
       "prep_min": 15, "cook_min": 20,
+      "equipment": ["stovetop", "oven"],
       "ingredients": [
         { "id": "beef_steak", "min_g": 120, "max_g": 180 },
         { "id": "bulgur", "min_g": 40, "max_g": 70 },
@@ -362,6 +390,15 @@
         "Запечете месото на силен огън по 3–4 минути от страна, оставете го 5 минути и го нарежете на тънки ивици.",
         "Разбъркайте булгура, чушките и марулята със зехтина, оцета и чесъна, наредете отгоре месото и по желание натрошено сирене."
       ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": ["stovetop", "airfryer"],
+          "steps": {
+            "2": "Изпечете чушките в air fryer на 200 °C 10–12 минути, обелете ги и ги нарежете на ивици."
+          }
+        }
+      ],
       "tags": ["high_protein"]
     },
     {
@@ -369,6 +406,7 @@
       "name": "Салата с яйца, картофи и сирене",
       "meal_types": ["lunch", "dinner"], "protein": "eggs", "cuisine": "bulgarian",
       "prep_min": 10, "cook_min": 20,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "egg", "min_g": 120, "max_g": 180, "step_g": 60 },
         { "id": "potato", "min_g": 150, "max_g": 220 },
@@ -392,6 +430,7 @@
       "name": "Средиземноморска салата с риба тон, маслини и боб",
       "meal_types": ["lunch", "dinner"], "protein": "fish", "cuisine": "international",
       "prep_min": 10, "cook_min": 0,
+      "equipment": [],
       "ingredients": [
         { "id": "tuna_canned_water", "min_g": 80, "max_g": 150 },
         { "id": "beans_canned", "min_g": 80, "max_g": 150 },
@@ -415,6 +454,7 @@
       "name": "Салата със скариди и авокадо",
       "meal_types": ["lunch", "dinner"], "protein": "seafood", "cuisine": "international",
       "prep_min": 10, "cook_min": 5,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "shrimp", "min_g": 120, "max_g": 200 },
         { "id": "avocado", "min_g": 60, "max_g": 100 },
@@ -437,6 +477,7 @@
       "name": "Салата с леща, сирене и домати",
       "meal_types": ["lunch", "dinner"], "protein": "legumes", "cuisine": "international",
       "prep_min": 10, "cook_min": 25, "batch_servings": 2, "keeps_days": 2,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "lentils_brown", "min_g": 60, "max_g": 90 },
         { "id": "feta_cheese", "min_g": 40, "max_g": 70 },
@@ -461,6 +502,7 @@
       "name": "Салата с печена тиква, киноа и сирене",
       "meal_types": ["lunch", "dinner"], "protein": "dairy", "cuisine": "international",
       "prep_min": 10, "cook_min": 30,
+      "equipment": ["stovetop", "oven"],
       "ingredients": [
         { "id": "pumpkin", "g": 150 },
         { "id": "quinoa", "min_g": 50, "max_g": 80 },
@@ -478,6 +520,15 @@
         "Разбъркайте киноата, тиквата и спанака с останалия зехтин, лимоновия сок и по желание мед.",
         "Поръсете с натрошеното сирене и тиквените семки."
       ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": ["stovetop", "airfryer"],
+          "steps": {
+            "1": "Нарежете тиквата на кубчета, разбъркайте я с половината зехтин и я печете в air fryer на 190 °C 15–18 минути, като разклатите коша по средата."
+          }
+        }
+      ],
       "tags": ["fiber", "autumn", "mediterranean"]
     },
     {
@@ -485,6 +536,7 @@
       "name": "Овчарска салата с пилешко",
       "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "bulgarian",
       "prep_min": 15, "cook_min": 20,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "chicken_breast", "min_g": 100, "max_g": 170 },
         { "id": "tomato", "g": 100 },
@@ -511,6 +563,7 @@
       "name": "Селска гръцка салата с нахут",
       "meal_types": ["lunch", "dinner"], "protein": "dairy", "cuisine": "international",
       "prep_min": 10, "cook_min": 0,
+      "equipment": [],
       "ingredients": [
         { "id": "feta_cheese", "min_g": 60, "max_g": 100 },
         { "id": "chickpeas_canned", "min_g": 80, "max_g": 150 },

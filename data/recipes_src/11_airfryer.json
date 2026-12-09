@@ -1,0 +1,640 @@
+{
+  "section": "airfryer",
+  "_note": "Recipes made for the air fryer (agents/bug_fix_and_improvements.md, stage D). Amounts are per serving. Written in our own words.",
+  "recipes": [
+    {
+      "id": "pileshki_butcheta_limon_chesan_kartofi_airfryer",
+      "name": "Пилешки бутчета с лимон и чесън и печени картофи",
+      "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "international",
+      "prep_min": 10, "cook_min": 35, "batch_servings": 2, "keeps_days": 3,
+      "equipment": ["airfryer"],
+      "ingredients": [
+        { "id": "chicken_thigh", "min_g": 150, "max_g": 250 },
+        { "id": "potato", "min_g": 150, "max_g": 300 },
+        { "id": "olive_oil", "min_g": 5, "max_g": 10 },
+        { "id": "lemon", "g": 15 },
+        { "id": "garlic", "g": 5 },
+        { "id": "oregano", "g": 1 },
+        { "id": "paprika", "g": 1 },
+        { "id": "salt", "g": 1.5 },
+        { "id": "black_pepper", "g": 0.5 }
+      ],
+      "steps": [
+        "Нарежете картофите на четвъртинки и ги разбъркайте с половината зехтин, червения пипер и малко сол.",
+        "Овкусете бутчетата със смачкания чесън, лимоновия сок, ригана, останалия зехтин, солта и черния пипер.",
+        "Загрейте air fryer-а на 190 °C и печете картофите 10 минути.",
+        "Наредете бутчетата върху картофите и печете още 20–25 минути, като ги обърнете по средата, докато кожичката стане хрупкава."
+      ],
+      "tags": ["high_protein", "meal_prep", "family"]
+    },
+    {
+      "id": "pileshki_krilca_yogurtov_dip_airfryer",
+      "name": "Пилешки крилца с червен пипер и йогуртов дип",
+      "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "international",
+      "prep_min": 10, "cook_min": 25,
+      "equipment": ["airfryer"],
+      "ingredients": [
+        { "id": "chicken_wings", "min_g": 150, "max_g": 300 },
+        { "id": "greek_yogurt", "min_g": 50, "max_g": 100 },
+        { "id": "cucumber", "min_g": 80, "max_g": 150 },
+        { "id": "carrot", "min_g": 50, "max_g": 100 },
+        { "id": "olive_oil", "g": 5 },
+        { "id": "garlic", "g": 3 },
+        { "id": "dill", "g": 3 },
+        { "id": "paprika", "g": 2 },
+        { "id": "salt", "g": 1.5 },
+        { "id": "black_pepper", "g": 0.5 }
+      ],
+      "steps": [
+        "Подсушете крилцата с кухненска хартия и ги разбъркайте със зехтина, червения пипер, солта и черния пипер.",
+        "Наредете ги в коша на air fryer-а на един пласт и печете на 200 °C 22–25 минути, като разклащате коша на всеки 8 минути, докато станат хрупкави.",
+        "За дипа разбъркайте гръцкия йогурт със смачкания чесън, нарязания копър и щипка сол.",
+        "Сервирайте крилцата с дипа и с краставицата и моркова, нарязани на пръчици."
+      ],
+      "tags": ["high_protein", "low_carb_friendly", "family"]
+    },
+    {
+      "id": "pileshko_file_tikvichki_chushki_airfryer",
+      "name": "Пилешко филе с печени тиквички и чушки",
+      "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "fitness",
+      "prep_min": 10, "cook_min": 22,
+      "equipment": ["airfryer"],
+      "ingredients": [
+        { "id": "chicken_breast", "min_g": 150, "max_g": 250 },
+        { "id": "zucchini", "min_g": 150, "max_g": 250 },
+        { "id": "pepper_sweet", "min_g": 80, "max_g": 150 },
+        { "id": "olive_oil", "min_g": 5, "max_g": 10 },
+        { "id": "garlic", "g": 3 },
+        { "id": "oregano", "g": 1 },
+        { "id": "paprika", "g": 1 },
+        { "id": "salt", "g": 1.5 },
+        { "id": "black_pepper", "g": 0.5 }
+      ],
+      "steps": [
+        "Нарежете тиквичките на полукръгчета, а чушките на ивици, и ги разбъркайте с половината зехтин, ригана и малко сол.",
+        "Срежете пилешкото филе хоризонтално на две по-тънки пържоли и го намажете с останалия зехтин, чесъна, червения и черния пипер и солта.",
+        "Загрейте air fryer-а на 190 °C, печете зеленчуците 8 минути, разклатете коша и наредете отгоре пилешкото.",
+        "Печете още 12–14 минути, като обърнете месото по средата, докато е изпечено отвътре."
+      ],
+      "tags": ["high_protein", "low_carb_friendly", "quick", "mediterranean"]
+    },
+    {
+      "id": "pileshki_shishcheta_ovcharska_salata_airfryer",
+      "name": "Пилешки шишчета в кисело мляко с овчарска салата",
+      "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "bulgarian",
+      "prep_min": 15, "cook_min": 15,
+      "equipment": ["airfryer"],
+      "ingredients": [
+        { "id": "chicken_breast", "min_g": 150, "max_g": 250 },
+        { "id": "yogurt_low_fat", "g": 50 },
+        { "id": "tomato", "min_g": 100, "max_g": 150 },
+        { "id": "cucumber", "min_g": 80, "max_g": 120 },
+        { "id": "pepper_sweet", "g": 50 },
+        { "id": "kashkaval", "min_g": 15, "max_g": 30 },
+        { "id": "olive_oil", "min_g": 5, "max_g": 10 },
+        { "id": "vinegar", "g": 5 },
+        { "id": "lemon", "g": 10 },
+        { "id": "garlic", "g": 3 },
+        { "id": "paprika", "g": 1 },
+        { "id": "salt", "g": 1.5 }
+      ],
+      "steps": [
+        "Нарежете пилешкото на кубчета и го разбъркайте с киселото мляко, смачкания чесън, лимоновия сок, червения пипер и половината сол. Оставете поне 20 минути в хладилника.",
+        "Нанижете месото на къси шишчета, които се събират в коша.",
+        "Печете в air fryer на 200 °C 12–15 минути, като ги обърнете по средата.",
+        "Междувременно нарежете доматите, краставицата и чушката, разбъркайте ги със зехтина, оцета и останалата сол и поръсете с настъргания кашкавал. Сервирайте с шишчетата."
+      ],
+      "tags": ["high_protein", "mediterranean"]
+    },
+    {
+      "id": "pileshki_kyufteta_izvara_airfryer",
+      "name": "Пилешки кюфтенца с извара и зелена салата",
+      "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "fitness",
+      "prep_min": 15, "cook_min": 14, "batch_servings": 2, "keeps_days": 3,
+      "equipment": ["airfryer"],
+      "ingredients": [
+        { "id": "minced_chicken", "min_g": 150, "max_g": 220 },
+        { "id": "cottage_cheese_lowfat", "min_g": 30, "max_g": 50 },
+        { "id": "egg", "g": 30 },
+        { "id": "oats_rolled", "min_g": 10, "max_g": 15 },
+        { "id": "lettuce", "min_g": 60, "max_g": 100 },
+        { "id": "cucumber", "min_g": 80, "max_g": 120 },
+        { "id": "olive_oil", "min_g": 5, "max_g": 10 },
+        { "id": "onion", "g": 20 },
+        { "id": "lemon", "g": 10 },
+        { "id": "garlic", "g": 3 },
+        { "id": "dill", "g": 3 },
+        { "id": "salt", "g": 1.5 },
+        { "id": "black_pepper", "g": 0.5 }
+      ],
+      "steps": [
+        "Смесете каймата с изварата, яйцето, овесените ядки, ситно нарязания лук, чесъна, копъра, солта и черния пипер. Оставете 10 минути да стегне.",
+        "С мокри ръце оформете малки кюфтенца и ги намажете леко с част от зехтина.",
+        "Печете в air fryer на 190 °C 12–14 минути, като ги обърнете по средата.",
+        "Сервирайте със салата от марулята и краставицата с останалия зехтин и лимоновия сок."
+      ],
+      "tags": ["high_protein", "meal_prep", "family"]
+    },
+    {
+      "id": "pueshko_sladki_kartofi_brokoli_airfryer",
+      "name": "Пуешко филе с печени сладки картофи и броколи",
+      "meal_types": ["lunch", "dinner"], "protein": "turkey", "cuisine": "fitness",
+      "prep_min": 10, "cook_min": 25,
+      "equipment": ["airfryer"],
+      "ingredients": [
+        { "id": "turkey_breast", "min_g": 150, "max_g": 250 },
+        { "id": "sweet_potato", "min_g": 150, "max_g": 250 },
+        { "id": "broccoli_fresh", "min_g": 100, "max_g": 200 },
+        { "id": "olive_oil", "min_g": 5, "max_g": 10 },
+        { "id": "garlic", "g": 3 },
+        { "id": "paprika", "g": 1 },
+        { "id": "salt", "g": 1.5 },
+        { "id": "black_pepper", "g": 0.5 }
+      ],
+      "steps": [
+        "Нарежете сладките картофи на кубчета, а броколите на розички, и ги разбъркайте с половината зехтин и малко сол.",
+        "Загрейте air fryer-а на 190 °C и печете сладките картофи 10 минути.",
+        "Намажете пуешкото с останалия зехтин, чесъна, червения и черния пипер и солта. Добавете го в коша заедно с броколите и печете още 12–15 минути, като обърнете месото по средата.",
+        "Оставете месото да почине 3 минути, нарежете го и сервирайте със зеленчуците."
+      ],
+      "tags": ["high_protein", "meal_prep", "fiber"]
+    },
+    {
+      "id": "svinski_vratni_parzholi_zelka_airfryer",
+      "name": "Свински вратни пържоли със зелева салата",
+      "meal_types": ["lunch", "dinner"], "protein": "pork", "cuisine": "bulgarian",
+      "prep_min": 10, "cook_min": 18,
+      "equipment": ["airfryer"],
+      "ingredients": [
+        { "id": "pork_shoulder", "min_g": 150, "max_g": 250 },
+        { "id": "cabbage", "min_g": 150, "max_g": 250 },
+        { "id": "carrot", "g": 50 },
+        { "id": "olive_oil", "min_g": 5, "max_g": 10 },
+        { "id": "vinegar", "g": 5 },
+        { "id": "garlic", "g": 3 },
+        { "id": "paprika", "g": 1 },
+        { "id": "salt", "g": 2 },
+        { "id": "black_pepper", "g": 0.5 }
+      ],
+      "steps": [
+        "Овкусете пържолите с чесъна, червения и черния пипер и половината сол и ги намажете леко с част от зехтина.",
+        "Печете в air fryer на 200 °C 14–18 минути според дебелината, като ги обърнете по средата.",
+        "Нарежете зелето на тънко, настържете моркова, посолете с останалата сол и омачкайте с ръце. Добавете останалия зехтин и оцета.",
+        "Сервирайте пържолите със зелевата салата."
+      ],
+      "tags": ["high_protein", "low_carb_friendly", "family", "budget"]
+    },
+    {
+      "id": "svinski_hapki_pecheni_zelenchutsi_airfryer",
+      "name": "Свински хапки с червен пипер и печени зеленчуци",
+      "meal_types": ["lunch", "dinner"], "protein": "pork", "cuisine": "bulgarian",
+      "prep_min": 15, "cook_min": 25,
+      "equipment": ["airfryer"],
+      "ingredients": [
+        { "id": "pork_tenderloin", "min_g": 150, "max_g": 250 },
+        { "id": "potato", "min_g": 100, "max_g": 200 },
+        { "id": "zucchini", "min_g": 80, "max_g": 150 },
+        { "id": "pepper_sweet", "g": 80 },
+        { "id": "onion", "g": 50 },
+        { "id": "olive_oil", "min_g": 5, "max_g": 10 },
+        { "id": "paprika", "g": 2 },
+        { "id": "savory_dried", "g": 1 },
+        { "id": "salt", "g": 1.5 },
+        { "id": "black_pepper", "g": 0.5 }
+      ],
+      "steps": [
+        "Нарежете месото на хапки и го разбъркайте с половината зехтин, червения пипер, чубрицата и половината сол.",
+        "Нарежете картофите на малки кубчета, а чушката, лука и тиквичката на едри парчета, и ги разбъркайте с останалия зехтин и сол.",
+        "Загрейте air fryer-а на 190 °C и печете картофите 10 минути.",
+        "Добавете месото и зеленчуците и печете още 15 минути, като разклащате коша на всеки 5 минути. Поръсете с черен пипер."
+      ],
+      "tags": ["high_protein", "one_pan", "family"]
+    },
+    {
+      "id": "kyufteta_shopska_salata_airfryer",
+      "name": "Кюфтета с шопска салата",
+      "meal_types": ["lunch", "dinner"], "protein": "mixed_meat", "cuisine": "bulgarian",
+      "prep_min": 20, "cook_min": 14, "batch_servings": 2, "keeps_days": 3,
+      "equipment": ["airfryer"],
+      "ingredients": [
+        { "id": "minced_mixed", "min_g": 150, "max_g": 220 },
+        { "id": "oats_rolled", "g": 10 },
+        { "id": "tomato", "min_g": 100, "max_g": 150 },
+        { "id": "cucumber", "min_g": 80, "max_g": 120 },
+        { "id": "pepper_sweet", "g": 50 },
+        { "id": "feta_cheese", "min_g": 30, "max_g": 50 },
+        { "id": "onion", "g": 40 },
+        { "id": "sunflower_oil", "g": 5 },
+        { "id": "vinegar", "g": 5 },
+        { "id": "parsley", "g": 3 },
+        { "id": "cumin", "g": 1 },
+        { "id": "savory_dried", "g": 1 },
+        { "id": "salt", "g": 1.5 },
+        { "id": "black_pepper", "g": 0.5 }
+      ],
+      "steps": [
+        "Омесете каймата с половината ситно нарязан лук, овесените ядки, кимиона, чубрицата, черния пипер и половината сол. Оставете 15 минути.",
+        "Оформете кюфтета и ги печете в air fryer на 200 °C 12–14 минути, като ги обърнете по средата.",
+        "За салатата нарежете доматите, краставицата, чушката и останалия лук и ги подправете с олиото, оцета и останалата сол. Настържете отгоре сиренето.",
+        "Поръсете с магданоз и сервирайте кюфтетата със салатата."
+      ],
+      "tags": ["high_protein", "family"]
+    },
+    {
+      "id": "burger_bez_hlyab_kartofki_airfryer",
+      "name": "Телешки бургер без хляб с картофки",
+      "meal_types": ["lunch", "dinner"], "protein": "beef", "cuisine": "international",
+      "prep_min": 20, "cook_min": 28,
+      "equipment": ["airfryer"],
+      "ingredients": [
+        { "id": "minced_beef", "min_g": 150, "max_g": 220 },
+        { "id": "potato", "min_g": 150, "max_g": 250 },
+        { "id": "kashkaval", "min_g": 20, "max_g": 30 },
+        { "id": "lettuce", "g": 40 },
+        { "id": "tomato", "min_g": 60, "max_g": 100 },
+        { "id": "olive_oil", "min_g": 5, "max_g": 10 },
+        { "id": "mustard", "g": 5 },
+        { "id": "paprika", "g": 1 },
+        { "id": "salt", "g": 1.5 },
+        { "id": "black_pepper", "g": 0.5 }
+      ],
+      "steps": [
+        "Нарежете картофите на пръчици, накиснете ги за 10 минути в студена вода и ги подсушете добре.",
+        "Разбъркайте картофите със зехтина, червения пипер и половината сол и ги печете в air fryer на 200 °C 15–18 минути, като разклащате коша. Извадете ги.",
+        "Оформете от каймата кюфте с дебелина около 2 см, посолете го и поръсете с черен пипер. Печете на 200 °C 8–10 минути, като го обърнете по средата. В последната минута сложете отгоре кашкавала.",
+        "Сервирайте кюфтето върху листа маруля с резени домат и горчица, заедно с картофките."
+      ],
+      "tags": ["high_protein", "family"]
+    },
+    {
+      "id": "chushki_palneni_kayma_kashkaval_airfryer",
+      "name": "Чушки, пълнени с кайма и кашкавал",
+      "meal_types": ["lunch", "dinner"], "protein": "mixed_meat", "cuisine": "bulgarian",
+      "prep_min": 15, "cook_min": 22,
+      "equipment": ["airfryer"],
+      "ingredients": [
+        { "id": "pepper_sweet", "min_g": 150, "max_g": 250 },
+        { "id": "minced_mixed", "min_g": 120, "max_g": 180 },
+        { "id": "tomatoes_canned", "min_g": 50, "max_g": 80 },
+        { "id": "kashkaval", "min_g": 20, "max_g": 40 },
+        { "id": "onion", "g": 30 },
+        { "id": "olive_oil", "g": 5 },
+        { "id": "paprika", "g": 1 },
+        { "id": "savory_dried", "g": 1 },
+        { "id": "salt", "g": 1.5 }
+      ],
+      "steps": [
+        "Разрежете чушките на половинки по дължина и почистете семките.",
+        "Смесете каймата със ситно нарязания лук, доматите, червения пипер, чубрицата и солта и напълнете чушките.",
+        "Намажете чушките отвън със зехтина, наредете ги в коша и печете в air fryer на 180 °C 15–18 минути.",
+        "Поръсете с настъргания кашкавал и печете още 3–4 минути, докато се разтопи."
+      ],
+      "tags": ["high_protein", "low_carb_friendly", "family"]
+    },
+    {
+      "id": "teleshki_stek_gabi_salata_airfryer",
+      "name": "Телешки стек с печени гъби и салата",
+      "meal_types": ["lunch", "dinner"], "protein": "beef", "cuisine": "international",
+      "prep_min": 25, "cook_min": 12,
+      "equipment": ["airfryer"],
+      "ingredients": [
+        { "id": "beef_steak", "min_g": 150, "max_g": 250 },
+        { "id": "mushrooms", "min_g": 100, "max_g": 200 },
+        { "id": "lettuce", "min_g": 50, "max_g": 80 },
+        { "id": "tomato", "min_g": 80, "max_g": 120 },
+        { "id": "olive_oil", "min_g": 5, "max_g": 10 },
+        { "id": "lemon", "g": 10 },
+        { "id": "garlic", "g": 3 },
+        { "id": "parsley", "g": 3 },
+        { "id": "salt", "g": 1.5 },
+        { "id": "black_pepper", "g": 0.5 }
+      ],
+      "steps": [
+        "Извадете стека от хладилника 20 минути по-рано, подсушете го, намажете го с малко зехтин и го овкусете със сол и черен пипер.",
+        "Разрежете гъбите на половинки и ги разбъркайте с част от зехтина, чесъна и щипка сол.",
+        "Загрейте air fryer-а на 200 °C и печете стека 10–12 минути за средно изпечен, като го обърнете по средата. Сложете гъбите до него за последните 8 минути.",
+        "Оставете стека да почине 5 минути и го нарежете. Сервирайте с гъбите, поръсени с магданоз, и със салата от марулята и доматите с останалия зехтин и лимоновия сок."
+      ],
+      "tags": ["high_protein", "low_carb_friendly"]
+    },
+    {
+      "id": "syomga_limon_tikvichki_airfryer",
+      "name": "Сьомга с лимон и печени тиквички",
+      "meal_types": ["lunch", "dinner"], "protein": "fish", "cuisine": "fitness",
+      "prep_min": 10, "cook_min": 15,
+      "equipment": ["airfryer"],
+      "ingredients": [
+        { "id": "salmon", "min_g": 120, "max_g": 200 },
+        { "id": "zucchini", "min_g": 150, "max_g": 250 },
+        { "id": "olive_oil", "min_g": 5, "max_g": 10 },
+        { "id": "lemon", "g": 15 },
+        { "id": "garlic", "g": 3 },
+        { "id": "dill", "g": 3 },
+        { "id": "salt", "g": 1.5 },
+        { "id": "black_pepper", "g": 0.5 }
+      ],
+      "steps": [
+        "Нарежете тиквичките на дебели кръгчета и ги разбъркайте с половината зехтин и малко сол.",
+        "Овкусете сьомгата със сол, черен пипер, смачкания чесън и половината лимонов сок и я намажете с останалия зехтин.",
+        "Загрейте air fryer-а на 190 °C и печете тиквичките 5 минути. Наредете сьомгата до тях с кожата надолу и печете още 8–10 минути.",
+        "Полейте с останалия лимонов сок и поръсете с копър."
+      ],
+      "tags": ["high_protein", "omega3", "quick", "low_carb_friendly", "mediterranean"]
+    },
+    {
+      "id": "byala_riba_ovesena_panirovka_kartofki_airfryer",
+      "name": "Бяла риба в овесена панировка с картофки",
+      "meal_types": ["lunch", "dinner"], "protein": "fish", "cuisine": "international",
+      "prep_min": 15, "cook_min": 27,
+      "equipment": ["airfryer"],
+      "ingredients": [
+        { "id": "white_fish", "min_g": 150, "max_g": 250 },
+        { "id": "potato", "min_g": 150, "max_g": 250 },
+        { "id": "oats_rolled", "min_g": 20, "max_g": 30 },
+        { "id": "egg", "g": 30 },
+        { "id": "greek_yogurt", "min_g": 0, "max_g": 50 },
+        { "id": "olive_oil", "min_g": 5, "max_g": 10 },
+        { "id": "lemon", "g": 10 },
+        { "id": "dill", "g": 2 },
+        { "id": "paprika", "g": 1 },
+        { "id": "salt", "g": 1.5 },
+        { "id": "black_pepper", "g": 0.5 }
+      ],
+      "steps": [
+        "Нарежете картофите на пръчици, разбъркайте ги с половината зехтин и малко сол и ги печете в air fryer на 200 °C 15 минути, като разклащате коша. Извадете ги.",
+        "Натрошете овесените ядки на ситно с ръце или с точилка в торбичка и ги смесете с червения пипер и щипка сол. Разбийте яйцето в чиния.",
+        "Нарежете рибата на парчета, посолете и поръсете с черен пипер, потопете ги в яйцето и ги оваляйте в овесената смес. Напръскайте с останалия зехтин.",
+        "Печете рибата на 190 °C 10–12 минути, като я обърнете внимателно по средата. Върнете картофките за последните 3 минути. Сервирайте с лимон и по желание с йогурт, разбъркан с копъра."
+      ],
+      "tags": ["high_protein", "family"]
+    },
+    {
+      "id": "pastarva_kartofi_kopar_airfryer",
+      "name": "Пъстърва с картофи и копър",
+      "meal_types": ["lunch", "dinner"], "protein": "fish", "cuisine": "bulgarian",
+      "prep_min": 10, "cook_min": 25,
+      "equipment": ["airfryer"],
+      "ingredients": [
+        { "id": "trout", "min_g": 150, "max_g": 250 },
+        { "id": "potato", "min_g": 150, "max_g": 250 },
+        { "id": "olive_oil", "min_g": 5, "max_g": 10 },
+        { "id": "lemon", "g": 15 },
+        { "id": "garlic", "g": 3 },
+        { "id": "dill", "g": 3 },
+        { "id": "salt", "g": 1.5 },
+        { "id": "black_pepper", "g": 0.5 }
+      ],
+      "steps": [
+        "Нарежете картофите на тънки резени и ги разбъркайте с половината зехтин и малко сол.",
+        "Почистете пъстървата, посолете я отвътре и отвън, сложете в коремчето резен лимон, чесън и част от копъра и я намажете с останалия зехтин.",
+        "Загрейте air fryer-а на 190 °C и печете картофите 10 минути.",
+        "Сложете рибата върху картофите и печете още 12–15 минути, като я обърнете внимателно по средата. Поръсете с останалия копър, черен пипер и лимонов сок."
+      ],
+      "tags": ["high_protein", "omega3", "mediterranean"]
+    },
+    {
+      "id": "skaridi_chesan_zelena_salata_airfryer",
+      "name": "Скариди с чесън и зелена салата",
+      "meal_types": ["lunch", "dinner"], "protein": "seafood", "cuisine": "international",
+      "prep_min": 10, "cook_min": 8,
+      "equipment": ["airfryer"],
+      "ingredients": [
+        { "id": "shrimp", "min_g": 150, "max_g": 250 },
+        { "id": "lettuce", "min_g": 60, "max_g": 100 },
+        { "id": "tomato", "min_g": 80, "max_g": 120 },
+        { "id": "cucumber", "g": 80 },
+        { "id": "olive_oil", "min_g": 5, "max_g": 10 },
+        { "id": "lemon", "g": 15 },
+        { "id": "garlic", "g": 5 },
+        { "id": "parsley", "g": 3 },
+        { "id": "paprika", "g": 1 },
+        { "id": "salt", "g": 1 }
+      ],
+      "steps": [
+        "Размразете и подсушете скаридите. Разбъркайте ги с половината зехтин, нарязания чесън, червения пипер и щипка сол.",
+        "Печете ги в air fryer на 200 °C 6–8 минути, като разклатите коша по средата, докато порозовеят.",
+        "Нарежете марулята, краставицата и доматите и ги разбъркайте с останалия зехтин, лимоновия сок и солта.",
+        "Сложете скаридите върху салатата и поръсете с магданоз."
+      ],
+      "tags": ["high_protein", "quick", "low_carb_friendly", "mediterranean"]
+    },
+    {
+      "id": "salata_hrupkavo_pile_yogurtov_dresing_airfryer",
+      "name": "Салата с хрупкаво пиле и йогуртов дресинг",
+      "meal_types": ["lunch", "dinner"], "protein": "chicken", "cuisine": "fitness",
+      "prep_min": 15, "cook_min": 12,
+      "equipment": ["airfryer"],
+      "ingredients": [
+        { "id": "chicken_breast", "min_g": 130, "max_g": 200 },
+        { "id": "oats_rolled", "min_g": 15, "max_g": 20 },
+        { "id": "egg", "g": 30 },
+        { "id": "lettuce", "min_g": 80, "max_g": 120 },
+        { "id": "cucumber", "min_g": 80, "max_g": 120 },
+        { "id": "tomato", "min_g": 80, "max_g": 120 },
+        { "id": "corn_canned", "min_g": 0, "max_g": 50 },
+        { "id": "greek_yogurt", "min_g": 40, "max_g": 60 },
+        { "id": "olive_oil", "g": 5 },
+        { "id": "lemon", "g": 10 },
+        { "id": "garlic", "g": 2 },
+        { "id": "paprika", "g": 1 },
+        { "id": "salt", "g": 1.5 }
+      ],
+      "steps": [
+        "Нарежете пилешкото на ивици и ги посолете. Потопете ги в разбитото яйце и ги оваляйте в натрошените на ръка овесени ядки, смесени с червения пипер.",
+        "Напръскайте ги със зехтина и печете в air fryer на 190 °C 10–12 минути, като ги обърнете по средата.",
+        "За дресинга разбъркайте гръцкия йогурт със смачкания чесън, лимоновия сок и щипка сол.",
+        "Нарежете марулята, краставицата и доматите, добавете царевицата, сложете отгоре хрупкавото пиле и полейте с дресинга."
+      ],
+      "tags": ["high_protein", "quick"]
+    },
+    {
+      "id": "topla_salata_patladzhan_tikvichki_sirene_airfryer",
+      "name": "Топла салата с печен патладжан, тиквички, сирене и яйца",
+      "meal_types": ["lunch", "dinner"], "protein": "dairy", "cuisine": "bulgarian",
+      "prep_min": 15, "cook_min": 33,
+      "equipment": ["airfryer"],
+      "ingredients": [
+        { "id": "eggplant", "min_g": 150, "max_g": 250 },
+        { "id": "zucchini", "min_g": 100, "max_g": 200 },
+        { "id": "pepper_sweet", "g": 80 },
+        { "id": "tomato", "min_g": 80, "max_g": 120 },
+        { "id": "feta_cheese", "min_g": 50, "max_g": 80 },
+        { "id": "egg", "min_g": 60, "max_g": 120, "step_g": 60 },
+        { "id": "olive_oil", "min_g": 10, "max_g": 15 },
+        { "id": "vinegar", "g": 5 },
+        { "id": "garlic", "g": 3 },
+        { "id": "parsley", "g": 3 },
+        { "id": "salt", "g": 1 }
+      ],
+      "steps": [
+        "Нарежете патладжана и тиквичките на кубчета, а чушката на ивици, и ги разбъркайте с половината зехтин, чесъна и солта.",
+        "Сложете яйцата в коша на air fryer-а и ги печете на 140 °C 14–15 минути. Извадете ги в студена вода, обелете ги и ги нарежете.",
+        "Увеличете на 200 °C и печете зеленчуците 15–18 минути, като разклащате коша на всеки 5 минути.",
+        "Разбъркайте топлите зеленчуци с нарязания домат, останалия зехтин, оцета и магданоза. Поръсете с натрошеното сирене и наредете яйцата отгоре."
+      ],
+      "tags": ["mediterranean", "fiber", "low_carb_friendly"]
+    },
+    {
+      "id": "yaitsa_domati_sirene_kupichka_airfryer",
+      "name": "Яйца с домати и сирене в купичка",
+      "meal_types": ["breakfast"], "protein": "eggs", "cuisine": "bulgarian",
+      "prep_min": 5, "cook_min": 10,
+      "equipment": ["airfryer"],
+      "ingredients": [
+        { "id": "egg", "min_g": 120, "max_g": 180, "step_g": 60 },
+        { "id": "tomato", "min_g": 80, "max_g": 120 },
+        { "id": "feta_cheese", "min_g": 30, "max_g": 50 },
+        { "id": "olive_oil", "g": 3 },
+        { "id": "parsley", "g": 2 },
+        { "id": "black_pepper", "g": 0.3 },
+        { "id": "bread_wholewheat", "min_g": 0, "max_g": 70, "step_g": 35, "note": "за сервиране" }
+      ],
+      "steps": [
+        "Намажете малка огнеупорна купичка, която се събира в air fryer-а, със зехтина и сложете на дъното нарязания домат.",
+        "Счупете отгоре яйцата и поръсете с натрошеното сирене и черен пипер.",
+        "Печете на 170 °C 8–10 минути, докато белтъците се стегнат, а жълтъците останат меки.",
+        "Поръсете с магданоз и сервирайте с филия хляб."
+      ],
+      "tags": ["high_protein", "quick"]
+    },
+    {
+      "id": "tost_yaitse_kashkaval_airfryer",
+      "name": "Тост с яйце и кашкавал",
+      "meal_types": ["breakfast"], "protein": "eggs", "cuisine": "international",
+      "prep_min": 3, "cook_min": 8,
+      "equipment": ["airfryer"],
+      "ingredients": [
+        { "id": "bread_wholewheat", "min_g": 35, "max_g": 70, "step_g": 35 },
+        { "id": "egg", "min_g": 60, "max_g": 120, "step_g": 60 },
+        { "id": "kashkaval", "min_g": 20, "max_g": 30 },
+        { "id": "tomato", "min_g": 0, "max_g": 80 },
+        { "id": "black_pepper", "g": 0.3 }
+      ],
+      "steps": [
+        "С дъното на лъжица притиснете средата на всяка филия, така че да се образува гнездо.",
+        "Сложете филиите в коша, счупете във всяко гнездо по едно яйце и поръсете с черен пипер.",
+        "Печете на 180 °C 5 минути, поръсете с настъргания кашкавал и печете още 2–3 минути.",
+        "Сервирайте с резени домат."
+      ],
+      "tags": ["quick"]
+    },
+    {
+      "id": "mini_fritata_spanak_kashkaval_airfryer",
+      "name": "Мини фритата със спанак и кашкавал",
+      "meal_types": ["breakfast"], "protein": "eggs", "cuisine": "fitness",
+      "prep_min": 5, "cook_min": 12,
+      "equipment": ["airfryer"],
+      "ingredients": [
+        { "id": "egg", "min_g": 120, "max_g": 180, "step_g": 60 },
+        { "id": "spinach_fresh", "min_g": 30, "max_g": 60 },
+        { "id": "kashkaval", "min_g": 20, "max_g": 30 },
+        { "id": "milk_low_fat", "g": 20 },
+        { "id": "onion", "min_g": 0, "max_g": 20 },
+        { "id": "olive_oil", "g": 3 },
+        { "id": "salt", "g": 0.5 },
+        { "id": "black_pepper", "g": 0.3 }
+      ],
+      "steps": [
+        "Нарежете на ситно спанака и лука и настържете кашкавала.",
+        "Разбийте яйцата с млякото, солта и черния пипер и добавете спанака, лука и кашкавала.",
+        "Намажете малка огнеупорна купичка или 2–3 силиконови формички със зехтина и изсипете сместа.",
+        "Печете в air fryer на 160 °C 10–12 минути, докато се стегне и в средата."
+      ],
+      "tags": ["high_protein", "quick", "low_carb_friendly"]
+    },
+    {
+      "id": "pechena_ovesena_kasha_banan_airfryer",
+      "name": "Печена овесена каша с банан и кисело мляко",
+      "meal_types": ["breakfast"], "protein": "dairy", "cuisine": "fitness",
+      "prep_min": 5, "cook_min": 15,
+      "equipment": ["airfryer"],
+      "ingredients": [
+        { "id": "oats_rolled", "min_g": 40, "max_g": 60 },
+        { "id": "banana", "min_g": 60, "max_g": 100 },
+        { "id": "egg", "g": 60 },
+        { "id": "milk_low_fat", "min_g": 80, "max_g": 120 },
+        { "id": "yogurt_low_fat", "min_g": 100, "max_g": 150 },
+        { "id": "honey", "min_g": 0, "max_g": 10 },
+        { "id": "cinnamon", "g": 1 },
+        { "id": "baking_powder", "g": 1 }
+      ],
+      "steps": [
+        "Намачкайте банана с вилица и го разбъркайте с яйцето, млякото, канелата и бакпулвера.",
+        "Добавете овесените ядки, разбъркайте и изсипете в малка огнеупорна купичка.",
+        "Печете в air fryer на 170 °C 12–15 минути, докато се стегне и леко се зачерви отгоре.",
+        "Сервирайте топла с киселото мляко и по желание малко мед."
+      ],
+      "tags": ["sweet", "fiber"]
+    },
+    {
+      "id": "proteinovi_mafini_izvara_gorski_plodove_airfryer",
+      "name": "Протеинови мъфини с извара и горски плодове",
+      "meal_types": ["dessert", "snack"], "protein": "dairy", "cuisine": "fitness",
+      "prep_min": 10, "cook_min": 18, "batch_servings": 6, "keeps_days": 3, "treat": true,
+      "equipment": ["airfryer"],
+      "ingredients": [
+        { "id": "cottage_cheese_lowfat", "min_g": 50, "max_g": 80 },
+        { "id": "egg", "g": 30 },
+        { "id": "oats_rolled", "min_g": 15, "max_g": 25 },
+        { "id": "berries_frozen", "min_g": 20, "max_g": 40 },
+        { "id": "whey_protein", "min_g": 0, "max_g": 15 },
+        { "id": "sweetener", "g": 5 },
+        { "id": "baking_powder", "g": 1 },
+        { "id": "vanilla", "g": 1 }
+      ],
+      "steps": [
+        "Разбъркайте изварата, яйцата, подсладителя и ванилията с вилица до гладко.",
+        "Добавете овесените ядки, протеина и бакпулвера и разбъркайте. Вмесете внимателно горските плодове.",
+        "Разпределете сместа в силиконови формички за мъфини до 3/4 и ги наредете в коша.",
+        "Печете в air fryer на 160 °C 15–18 минути, докато клечка излезе суха. Оставете ги да изстинат."
+      ],
+      "tags": ["sweet", "high_protein", "meal_prep"]
+    },
+    {
+      "id": "mini_cheesecake_izvara_airfryer",
+      "name": "Мини чийзкейк от извара",
+      "meal_types": ["dessert", "snack"], "protein": "dairy", "cuisine": "fitness",
+      "prep_min": 15, "cook_min": 18, "batch_servings": 4, "keeps_days": 3, "treat": true,
+      "equipment": ["airfryer"],
+      "ingredients": [
+        { "id": "cottage_cheese_lowfat", "min_g": 80, "max_g": 120 },
+        { "id": "greek_yogurt", "min_g": 30, "max_g": 50 },
+        { "id": "egg", "g": 15 },
+        { "id": "oats_rolled", "g": 10 },
+        { "id": "butter", "g": 3 },
+        { "id": "honey", "min_g": 8, "max_g": 12 },
+        { "id": "lemon", "g": 5 },
+        { "id": "vanilla", "g": 1 },
+        { "id": "berries_frozen", "min_g": 0, "max_g": 30 }
+      ],
+      "steps": [
+        "Омачкайте овесените ядки с мекото масло и ги разпределете като основа в 4 силиконови формички или купички.",
+        "Разбийте добре изварата с вилица или я прекарайте през цедка, после я разбъркайте с йогурта, яйцето, меда, ванилията и лимоновия сок до гладък крем.",
+        "Разпределете крема върху основите и печете в air fryer на 150 °C 15–18 минути, докато краищата се стегнат, а средата леко трепти.",
+        "Оставете ги да изстинат и ги охладете поне 2 часа в хладилника. Сервирайте с горски плодове."
+      ],
+      "tags": ["sweet", "high_protein", "meal_prep"]
+    },
+    {
+      "id": "pechen_banan_fastacheno_maslo_yogurt_airfryer",
+      "name": "Печен банан с фъстъчено масло и гръцки йогурт",
+      "meal_types": ["snack"], "protein": "dairy", "cuisine": "fitness",
+      "prep_min": 3, "cook_min": 8,
+      "equipment": ["airfryer"],
+      "ingredients": [
+        { "id": "banana", "min_g": 100, "max_g": 120 },
+        { "id": "greek_yogurt", "min_g": 100, "max_g": 150 },
+        { "id": "peanut_butter", "min_g": 10, "max_g": 15 },
+        { "id": "honey", "min_g": 0, "max_g": 5 },
+        { "id": "cinnamon", "g": 0.5 }
+      ],
+      "steps": [
+        "Разрежете банана по дължина на две, без да го белите.",
+        "Поръсете разрязаните страни с канела и печете в air fryer на 180 °C 6–8 минути, докато омекне и се карамелизира.",
+        "Сложете гръцкия йогурт в купа и с лъжица извадете банана върху него.",
+        "Добавете фъстъченото масло и по желание полейте с малко мед."
+      ],
+      "tags": ["sweet", "quick", "high_protein"]
+    }
+  ]
+}

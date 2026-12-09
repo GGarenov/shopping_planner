@@ -6,6 +6,7 @@
       "name": "Телешки стек с картофи и салата",
       "meal_types": ["lunch", "dinner"], "protein": "beef", "cuisine": "international",
       "prep_min": 10, "cook_min": 35,
+      "equipment": ["stovetop", "oven"],
       "ingredients": [
         { "id": "beef_steak", "min_g": 150, "max_g": 250 },
         { "id": "potato", "min_g": 150, "max_g": 300 },
@@ -25,6 +26,15 @@
         "Оставете месото да почине 5 минути, преди да го нарежете.",
         "Направете салата от марулята, доматите и краставицата с останалия зехтин и лимонов сок."
       ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": ["stovetop", "airfryer"],
+          "steps": {
+            "1": "Нарежете картофите на резенки, разбъркайте ги с половината зехтин и сол и ги печете в air fryer на 190 °C 18–20 минути, като разклатите коша по средата."
+          }
+        }
+      ],
       "tags": ["high_protein"]
     },
     {
@@ -32,6 +42,7 @@
       "name": "Телешко в гювеч със зеленчуци",
       "meal_types": ["lunch", "dinner"], "protein": "beef", "cuisine": "bulgarian",
       "prep_min": 20, "cook_min": 120, "batch_servings": 4, "keeps_days": 3,
+      "equipment": ["stovetop", "oven"],
       "ingredients": [
         { "id": "beef_steak", "min_g": 120, "max_g": 220 },
         { "id": "potato", "min_g": 100, "max_g": 250 },
@@ -59,6 +70,7 @@
       "name": "Паста болонезе",
       "meal_types": ["lunch", "dinner"], "protein": "beef", "cuisine": "international",
       "prep_min": 10, "cook_min": 35, "batch_servings": 4, "keeps_days": 3,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "pasta", "min_g": 60, "max_g": 110 },
         { "id": "minced_beef", "min_g": 100, "max_g": 180 },
@@ -86,6 +98,7 @@
       "name": "Чили кон карне",
       "meal_types": ["lunch", "dinner"], "protein": "beef", "cuisine": "international",
       "prep_min": 10, "cook_min": 35, "batch_servings": 4, "keeps_days": 4,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "minced_beef", "min_g": 100, "max_g": 180 },
         { "id": "beans_canned", "min_g": 100, "max_g": 200 },
@@ -114,6 +127,7 @@
       "name": "Мусака",
       "meal_types": ["lunch", "dinner"], "protein": "mixed_meat", "cuisine": "bulgarian",
       "prep_min": 20, "cook_min": 60, "batch_servings": 6, "keeps_days": 3,
+      "equipment": ["stovetop", "oven"],
       "ingredients": [
         { "id": "minced_mixed", "min_g": 100, "max_g": 180 },
         { "id": "potato", "min_g": 200, "max_g": 350 },
@@ -140,6 +154,7 @@
       "name": "Кюфтета на фурна с картофи",
       "meal_types": ["lunch", "dinner"], "protein": "mixed_meat", "cuisine": "bulgarian",
       "prep_min": 20, "cook_min": 40, "batch_servings": 4, "keeps_days": 3,
+      "equipment": ["oven"],
       "ingredients": [
         { "id": "minced_mixed", "min_g": 120, "max_g": 200 },
         { "id": "potato", "min_g": 150, "max_g": 300 },
@@ -158,6 +173,17 @@
         "Оформете кюфтета с мокри ръце и ги наредете върху картофите.",
         "Печете 35–40 минути, като обърнете кюфтетата по средата."
       ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": ["airfryer"],
+          "steps": {
+            "1": "Загрейте air fryer-а на 190 °C. Нарежете картофите на резени и ги разбъркайте с олиото и половината сол.",
+            "3": "Оформете кюфтета с мокри ръце. Печете картофите в коша 10 минути, после наредете кюфтетата отгоре.",
+            "4": "Печете още 12–15 минути, като обърнете кюфтетата по средата."
+          }
+        }
+      ],
       "tags": ["family", "meal_prep"]
     },
     {
@@ -165,6 +191,7 @@
       "name": "Пълнени чушки с кайма и ориз",
       "meal_types": ["lunch", "dinner"], "protein": "mixed_meat", "cuisine": "bulgarian",
       "prep_min": 25, "cook_min": 60, "batch_servings": 4, "keeps_days": 3,
+      "equipment": ["stovetop", "oven"],
       "ingredients": [
         { "id": "pepper_sweet", "min_g": 150, "max_g": 250 },
         { "id": "minced_mixed", "min_g": 80, "max_g": 150 },
@@ -191,6 +218,7 @@
       "name": "Телешко варено със зеленчуци",
       "meal_types": ["lunch", "dinner"], "protein": "beef", "cuisine": "bulgarian",
       "prep_min": 15, "cook_min": 120, "batch_servings": 4, "keeps_days": 3,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "beef_steak", "min_g": 150, "max_g": 230 },
         { "id": "potato", "min_g": 120, "max_g": 200 },
@@ -214,6 +242,7 @@
       "name": "Телешки гулаш с картофи",
       "meal_types": ["lunch", "dinner"], "protein": "beef", "cuisine": "international",
       "prep_min": 15, "cook_min": 100, "batch_servings": 4, "keeps_days": 3,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "beef_steak", "min_g": 140, "max_g": 220 },
         { "id": "potato", "min_g": 120, "max_g": 200 },
@@ -238,6 +267,7 @@
       "name": "Телешко с гъби и картофено пюре",
       "meal_types": ["lunch", "dinner"], "protein": "beef", "cuisine": "international",
       "prep_min": 15, "cook_min": 90, "batch_servings": 3, "keeps_days": 3,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "beef_steak", "min_g": 140, "max_g": 220 },
         { "id": "mushrooms", "g": 120 },
@@ -263,6 +293,7 @@
       "name": "Кебапчета на фурна с печени чушки",
       "meal_types": ["lunch", "dinner"], "protein": "mixed_meat", "cuisine": "bulgarian",
       "prep_min": 15, "cook_min": 25,
+      "equipment": ["oven"],
       "ingredients": [
         { "id": "minced_mixed", "min_g": 130, "max_g": 220 },
         { "id": "cumin", "g": 1 },
@@ -280,6 +311,16 @@
         "Печете на 220 °C 20–25 минути, като обърнете кебапчетата по средата.",
         "Обелете чушките, нарежете ги и ги овкусете със зехтина, оцета и чесъна."
       ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": ["airfryer"],
+          "steps": {
+            "2": "Оформете продълговати кебапчета и ги наредете в коша на air fryer-а заедно с целите чушки (и по желание картофи на резени).",
+            "3": "Печете на 200 °C 12–15 минути, като обърнете кебапчетата по средата."
+          }
+        }
+      ],
       "tags": ["family", "high_protein"]
     },
     {
@@ -287,6 +328,7 @@
       "name": "Телешко стир фрай с броколи и ориз",
       "meal_types": ["lunch", "dinner"], "protein": "beef", "cuisine": "international",
       "prep_min": 15, "cook_min": 15,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "beef_steak", "min_g": 130, "max_g": 200 },
         { "id": "broccoli_fresh", "min_g": 100, "max_g": 200 },
@@ -311,6 +353,7 @@
       "name": "Тиквички, пълнени с кайма",
       "meal_types": ["lunch", "dinner"], "protein": "mixed_meat", "cuisine": "bulgarian",
       "prep_min": 20, "cook_min": 40, "batch_servings": 3, "keeps_days": 2,
+      "equipment": ["stovetop", "oven"],
       "ingredients": [
         { "id": "zucchini", "min_g": 250, "max_g": 350 },
         { "id": "minced_mixed", "min_g": 100, "max_g": 170 },
@@ -337,6 +380,7 @@
       "name": "Макарони с кайма на фурна",
       "meal_types": ["lunch", "dinner"], "protein": "mixed_meat", "cuisine": "bulgarian",
       "prep_min": 15, "cook_min": 35, "batch_servings": 4, "keeps_days": 3,
+      "equipment": ["stovetop", "oven"],
       "ingredients": [
         { "id": "pasta", "min_g": 70, "max_g": 110 },
         { "id": "minced_mixed", "min_g": 100, "max_g": 160 },
@@ -360,6 +404,7 @@
       "name": "Кюфтета в доматен сос с ориз",
       "meal_types": ["lunch", "dinner"], "protein": "mixed_meat", "cuisine": "bulgarian",
       "prep_min": 20, "cook_min": 35, "batch_servings": 4, "keeps_days": 3,
+      "equipment": ["stovetop"],
       "ingredients": [
         { "id": "minced_mixed", "min_g": 130, "max_g": 200 },
         { "id": "onion", "g": 30 },
@@ -386,6 +431,7 @@
       "name": "Телешки бургер в маруля със сладки картофи",
       "meal_types": ["lunch", "dinner"], "protein": "beef", "cuisine": "fitness",
       "prep_min": 15, "cook_min": 30,
+      "equipment": ["stovetop", "oven"],
       "ingredients": [
         { "id": "minced_beef", "min_g": 130, "max_g": 200 },
         { "id": "sweet_potato", "min_g": 150, "max_g": 250 },
@@ -403,6 +449,15 @@
         "Сложете кюфтето в големи листа маруля с резени домат и горчица.",
         "Сервирайте със сладките картофи."
       ],
+      "alternatives": [
+        {
+          "id": "airfryer",
+          "equipment": ["stovetop", "airfryer"],
+          "steps": {
+            "1": "Нарежете сладките картофи на пръчици, разбъркайте ги със зехтина, червения пипер и малко сол и ги печете в air fryer на 200 °C 15–18 минути, като разклатите коша по средата."
+          }
+        }
+      ],
       "tags": ["high_protein", "family"]
     },
     {
@@ -410,6 +465,7 @@
       "name": "Зеле с кайма на фурна",
       "meal_types": ["lunch", "dinner"], "protein": "mixed_meat", "cuisine": "bulgarian",
       "prep_min": 15, "cook_min": 50, "batch_servings": 4, "keeps_days": 3,
+      "equipment": ["stovetop", "oven"],
       "ingredients": [
         { "id": "cabbage", "min_g": 200, "max_g": 300 },
         { "id": "minced_mixed", "min_g": 100, "max_g": 170 },

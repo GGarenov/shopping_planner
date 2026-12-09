@@ -154,6 +154,27 @@ describe("POST /api/plan", () => {
     expect(p.targets_override?.protein_min).toBe(114);
   });
 
+  it("«С какво готвиш?»: the equipment from profiles.options reaches the planner; older profiles have everything", async () => {
+    setup({ profileRow: { ...profile, options: { ...profile.options, equipment: ["airfryer", "stovetop"] } } });
+    generatePlan.mockResolvedValueOnce(ok());
+    await POST();
+    expect(generatePlan.mock.calls[0]![0].profile.equipment).toEqual(["stovetop", "airfryer"]);
+    setup();
+    generatePlan.mockResolvedValueOnce(ok());
+    await POST();
+    expect(generatePlan.mock.calls[1]![0].profile.equipment).toEqual(["stovetop", "oven", "airfryer", "microwave", "blender"]);
+  });
+
+  it("no plan with fewer appliances: says to add one (not the general «too many exclusions» text)", async () => {
+    setup({ profileRow: { ...profile, options: { ...profile.options, equipment: ["microwave"] } } });
+    generatePlan.mockResolvedValueOnce({ ok: false, reason: "no_recipes", message: "x", log: [] });
+    const res = await POST();
+    expect(res.status).toBe(422);
+    const body = await res.json();
+    expect(body.error.code).toBe("no_recipes");
+    expect(body.error.message).toContain("„С какво готвиш?“");
+  });
+
   it("the Quality / Organic shopping style from profiles.options reaches the planner", async () => {
     setup({ profileRow: { ...profile, options: { ...profile.options, shopping_style: "quality" } } });
     generatePlan.mockResolvedValueOnce(ok());

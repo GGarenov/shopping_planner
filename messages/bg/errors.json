@@ -12,6 +12,7 @@
   "kcalMax": "Максимум 5000 kcal",
   "proteinRange": "Протеин 30–300 г",
   "kcalSpan": "Диапазонът трябва да е поне 100 kcal",
+  "equipmentRequired": "Избери поне един уред",
   "invalidData": "Невалидни данни",
   "invalidValues": "Невалидни стойности",
   "saveFailed": "Не успяхме да запазим. Опитай отново.",

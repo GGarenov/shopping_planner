@@ -48,6 +48,8 @@
     "style": "Breakfasts and shopping",
     "breakfast": "Breakfast",
     "shopping": "Shopping",
+    "kitchen": "What do you cook with?",
+    "kitchenNote": "The plan will only have recipes for these. Where it works, oven recipes come with air fryer times and temperatures.",
     "intro": "Check your settings for the week. We’ll keep them for next time too.",
     "budget": "Weekly budget",
     "weightGoal": "Weight and goal",

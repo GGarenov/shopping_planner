@@ -44,4 +44,19 @@ describe("translations", () => {
     }
     for (const i of ingredients) expect(iEn[i.id], i.id).toBeTruthy();
   });
+
+  it("every alternative way to cook a recipe (air fryer, …) has its replaced steps in English too", () => {
+    type Alt = { id: string; equipment: string[]; steps?: Record<string, string> };
+    const recipes = JSON.parse(readFileSync(path.join(root, "data/recipes.json"), "utf8")).recipes as {
+      id: string;
+      alternatives?: Alt[];
+    }[];
+    const rEn = JSON.parse(readFileSync(path.join(root, "data/i18n/recipes.en.json"), "utf8")) as Record<
+      string,
+      { alternatives?: Record<string, Record<string, string>> }
+    >;
+    for (const r of recipes)
+      for (const a of r.alternatives ?? [])
+        expect(Object.keys(rEn[r.id]?.alternatives?.[a.id] ?? {}).sort(), `${r.id} / ${a.id}`).toEqual(Object.keys(a.steps ?? {}).sort());
+  });
 });

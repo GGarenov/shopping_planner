@@ -73,6 +73,10 @@ test("a new user goes from sign-up to a shopping list, then deletes the account"
     );
     await page.getByRole("radio", { name: new RegExp(`^${bg.options.breakfast.eggs.label}`) }).click();
     await next();
+    // Kitchen equipment: everything is ticked; keep only the stovetop and the air fryer.
+    for (const e of ["oven", "microwave", "blender"] as const) await page.getByRole("button", { name: bg.options.equipment[e] }).click();
+    await expect(page.getByRole("button", { name: bg.options.equipment.airfryer })).toHaveAttribute("aria-pressed", "true");
+    await next();
     await page.getByRole("button", { name: bg.options.exclude.pork }).click();
     await expect(page.getByRole("button", { name: bg.options.exclude.pork })).toHaveAttribute("aria-pressed", "true");
     await next();

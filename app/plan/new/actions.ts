@@ -11,9 +11,9 @@ export async function savePlanSettings(input: unknown): Promise<{ error?: string
   const t = await getTranslations("errors");
   const parsed = planSettingsSchema.safeParse(input);
   if (!parsed.success) return { error: t(errorKey(parsed.error.issues[0]?.message)) };
-  const { targets, breakfast_style, shopping_style, ...fields } = parsed.data;
+  const { targets, breakfast_style, shopping_style, equipment, ...fields } = parsed.data;
   const { supabase, user, profile } = await getUserAndProfile();
-  const options = { ...(profile?.options ?? {}), breakfast_style, shopping_style };
+  const options = { ...(profile?.options ?? {}), breakfast_style, shopping_style, equipment };
   const targets_override =
     targets.mode === "manual" ? { kcal_min: targets.kcal_min, kcal_max: targets.kcal_max, protein_min: targets.protein_min } : null;
   const { error } = await supabase
