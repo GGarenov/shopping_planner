@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { createPortal } from "react-dom";
 import { useLocale, useTranslations } from "next-intl";
 import type { TeaserRecipe } from "@/lib/recipes/teaser";
 
@@ -13,6 +14,10 @@ const MONDAY = Date.UTC(2026, 10, 23); // any Monday: only the weekday names are
  * Full screen while a plan is being made (docs/notes/issues.md, 3): seven empty
  * days fill one by one with a dish photo, the step text changes, and a bar fills. With «reduce motion» on, the
  * tiles still fill but nothing moves or pulses.
+ *
+ * Rendered into document.body: a parent with backdrop-filter, filter or transform (the sticky footer of the plan
+ * settings form has backdrop-blur) would otherwise become the containing block of this `fixed` screen and shrink it
+ * into that parent, leaving the form visible above it.
  */
 export function PlanLoading({
   busy,
@@ -45,7 +50,7 @@ export function PlanLoading({
   const weekday = new Intl.DateTimeFormat(locale === "en" ? "en-GB" : "bg-BG", { weekday: "long", timeZone: "UTC" });
   const days = Array.from({ length: 7 }, (_, k) => weekday.format(new Date(MONDAY + k * 86_400_000)));
 
-  return (
+  return createPortal(
     <div className="fixed inset-0 z-50 overflow-y-auto bg-background" role="status" aria-busy="true">
       <div className="mx-auto flex min-h-dvh w-full max-w-md flex-col justify-center gap-4 px-4 py-6 text-center">
         <h2 className="text-2xl font-black">{t("loadingTitle")}</h2>
@@ -87,6 +92,7 @@ export function PlanLoading({
         </div>
         <p className="text-sm text-subtle">{note}</p>
       </div>
-    </div>
+    </div>,
+    document.body,
   );
 }
