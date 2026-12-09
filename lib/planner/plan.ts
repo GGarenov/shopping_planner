@@ -133,6 +133,9 @@ export interface PlanProfile {
   /** Kitchen equipment the user has (lib/recipes/equipment.ts). null/undefined = everything. A recipe is used only
    *  when one of its ways to cook it needs nothing else. */
   equipment?: string[] | null;
+  /** Stage-1 bonus in EUR per meal cooked in the air fryer, when the user has one (default AIRFRYER_PREFER_EUR;
+   *  0 = none). Steers, is not money. */
+  airfryer_prefer_eur?: number;
   no_same_protein_per_day?: boolean;
   candidates_per_slot?: number;
   products_per_ingredient?: number;
@@ -299,6 +302,11 @@ export const RED_MEAT = new Set(["pork", "beef", "mixed_meat"]);
 export const DEFAULT_MAX_LEGUMES_PER_WEEK = 2;
 /** A recipe with legumes as a required ingredient (build_recipes.mjs derives exclusion_tags from those). */
 export const hasLegumes = (r: Recipe) => !!r.exclusion_tags?.includes("legumes");
+/** People tick the air fryer because they want to use it, but the cheapest plan mostly skips it (meat costs more than
+ *  oats and eggs): 3–6 of 28 meals a week. This bonus per air-fryer meal steers towards it. Tuned 2026-12-09 on the
+ *  two reference profiles with stovetop + air fryer, no legumes or pasta: 0.2 → 10–16 of 28, 0.35 → 14–17, 0.6 →
+ *  21–23, 1.0 → 26–28; the checkout stayed within the same 65–93 EUR range. */
+export const AIRFRYER_PREFER_EUR = 0.35;
 const ROUNDING_MARGIN_KCAL = 5;
 const ROUNDING_MARGIN_PROTEIN_G = 1;
 
@@ -405,6 +413,8 @@ interface UsableRecipe extends Recipe {
   items: UsableItem[];
   /** The way to cook it with the user's equipment (BASE_WAY = as written). */
   way: string;
+  /** The chosen way uses the air fryer. */
+  airfryer: boolean;
   _score?: number;
 }
 
@@ -417,6 +427,7 @@ export const CHEAPEST: Partial<PlanProfile> = {
   // Beans and lentils are the cheapest protein: a tight budget gets them rather than "budget too low". An exclusion
   // ("Не ям: Бобови") still applies.
   max_legumes_per_week: null,
+  airfryer_prefer_eur: 0,
 };
 
 /**
@@ -519,7 +530,7 @@ async function generatePlanOnce(input: PlanInput, now: () => number = Date.now):
       }
       items.push({ ...it, ing: ing! });
     }
-    if (ok) usable.push({ ...r, items, way: way.id });
+    if (ok) usable.push({ ...r, items, way: way.id, airfryer: way.equipment.includes("airfryer") });
   }
 
   // ---------- 4. prefilter: best candidates per slot ----------
@@ -554,6 +565,7 @@ async function generatePlanOnce(input: PlanInput, now: () => number = Date.now):
   const meatFree = diet === "vegetarian" || diet === "vegan";
   const maxLegumes =
     profile.max_legumes_per_week !== undefined ? profile.max_legumes_per_week : meatFree ? null : perWeek(DEFAULT_MAX_LEGUMES_PER_WEEK);
+  const airfryerEur = profile.equipment?.includes("airfryer") ? (profile.airfryer_prefer_eur ?? AIRFRYER_PREFER_EUR) : 0;
   const candidates = {} as Record<Slot, UsableRecipe[]>;
   for (const s of slots) {
     const pool = usable.filter((r) => r.meal_types.some((m) => SLOT_TYPES[s].includes(m))).sort((a, b) => a._score! - b._score!);
@@ -594,6 +606,12 @@ async function generatePlanOnce(input: PlanInput, now: () => number = Date.now):
     if (prefer?.slots.includes(s))
       pool
         .filter((r) => !r.treat && fits(r, s))
+        .slice(0, k)
+        .forEach((r) => pick.add(r));
+    // The cheapest air-fryer recipes, so the air-fryer bonus has something to choose from.
+    if (airfryerEur > 0)
+      pool
+        .filter((r) => !r.treat && r.airfryer)
         .slice(0, k)
         .forEach((r) => pick.add(r));
     if (s === "snack")
@@ -798,12 +816,14 @@ async function generatePlanOnce(input: PlanInput, now: () => number = Date.now):
             "<=",
             1,
           );
-    // Variety costs (added after the budget row, so they are not money): "new plan", random per recipe, repeats.
+    // Variety costs (added after the budget row, so they are not money): "new plan", random per recipe, repeats; minus
+    // the air-fryer bonus.
     const avoid = new Set(profile.avoid_recipes ?? []);
     const avoidEur = profile.avoid_penalty_eur ?? variety.avoid;
     for (const v of s1.X) {
       const extra = (avoid.has(v.r.id) ? avoidEur : 0) + (noise.get(v.r.id) ?? 0) + (fits(v.r, v.s) ? 0 : preferEur);
-      if (extra > 0) m1.obj.push(term(extra, v.name));
+      const bonus = v.r.airfryer ? airfryerEur : 0;
+      if (extra - bonus !== 0) m1.obj.push(term(extra - bonus, v.name));
     }
     if (variety.repeat > 0)
       for (const list of uses.values()) {

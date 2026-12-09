@@ -437,6 +437,29 @@ describe("«С какво готвиш?» in the planner (agents/bug_fix_and_imp
     for (const m of meals.filter((x) => byId.get(x.recipe_id)!.equipment?.includes("oven"))) expect(m.way, m.recipe_id).toBe("airfryer");
   }, 180_000);
 
+  it("with an air fryer, the bonus makes it used in a good part of the week (without it: 3–6 of 28 meals)", async () => {
+    const usesAirfryer = (m: { recipe_id: string; way?: string }) =>
+      m.way === "airfryer" || !!byId.get(m.recipe_id)!.equipment?.includes("airfryer");
+    const run = async (eur?: number) => {
+      const res = await generatePlan({
+        ...data,
+        profile: {
+          ...testProfile,
+          equipment: ["stovetop", "airfryer"],
+          exclude_tags: ["legumes", "pasta"],
+          breakfast_style: "mixed",
+          variety_seed: 1,
+          ...(eur != null ? { airfryer_prefer_eur: eur } : {}),
+        },
+      });
+      if (!res.ok) throw new Error(`no plan: ${res.reason}`);
+      return res.output.plan.flatMap((d) => d.meals).filter(usesAirfryer).length;
+    };
+    const [without, withBonus] = [await run(0), await run()];
+    expect(withBonus).toBeGreaterThan(without);
+    expect(withBonus).toBeGreaterThanOrEqual(10);
+  }, 360_000);
+
   it("a kitchen that can cook almost nothing gets no plan instead of an impossible one", async () => {
     const res = await generatePlan({ ...data, profile: { ...testProfile, equipment: ["microwave"], diagnose: false } });
     expect(res.ok).toBe(false);
