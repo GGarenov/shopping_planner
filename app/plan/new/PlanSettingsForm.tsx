@@ -19,6 +19,7 @@ import {
   type NutritionMode,
   type ShoppingStyle,
 } from "@/lib/profile/options";
+import { targetsOverrideSchema } from "@/lib/profile/schema";
 import { PlanLoading } from "@/components/PlanLoading";
 import type { TeaserRecipe } from "@/lib/recipes/teaser";
 import { usePlanGenerator } from "../usePlanGenerator";
@@ -57,7 +58,11 @@ export function PlanSettingsForm({ initial, teaser = [] }: { initial: SettingsVa
   const opt = (key: string, fallback: string) => (to.has(key) ? to(key) : fallback);
   const chips = (group: string, list: { value: string; label: string }[]) =>
     list.map((o) => ({ value: o.value, label: opt(`${group}.${o.value}`, o.label) }));
+  const te = useTranslations("errors");
   const [v, setV] = useState(initial);
+  // Manual targets: typed in, then confirmed into a summary (the fields are too cramped to read on a phone).
+  const [editingTargets, setEditingTargets] = useState(false);
+  const [targetsError, setTargetsError] = useState<string | null>(null);
   const [saving, startSaving] = useTransition();
   const gen = usePlanGenerator();
   const set = <K extends keyof SettingsValues>(k: K, val: SettingsValues[K]) => {
@@ -78,6 +83,28 @@ export function PlanSettingsForm({ initial, teaser = [] }: { initial: SettingsVa
       ...n,
     });
   }, [v.sex, v.age, v.height_cm, v.weight_kg, v.activity, v.goal, v.nutrition_mode, v.kcal_tolerance]);
+
+  /** Checks the manual targets with the server's rules and, if they pass, shows them as a summary. */
+  const confirmTargets = () => {
+    const r = targetsOverrideSchema.safeParse({ kcal_min: v.kcal_min, kcal_max: v.kcal_max, protein_min: v.protein_min });
+    if (!r.success) {
+      const key = r.error.issues[0]?.message ?? "";
+      return setTargetsError(te.has(key) ? te(key) : te("invalidValues"));
+    }
+    setV((s) => ({
+      ...s,
+      kcal_min: String(r.data.kcal_min),
+      kcal_max: String(r.data.kcal_max),
+      protein_min: String(r.data.protein_min),
+    }));
+    setTargetsError(null);
+    setEditingTargets(false);
+  };
+  const switchToAutoTargets = () => {
+    set("manual", false);
+    setEditingTargets(false);
+    setTargetsError(null);
+  };
 
   const busy = saving || gen.busy;
   const submit = () =>
@@ -157,33 +184,57 @@ export function PlanSettingsForm({ initial, teaser = [] }: { initial: SettingsVa
             <button
               type="button"
               className="btn-secondary"
-              onClick={() =>
+              onClick={() => {
                 setV((s) => ({
                   ...s,
                   manual: true,
                   kcal_min: s.kcal_min || String(computed?.kcal_min ?? ""),
                   kcal_max: s.kcal_max || String(computed?.kcal_max ?? ""),
                   protein_min: s.protein_min || String(computed?.protein_min ?? ""),
-                }))
-              }
+                }));
+                setEditingTargets(true);
+              }}
             >
               {t("setManually")}
             </button>
           </>
         ) : (
           <>
-            <div className="grid grid-cols-2 gap-3">
-              <NumberField id="kmin" label={t("kcalFrom")} unit="" value={v.kcal_min} onChange={(x) => set("kcal_min", x)} />
-              <NumberField id="kmax" label={t("kcalTo")} unit="" value={v.kcal_max} onChange={(x) => set("kcal_max", x)} />
-            </div>
-            <NumberField
-              id="pmin"
-              label={t("proteinMin")}
-              unit={t("gPerDay")}
-              value={v.protein_min}
-              onChange={(x) => set("protein_min", x)}
-            />
-            <button type="button" className="btn-ghost" onClick={() => set("manual", false)}>
+            {editingTargets ? (
+              <>
+                <div className="grid grid-cols-2 gap-3">
+                  <NumberField id="kmin" label={t("kcalFrom")} unit="" value={v.kcal_min} onChange={(x) => set("kcal_min", x)} />
+                  <NumberField id="kmax" label={t("kcalTo")} unit="" value={v.kcal_max} onChange={(x) => set("kcal_max", x)} />
+                </div>
+                <NumberField
+                  id="pmin"
+                  label={t("proteinMin")}
+                  unit={t("gPerDay")}
+                  value={v.protein_min}
+                  onChange={(x) => set("protein_min", x)}
+                />
+                {targetsError && (
+                  <p className="error" role="alert">
+                    {targetsError}
+                  </p>
+                )}
+                <button type="button" className="btn-secondary" onClick={confirmTargets}>
+                  {t("confirm")}
+                </button>
+              </>
+            ) : (
+              <>
+                <p className="text-2xl font-bold tabular-nums">
+                  {v.kcal_min}–{v.kcal_max} <span className="text-base font-normal">kcal</span> · ≥ {v.protein_min}{" "}
+                  <span className="text-base font-normal">{t("proteinUnit")}</span>
+                </p>
+                <p className="text-sm text-subtle">{t("manualNote")}</p>
+                <button type="button" className="btn-secondary" onClick={() => setEditingTargets(true)}>
+                  {t("change")}
+                </button>
+              </>
+            )}
+            <button type="button" className="btn-ghost" onClick={switchToAutoTargets}>
               {t("auto")}
               {computed
                 ? t("autoValues", {

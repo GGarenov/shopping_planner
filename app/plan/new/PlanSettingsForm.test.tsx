@@ -121,6 +121,50 @@ describe("PlanSettingsForm («Нов план»)", () => {
     );
   });
 
+  it("«Потвърди» checks the manual targets and shows them as a readable summary", async () => {
+    const { user } = renderWithIntl(<PlanSettingsForm initial={initial} />);
+    await user.click(screen.getByRole("button", { name: "Задай ги ръчно" }));
+    for (const [label, value] of [
+      ["kcal от", "1974"],
+      ["kcal до", "2174"],
+      ["Протеин поне", "170"],
+    ] as const) {
+      await user.clear(screen.getByLabelText(label));
+      await user.type(screen.getByLabelText(label), value);
+    }
+    await user.click(screen.getByRole("button", { name: "Потвърди" }));
+    expect(screen.queryByLabelText("kcal от")).not.toBeInTheDocument();
+    expect(targetsText()).toContain("1974–2174");
+    expect(targetsText()).toContain("≥ 170");
+    await user.click(screen.getByRole("button", { name: "Промени" }));
+    expect(screen.getByLabelText("kcal от")).toHaveValue("1974");
+  });
+
+  it("«Потвърди» keeps the fields open and explains when the targets are not valid", async () => {
+    const { user } = renderWithIntl(<PlanSettingsForm initial={initial} />);
+    await user.click(screen.getByRole("button", { name: "Задай ги ръчно" }));
+    await user.clear(screen.getByLabelText("kcal до"));
+    await user.type(screen.getByLabelText("kcal до"), "1050");
+    await user.clear(screen.getByLabelText("kcal от"));
+    await user.type(screen.getByLabelText("kcal от"), "1000");
+    await user.click(screen.getByRole("button", { name: "Потвърди" }));
+    expect(screen.getByRole("alert")).toHaveTextContent("Диапазонът трябва да е поне 100 kcal");
+    expect(screen.getByLabelText("kcal от")).toBeInTheDocument();
+  });
+
+  it("targets already set by hand open as a summary, not as fields", () => {
+    renderWithIntl(<PlanSettingsForm initial={{ ...initial, manual: true, kcal_min: "1800", kcal_max: "2000", protein_min: "120" }} />);
+    expect(targetsText()).toContain("1800–2000");
+    expect(screen.queryByLabelText("kcal от")).not.toBeInTheDocument();
+  });
+
+  it("the kcal fields get the full column width (no empty unit column squeezing them)", async () => {
+    const { user } = renderWithIntl(<PlanSettingsForm initial={initial} />);
+    await user.click(screen.getByRole("button", { name: "Задай ги ръчно" }));
+    expect(screen.getByLabelText("kcal от").nextElementSibling).toBeNull();
+    expect(screen.getByLabelText("Протеин поне").nextElementSibling).toHaveTextContent("г на ден");
+  });
+
   it("a rejected setting is shown and no plan is made", async () => {
     savePlanSettings.mockResolvedValueOnce({ error: "Бюджет поне 20 €" });
     const { user } = renderWithIntl(<PlanSettingsForm initial={{ ...initial, budget_eur: "5" }} />);

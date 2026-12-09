@@ -77,7 +77,8 @@ export function NumberField({
           value={value}
           onChange={(e) => onChange(e.target.value.replace(",", "."))}
         />
-        <span className="w-28 shrink-0 text-sm text-subtle">{unit}</span>
+        {/* No empty unit column: in a two-column grid it would squeeze the input to a few digits. */}
+        {unit && <span className="w-28 shrink-0 text-sm text-subtle">{unit}</span>}
       </div>
     </div>
   );
